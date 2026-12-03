@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680">
+<title>Ce s-a mai întâmplat azi — Aequus</title>
+<rect width="680" height="680" fill="#0a0a0f"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.06"/></pattern></defs>
+<rect width="680" height="680" fill="url(#grid)"/>
+<rect x="0" y="0" width="5" height="680" fill="#c41e3a"/>
+<text x="40" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="0.22em" opacity="0.5">AEQUUS.NEWS</text>
+<circle cx="497" cy="67" r="5" fill="#c41e3a"/>
+<text x="640" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#c41e3a" letter-spacing="0.16em" text-anchor="end">ÎN DESFĂȘURARE</text>
+<line x1="40" y1="88" x2="640" y2="88" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="146" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" font-style="italic" fill="#c41e3a">Ce s-a mai întâmplat azi</text>
+<text x="40" y="200" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#e8e8f0">Războiul din spatele blocadei</text>
+<text x="128" y="228" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">New York Times: cel puțin 15 nave lovite, 69 de drone</text>
+<text x="128" y="250" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">pierdute de SUA. Pentagonul: majoritatea informațiilor, inexacte.</text>
+<line x1="40" y1="274" x2="640" y2="274" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="318" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="318" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#e8e8f0">Metanier lovit în Ormuz</text>
+<text x="128" y="346" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">UKMTO confirmă; MT Glasgow, pavilion liberian.</text>
+<text x="128" y="368" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Abdollahi amenință infrastructura din regiune.</text>
+<line x1="40" y1="392" x2="640" y2="392" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="436" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="436" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#e8e8f0">Kushner și Witkoff, după Senat</text>
+<text x="128" y="464" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Shaheen și Van Hollen critică, Risch laudă.</text>
+<text x="128" y="486" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Camera: Epstein II, adoptată cu 419 voturi la 4.</text>
+<line x1="40" y1="510" x2="640" y2="510" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="554" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="554" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#e8e8f0">NATO, fără decizie pe trupe</text>
+<text x="128" y="582" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Rubio, la Bruxelles, fără o decizie anunțată</text>
+<text x="128" y="604" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">asupra reducerii trupelor americane din Europa.</text>
+<line x1="0" y1="660" x2="680" y2="660" stroke="#1e1e2e" stroke-width="0.5"/>
+<text x="40" y="650" font-family="Arial, sans-serif" font-size="12" fill="#a09880" letter-spacing="0.08em">3 DECEMBRIE 2026 · TOATE ACTUALIZĂRILE PE AEQUUS.NEWS</text>
+</svg>
