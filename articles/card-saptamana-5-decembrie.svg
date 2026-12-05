@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680">
+<title>Săptămâna pe scurt, 30 noiembrie – 4 decembrie — Aequus</title>
+<rect width="680" height="680" fill="#0a0a0f"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.06"/></pattern></defs>
+<rect width="680" height="680" fill="url(#grid)"/>
+<rect x="0" y="0" width="5" height="680" fill="#c41e3a"/>
+<text x="40" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="0.22em" opacity="0.5">AEQUUS.NEWS</text>
+<circle cx="452" cy="67" r="5" fill="#c41e3a"/>
+<text x="640" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#c41e3a" letter-spacing="0.16em" text-anchor="end">SĂPTĂMÂNA PE SCURT</text>
+<line x1="40" y1="88" x2="640" y2="88" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" font-style="italic" fill="#c41e3a">Săptămâna pe scurt</text>
+<text x="40" y="170" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#a09880" letter-spacing="0.06em">30 NOIEMBRIE – 4 DECEMBRIE 2026</text>
+<line x1="40" y1="192" x2="640" y2="192" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="236" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="236" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#e8e8f0">Războiul din spatele blocadei</text>
+<text x="128" y="264" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">New York Times: cel puțin 15 nave lovite, 69 de drone</text>
+<text x="128" y="286" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">americane pierdute. Pentagonul: „inaccurate”.</text>
+<line x1="40" y1="312" x2="640" y2="312" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="356" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">1 DEC.</text>
+<text x="128" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#e8e8f0">Banii războiului</text>
+<text x="128" y="384" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Deficitul rus: 2,3% din PIB în zece luni.</text>
+<text x="128" y="406" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Legea bugetului prevedea 1,6% pentru tot anul.</text>
+<line x1="40" y1="432" x2="640" y2="432" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="476" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">3 DEC.</text>
+<text x="128" y="476" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#e8e8f0">Transcrierea din nimic</text>
+<text x="128" y="504" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Un text anonim de pe Medium, în 48 de ore,</text>
+<text x="128" y="526" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">acuzația oficială a Moscovei despre Kaliningrad.</text>
+<line x1="40" y1="552" x2="640" y2="552" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="592" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">4 DEC.</text>
+<text x="128" y="592" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#e8e8f0">Taxele locale, plus 7,3% din ianuarie</text>
+<text x="128" y="618" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Prin ordonanță de urgență. PSD cere transparență.</text>
+<line x1="0" y1="660" x2="680" y2="660" stroke="#1e1e2e" stroke-width="0.5"/>
+<text x="40" y="650" font-family="Arial, sans-serif" font-size="12" fill="#a09880" letter-spacing="0.08em">5 DECEMBRIE 2026 · TOATE ARTICOLELE PE AEQUUS.NEWS</text>
+</svg>
