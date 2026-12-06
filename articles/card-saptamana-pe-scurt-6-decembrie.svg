@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680">
+<title>Săptămâna, pe scurt — Aequus</title>
+<rect width="680" height="680" fill="#0a0a0f"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.06"/></pattern></defs>
+<rect width="680" height="680" fill="url(#grid)"/>
+<rect x="0" y="0" width="5" height="680" fill="#c41e3a"/>
+<text x="40" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="0.22em" opacity="0.5">AEQUUS.NEWS</text>
+<text x="640" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" fill="#c41e3a" letter-spacing="0.16em" text-anchor="end">NEWSLETTER</text>
+<line x1="40" y1="88" x2="640" y2="88" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" font-style="italic" fill="#c41e3a">Săptămâna, pe scurt</text>
+<text x="40" y="166" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#a09880" letter-spacing="0.12em">30 NOIEMBRIE – 4 DECEMBRIE 2026</text>
+<text x="40" y="212" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">IRAN</text>
+<text x="128" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#e8e8f0">Ormuzul „rămâne închis”</text>
+<text x="128" y="237" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">NYT: 69 de drone americane pierdute. Pentagonul contestă.</text>
+<line x1="40" y1="256" x2="640" y2="256" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="294" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">SUA</text>
+<text x="128" y="294" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#e8e8f0">Finanțarea expiră pe 11 decembrie</text>
+<text x="128" y="319" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Un amendament democrat ar bloca banii pentru Iran.</text>
+<line x1="40" y1="338" x2="640" y2="338" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="376" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">RUSIA</text>
+<text x="128" y="376" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#e8e8f0">Deficit de 2,3% din PIB</text>
+<text x="128" y="401" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">În zece luni. Veniturile din petrol și gaze, minus 14,1%.</text>
+<line x1="40" y1="420" x2="640" y2="420" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="458" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">ROMÂNIA</text>
+<text x="128" y="458" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#e8e8f0">Al doilea mandat, raportul nu</text>
+<text x="128" y="483" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Raportul despre anulare: promis de cel puțin 12 ori.</text>
+<line x1="40" y1="502" x2="640" y2="502" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="540" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.12em">ROMÂNIA</text>
+<text x="128" y="540" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#e8e8f0">Taxele locale, plus 7,3%</text>
+<text x="128" y="565" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#c8c4b8">Ordonanță de urgență, de la 1 ianuarie 2027.</text>
+<line x1="40" y1="584" x2="640" y2="584" stroke="#1e1e2e" stroke-width="0.8"/>
+<text x="40" y="608" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#e8e8f0">Articolul de fond: <tspan fill="#c41e3a" font-weight="700">Cine plătește</tspan></text>
+<line x1="0" y1="660" x2="680" y2="660" stroke="#1e1e2e" stroke-width="0.5"/>
+<text x="40" y="650" font-family="Arial, sans-serif" font-size="12" fill="#a09880" letter-spacing="0.08em">DUMINICĂ, 8:30 · GRATUIT · AEQUUS.NEWS/ABONARE.HTML</text>
+</svg>
