@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680">
+<title>Foc prieten deasupra Ormuzului — Aequus</title>
+<rect width="680" height="680" fill="#1a0a0a"/>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.06"/></pattern></defs>
+<rect width="680" height="680" fill="url(#grid)"/>
+<rect x="0" y="0" width="5" height="680" fill="#c41e3a"/>
+<text x="40" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="0.22em" opacity="0.5">AEQUUS.NEWS</text>
+<text x="640" y="72" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="700" fill="#c41e3a" letter-spacing="0.14em" text-anchor="end">IRAN · ORMUZ · SUA</text>
+<line x1="40" y1="88" x2="640" y2="88" stroke="#2e1e1e" stroke-width="0.8"/>
+<rect x="40" y="108" width="176" height="22" rx="2" fill="rgba(196,30,58,0.15)"/>
+<rect x="40" y="108" width="3" height="22" fill="#c41e3a"/>
+<text x="52" y="123" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#c41e3a" letter-spacing="0.16em">VERIFICAT LA SURSĂ</text>
+<text x="40" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#e8e8f0" letter-spacing="-0.01em">Foc prieten deasupra</text>
+<text x="40" y="240" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" font-style="italic" fill="#c41e3a" letter-spacing="-0.01em">Ormuzului.</text>
+<text x="40" y="284" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c4b8">CENTCOM: F-16-ul, lovit de un alt avion american.</text>
+<text x="40" y="308" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c4b8">Trump sugerase, vineri, că l-ar fi putut lovi Iranul.</text>
+<line x1="40" y1="352" x2="640" y2="352" stroke="#2e1e1e" stroke-width="0.8"/>
+<text x="40" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="800" fill="#e8e8f0">7</text>
+<text x="40" y="448" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.14em">NAVE DEZACTIVATE DIN IULIE</text>
+<text x="40" y="468" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#a09880" letter-spacing="0.14em">ULTIMA: FOGAS, 6 DEC. · CENTCOM</text>
+<text x="350" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="800" fill="#e8e8f0">166</text>
+<text x="350" y="448" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.14em">NAVE ÎNTOARSE DIN IULIE</text>
+<text x="350" y="468" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#a09880" letter-spacing="0.14em">AFIRMAȚIE CENTCOM</text>
+<text x="40" y="530" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" fill="#e8e8f0">„Incorrect targeting by another U.S. aircraft.”</text>
+<text x="40" y="558" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#c41e3a" letter-spacing="0.14em">CENTCOM, 6 DECEMBRIE, DESPRE F-16-UL DIN 4 DECEMBRIE</text>
+<text x="40" y="586" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c8c4b8">Pilotul, salvat de o ambarcațiune fără echipaj. Ancheta continuă.</text>
+<line x1="0" y1="660" x2="680" y2="660" stroke="#2e1e1e" stroke-width="0.5"/>
+<text x="40" y="650" font-family="Arial, sans-serif" font-size="12" fill="#a09880" letter-spacing="0.08em">7 DECEMBRIE 2026</text>
+<text x="640" y="650" font-family="Arial, sans-serif" font-size="11" fill="#a09880" text-anchor="end">Iran: blocada fără război, văzută de aproape</text>
+</svg>
