@@ -1,0 +1,16 @@
+# Ciornă de propus (10 decembrie 2026, seara): PNRR, 23 de jaloane, și Grindeanu
+
+Andrei a spus „las-o” pe 10 decembrie: se propune în dimineața următoare, nu se scrie fără acordul lui. Fișierul nu e pentru site.
+
+Titlu de lucru: PNRR: Comisia taie 23 de jaloane, Grindeanu anunță 4,2 din 6,4 miliarde. În aceeași seară cere pensii plus 7,3% și buget fără vot.
+
+## Confirmat la sursă
+- 30 noiembrie 2026: Comisia aprobă parțial cererea de plată nr. 6 (6 miliarde de euro, depusă pe 30 septembrie): 81 din 104 jaloane și ținte îndeplinite; 23 nu (8 la granturi, 15 la împrumuturi): drumuri și stații de încărcare, decarbonizare, reforma ANAF, sistemele informatice ale spitalelor, salarizarea în sectorul public. Reducere proporțională; Comitetul Economic și Financiar are 4 săptămâni, apoi România are două luni pentru observații. Suma exactă nu e precizată. https://www.stiripesurse.ro/comisia-europeana-aprobare-partiala-ultima-cerere-plata-pnrr-romania_3940970
+- Estimări neoficiale (StartupCafe): 3 miliarde sigure, circa 3,4 în suspendare, circa 2,4 probabil pierdute; decizia finală, în jurul lui martie 2027. https://startupcafe.ro/banii-pnrr-comisia-europeana-aproba-partial-ultima-cerere-de-plata-a-romaniei-taie-din-6-miliarde-eur-valoarea-tintelor-si-jaloanelor-ratate-111139
+- 9 decembrie seara, Grindeanu (vorbea la România TV; citat după Mediafax, NU după RTV): „Din 6,4 miliarde, cât trebuie să fie pe cererea 5 plus cererea 6, PNRR, 6,4 miliarde de euro, pare că tragem undeva la 4,2”; „Sumele astea merg direct în deficit”; „E informația brută pe care am primit-o acum seara”; „Ne vom înscrie în 6,2”. https://www.mediafax.ro/politic/grindeanu-anunta-ca-romania-ar-putea-primi-cu-22-miliarde-de-euro-mai-putin-din-pnrr-presedintele-psd-sustine-ca-tinta-de-deficit-bugetar-va-fi-respectata-23857208
+- Pensii: „Indexăm pensiile de la 1 ianuarie cu 7,3 la sută”, „Punct. Nenegociabil”, despre Nazare: „Găsește bani...”; Nazare propusese o sumă fixă de 200 de lei. https://ziare.com/indexare-pensii/grindeanu-vesti-bune-pensionari-1-ianuarie-2027-2052650
+- Buget prin asumarea răspunderii: „Asta este propunerea pe care am făcut-o primului ministru. E decizia primului ministru. Înclină să da”; news.ro dă și „5,2” pentru deficitul negociat pe 2027 (de verificat). https://www.news.ro/economic/grindeanu-incercam-guvernam-liderul-psd-crede-adoptat-bugetul-asumarea-raspunderii-evita-derapaje-duca-cresterea-deficitului-ministrul-finantelor-gaseste-bani-indexarea-pensiilor-1922404609002026122123043368
+- 2,2 miliarde × 5,3494 = 11,77 miliarde de lei (calcul).
+
+## De verificat înainte de scris (din postarea primită, sursă necunoscută)
+„păzitorul deficitului” (Pîslaru) — negăsit; pensiile militare incluse — doar parafraza news.ro; Grindeanu, aprilie 2025, „nu vom pierde niciun ban din PNRR”; CNPP: 9,6 miliarde de lei pentru 7,3%; scutirea de CASS, peste 500 de milioane; cumulul pensie-salariu, peste 1,7 miliarde; Ghigiu: 1,7–1,9 miliarde de granturi în deficit pe 2026; prognoza CE de 5,8% pentru 2027; perspectiva negativă la S&P, Moody's și Fitch; asumarea bugetului din decembrie 2019 și sesizarea CCR; regula din Jurnalul Oficial după 31 august 2026; miniștrii PSD la Transporturi, Muncă, Sănătate.
