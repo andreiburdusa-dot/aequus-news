@@ -20,7 +20,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-(niciun subiect)
+2026-12-11 20:20 | seara (rezumat) | Articolul de fond de duminică, 13 decembrie: „Bilanțul anului 2026 în Ucraina: frontul aproape oprit, cerul mai plin, nicio pace” | articol de fond | ciorna/fond-2026-12-13 | Ramura există din 7 decembrie (ultimul commit e19fceb, corecturi după verificarea separată); nu e pe main. Trecută aici de sesiunea de seară, care a găsit-o nemarcată în registru. Propunerile de vineri seara, alternative, trimise lui Andrei; dacă alege alt subiect, rândul se actualizează.
 
 ## De preluat
 
