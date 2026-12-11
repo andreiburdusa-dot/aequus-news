@@ -16,7 +16,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
-(niciun subiect)
+2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
 
 ## Ciornă
 
