@@ -20,9 +20,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-11 16:30 | sesiune Andrei | Avizul Comisiei de la Veneția pe „amendamentul Fritz” | articles/venetia-amendamentul-fritz.html (nou) + banda în legea-ani-fritz-ccr.html | ciorna/note-2026-12-11 | ciornă împinsă, verificată de agent separat; așteaptă «publică» de la Andrei
-2026-12-11 16:30 | sesiune Andrei | Cristian Bușoi, ministru al Energiei | articles/busoi-ministru-energie.html (nou) + actualizare în tichet-energie-dublat.html | ciorna/note-2026-12-11 | ciornă împinsă, verificată de agent separat; așteaptă «publică» de la Andrei
-2026-12-11 16:30 | sesiune Andrei | Japonia: rachete hipersonice Type-25 în Hokkaido, protestul Rusiei | articles/japonia-rachete-hokkaido.html (nou) | ciorna/note-2026-12-11 | ciornă împinsă, verificată de agent separat; așteaptă «publică» de la Andrei
+(niciun subiect)
 
 ## De preluat
 
