@@ -20,7 +20,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-(niciun subiect)
+2026-12-14 00:10 | sesiune Andrei | Israel după vot: predarea (Netanyahu, „set the streets on fire”, după Channel 12), protestele de pe Ayalon (24 de arestați, 5 polițiști răniți), Ben Gvir, contramanifestația, discursul lui Lapid | israel-alegeri-fara-majoritate.html#act-14-dec | ciorna/israel-proteste-2026-12-14 | Verificat la sursă; așteaptă «publică». Neconfirmat și lăsat afară: Eisenkot „a refuzat escaladarea” cu Iranul, oameni scoși din mașini, amenințări armate online. Data întâlnirii Eisenkot–Trump în Florida, neconfirmată. Firul Israel intră de azi în propunerile de dimineață (cerut de Andrei pe 14 decembrie).
 
 ## De preluat
 
