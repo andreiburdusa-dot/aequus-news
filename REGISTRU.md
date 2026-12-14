@@ -21,11 +21,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-14 07:30 | dimineata | Minele din Ormuz: Garda spune cinci petroliere, CENTCOM spune „FALSE” (articolul de fond, notă nouă, cu card) + actualizarea Blocada (act-14-dec) | articles/ormuz-mine-garda-centcom.html, blocada-fara-razboi.html | ciorna/dimineata-2026-12-14 | Așteaptă «publică».
-2026-12-14 07:30 | dimineata | Trump: bugetul 82–14 (Hoeven, Paul, Schmitt, R. Scott împotrivă), G20 la Doral (Putin prin Zoom, Zelenski neinvitat), cina Trump–Xi marți, Milwaukee | trump-pana-pe-3-ianuarie.html (act-14-dec) | ciorna/dimineata-2026-12-14 | Așteaptă «publică». Sesiunea de seară: rezultatele G20 de azi intră ca intrare nouă.
-2026-12-14 07:30 | dimineata | Israel: comisia pentru 7 octombrie (votul de luni), Eisenkot spre Mar-a-Lago (ToI, o sursă), arestările (24/16/30) | israel-alegeri-fara-majoritate.html (act-14-dec-b) | ciorna/dimineata-2026-12-14 | Așteaptă «publică». Seara: rezultatul votului din guvern și numirea președintelui comisiei.
-
-2026-12-14 08:00 | dimineata (cu Andrei) | Serbia, Barič: actualizarea din 14 dec. (incendiul, Krušik 14–18 dec., bilanțul 13/14, Ponoš, Kos) + corectura Nešović: VBA, nu BIA | baric-prva-iskra-explozie-verificat.html (act-14-dec) | ciorna/dimineata-2026-12-14 | Așteaptă «publică». Seara: dacă Serbia acceptă ajutorul României; concluziile Parchetului.
+(niciun subiect)
 
 ## De preluat
 
