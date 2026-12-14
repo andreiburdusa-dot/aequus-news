@@ -20,6 +20,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
+(niciun subiect)
 
 ## De preluat
 
