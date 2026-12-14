@@ -18,6 +18,10 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
 
+2026-12-14 06:45 | dimineata | Minele din Ormuz: Garda spune cinci petroliere, CENTCOM spune „FALSE” (notă nouă, articolul de fond) | articles/ormuz-mine-garda-centcom.html + blocada-fara-razboi.html | ciorna/dimineata-2026-12-14 | Iran.
+2026-12-14 06:45 | dimineata | G20 de la Doral: Putin prin Zoom, Zelenski neinvitat, cina Trump–Xi; bugetul SUA până pe 19 martie | trump-pana-pe-3-ianuarie.html (act-14-dec) | ciorna/dimineata-2026-12-14 | Trump, Shenzhen.
+2026-12-14 06:45 | dimineata | Israel: comisia de anchetă pentru 7 octombrie la vot în guvern luni; Eisenkot–Trump la Mar-a-Lago | israel-alegeri-fara-majoritate.html (act-14-dec-b) | ciorna/dimineata-2026-12-14 | Israel.
+
 ## Ciornă
 
 (niciun subiect)
