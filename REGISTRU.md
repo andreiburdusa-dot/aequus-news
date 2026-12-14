@@ -16,6 +16,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
+2026-12-14 20:45 | seara (cu Andrei) | G20 de la Doral (14–15 decembrie): articol separat, actualizat pe parcursul summitului | articles/g20-doral-2026.html | ciorna/g20-doral-2026-12-14 | Cerut de Andrei pe 14 decembrie seara. Putin prin video (AFP: „not about an invasion”), Lavrov fără fotografie, Burnham, Xi, Vietnam. Sesiunea de dimineață: nu scrie G20 în paralel, adaugă pe ramura asta sau pe main la ancora datată.
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
 
 
