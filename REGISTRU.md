@@ -16,12 +16,12 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
-2026-12-16 10:30 | dimineata (cu Andrei) | Nota „Trenulețul pe 2027: ce se îngheață de la 1 ianuarie” (proiectul MF în dezbatere publică, 15 dec.; raportul BNR) | articles/trenulet-2027-ce-se-ingheata.html (notă nouă) | ciorna/dimineata-2026-12-16 | Cerută de Andrei. În scriere. Preluată de la De preluat.
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
 
 
 ## Ciornă
 
+2026-12-16 11:00 | dimineata (cu Andrei) | Nota „Trenulețul pe 2027: ce se îngheață de la 1 ianuarie și ce crește” | articles/trenulet-2027-ce-se-ingheata.html + card | ciorna/dimineata-2026-12-16 | Așteaptă «publică». Cerută de Andrei. Textul MF (proiectOUGmasuri_15122026.pdf și nota de fundamentare) nu s-a putut deschide: rețeaua blochează mfinante.gov.ro. De verificat acolo articolele și termenul pentru observații.
 2026-12-16 09:10 | dimineata | Nota de fond „Legea care numește România, blocată a doua oară în Cameră” (NDAA 2027, 212–216) + intrări 16 dec. în trump-pana-pe-3-ianuarie.html (NDAA, Trump despre Zelenski, prizonierii, Kiev, Greer) și blocada-fara-razboi.html (Al Kharsaah, Pure Point, Rezaei, Garda, petrolul) | articles/ndaa-blocata-de-doua-ori.html + card | ciorna/dimineata-2026-12-16 | Așteaptă «publică». Sesiunea de seară: votul a treia oară în Cameră (programată până joi, 17 dec.), Senatul, acordul Kaine–Duckworth; adaugă pe ramura asta. Citatul lui Trump despre Zelenski e din conferința de închidere G20: sesiunea G20 să nu-l dubleze.
 2026-12-16 10:00 | dimineata (cu Andrei) | Nota „Meloni: da Ucrainei în 2027, nu în bugetul fix al UE. Consiliul European, amânat” (comunicările din 10 dec.; Consilium: summitul redus la cina cu Modi, MFF în a doua jumătate a lui ianuarie; Sánchez; 45 mld. pentru Ucraina) | articles/meloni-consiliul-european-amanat.html + card | ciorna/meloni-consiliu-2026-12-16 | Așteaptă «publică». Cerută de Andrei. Preia parțial pista „Bugetul UE 2028–2034” de la De preluat (amânarea, confirmată pe consilium.europa.eu).
 ## De preluat
