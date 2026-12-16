@@ -22,10 +22,11 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-16 22:00 | seara (cu Andrei) | Articolul „Scutul fără Patriot: 13 țări la Paris pentru Freyja. Zelenski: SUA „opresc” rachetele antibalistice” (Macron–Zelenski la Élysée; Coaliția antibalistică, 13 țări, Belgia și Canada azi, România nu e pe listă; Freyja/Fire Point, operațional la sfârșitul lui 2027 după AP; Zelenski: SUA opresc livrările; Macron, replica la Trump și armistițiul 24 dec.–8 ian.) | articles/coalitia-antibalistica-paris.html + card + listări (toate, global, ucraina, arhivă, sitemap) | ciorna/coalitia-antibalistica-2026-12-16 | Așteaptă «publică». Cerut de Andrei. Nu e în index.html și nici în in-desfasurare.html. Rămase deschise: reacția SUA la afirmația lui Zelenski, bugetul Freyja, poziția MApN; citatul «S'il y a un pays qui veut la paix depuis 2014» (titlul Ouest-France) negăsit în text, folosită varianta AP.
 
 2026-12-16 10:00 | dimineata (cu Andrei) | Nota „Meloni: da Ucrainei în 2027, nu în bugetul fix al UE. Consiliul European, amânat” (comunicările din 10 dec.; Consilium: summitul redus la cina cu Modi, MFF în a doua jumătate a lui ianuarie; Sánchez; 45 mld. pentru Ucraina) | articles/meloni-consiliul-european-amanat.html + card | ciorna/meloni-consiliu-2026-12-16 | Așteaptă «publică». Cerută de Andrei. Preia parțial pista „Bugetul UE 2028–2034” de la De preluat (amânarea, confirmată pe consilium.europa.eu).
 ## De preluat
+
+2026-12-16 22:15 | seara (cu Andrei) | După „Scutul fără Patriot” (publicat pe main): piste deschise | coalitia-antibalistica-paris.html | – | DE FĂCUT: reacția Casei Albe sau a Pentagonului la afirmația lui Zelenski că SUA „opresc” livrările de rachete antibalistice; bugetul și primul test Freyja; poziția MApN despre coaliție (România nu e în lista de 13); răspunsul Moscovei și al Kievului la armistițiul propus de Macron, 24 dec.–8 ian.; textul integral al declarațiilor de la Élysée (elysee.fr).
 
 
 
