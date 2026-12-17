@@ -24,13 +24,15 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-17 12:30 | dimineata (cu Andrei) | Trump: veto pe legea dosarelor Epstein (16 dec., înainte de miezul nopții; Massie, 419–4, Senat unanim; anularea, posibil joi) | trump-pana-pe-3-ianuarie.html#act-17-dec-b + În desfășurare | ciorna/trump-epstein-veto-2026-12-17 | Așteaptă «publică». Sesiunea de seară: verifică votul de anulare din Cameră (17 dec.) și adaug-o pe aceeași ramură; mesajul oficial de veto (whitehouse.gov) și AP nu au putut fi citite.
 
 
 
 
 2026-12-16 10:00 | dimineata (cu Andrei) | Nota „Meloni: da Ucrainei în 2027, nu în bugetul fix al UE. Consiliul European, amânat” (comunicările din 10 dec.; Consilium: summitul redus la cina cu Modi, MFF în a doua jumătate a lui ianuarie; Sánchez; 45 mld. pentru Ucraina) | articles/meloni-consiliul-european-amanat.html + card | ciorna/meloni-consiliu-2026-12-16 | Așteaptă «publică». Cerută de Andrei. Preia parțial pista „Bugetul UE 2028–2034” de la De preluat (amânarea, confirmată pe consilium.europa.eu). ATENȚIE (17 dec., dimineata): ciorna spune că summitul a fost redus la cina cu Modi; de fapt, Consiliul European s-a reunit pe 16 dec. seara, cu Zelenski, și a adoptat concluziile EUCO 20/26 (publicate pe main în consiliul-european-apele-romanesti.html). De corectat înainte de publicare.
 ## De preluat
+
+2026-12-17 13:15 | dimineata | Trump: votul de anulare a veto-ului pe legea dosarelor Epstein (vetoul e publicat pe main, trump-pana-pe-3-ianuarie.html#act-17-dec-b) | trump-pana-pe-3-ianuarie.html | – | DE FĂCUT (sesiunea de seară): rezultatul votului din Cameră; data e neclară în surse (Axios: joi dimineață; The Deep Dive: joi; Archyde: vineri); apoi Senatul. Mesajul oficial de veto nu a fost găsit.
+
 
 2026-12-17 13:00 | dimineata (cu Andrei) | Moldova: ministrul Claudiu Năsui, Fondul AFIRM (51% stat, 49% listat la Chișinău și București; dividende în conturi individuale de pensie) | fir nou (Moldova / România) | – | VERIFICAT: numirea, 28 aug. 2026, decret Maia Sandu, cetățenie moldovenească (B1TV); conceptul AFIRM, prezentat pe 15 dec. (MOLDPRES, NewsMaker, TV8). NU SE PROPUNE ÎNCĂ (regula din 4 dec.): e doar concept („Nu este bătut în cuie”), consultări publice, lege la începutul lui 2027; lista companiilor nedefinită; TV8 zice „vânzare 49% din acțiuni”, MOLDPRES/NewsMaker „listare 49% din fond”. DE FĂCUT: aprobarea în Guvernul de la Chișinău sau proiectul de lege; lista companiilor; reacția BVB și a opoziției. Linkuri: https://www.moldpres.md/rom/economie/guvernul-propune-crearea-fondului-afirm-pentru-administrarea-profesionista-a-companiilor-de-stat-listare-la-bursa-si-un-sistem-prin-care-fiecare-cetatean-va-obtine-un-cont-de-economii · https://newsmaker.md/ro/companiile-de-stat-intr-un-fond-unic-listat-la-doua-burse-reforma-prezentata-de-guvern-unde-vor-ajunge-banii-din-privatizari · https://tv8.md/2026/12/15/video-guvernul-vrea-sa-vanda-49-din-actiunile-companiilor-de-stat-banii-ar-urma-sa-ajunga-la-viitorii-pensionari/314514 . Semnal: Sebastian Duma, Facebook (nu e sursă).
 
