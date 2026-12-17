@@ -25,7 +25,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-17 15:40 | sesiune Andrei (seara de 16 dec., continuată) | Infringement ÎCCJ, reacțiile din 17 dec.: Nicușor Dan, Vlad Gheorghe (DREPT, scrisoare deschisă), Ghinea, CSM, partide | articles/infringement-iccj-lin.html, actualizare datată 17 decembrie | ciorna/infringement-iccj-act-17-dec | Cerut de Andrei („E scandal mare”). Scrisă; așteaptă «publică».
+2026-12-17 15:40 | sesiune Andrei (seara de 16 dec., continuată) | Infringement ÎCCJ, reacțiile din 17 dec.: Nicușor Dan, Vlad Gheorghe (DREPT, scrisoare deschisă), Ghinea, CSM, partide | articles/infringement-iccj-lin.html, actualizare datată 17 decembrie | ciorna/infringement-iccj-act-17-dec | Cerut de Andrei („E scandal mare”). Scrisă; așteaptă «publică». 15:45: Andrei: „publicăm diseară pe fluxul normal”. Sesiunea de seară (17 dec.): verifică reacțiile apărute între timp (CSM, Guvern, PSD, PNL, AUR, eventual Plenul CSM convocat) și adaugă-le în aceeași actualizare, cu sursă; rebase pe origin/main; cere «publică»; după publicare intră în rezumatul de seară.
 
 
 
