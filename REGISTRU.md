@@ -16,6 +16,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
+2026-12-17 07:40 | dimineata | Nota „Zelenski: «nu seamănă deloc cu o mediere»” (BFMTV, 16 dec.; schimbul de prizonieri 1.002; Witkoff și Kushner; ambasada SUA) + actualizări 17 dec.: NDAA respinsă a treia oară (205–216), Trump până pe 3 ianuarie, Blocada, Israel | articles/zelenski-nu-seamana-cu-mediere.html; ndaa-blocata-de-doua-ori.html; trump-pana-pe-3-ianuarie.html; blocada-fara-razboi.html; israel-alegeri-fara-majoritate.html | ciorna/dimineata-2026-12-17 | Semnal pentru Zelenski: postarea lui Sorin Popescu, trimisă de Andrei.
+
 
 
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
