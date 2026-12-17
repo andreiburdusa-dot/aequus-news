@@ -24,6 +24,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
+2026-12-17 12:30 | dimineata (cu Andrei) | Trump: veto pe legea dosarelor Epstein (16 dec., înainte de miezul nopții; Massie, 419–4, Senat unanim; anularea, posibil joi) | trump-pana-pe-3-ianuarie.html#act-17-dec-b + În desfășurare | ciorna/trump-epstein-veto-2026-12-17 | Așteaptă «publică». Sesiunea de seară: verifică votul de anulare din Cameră (17 dec.) și adaug-o pe aceeași ramură; mesajul oficial de veto (whitehouse.gov) și AP nu au putut fi citite.
+
 
 
 
