@@ -16,7 +16,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
-2026-12-17 21:50 | seara (cu Andrei) | „Cum s-a ajuns la infringement”: cronologia 2018–2026 la documente (CCR 2018/2022, ÎCCJ 2022/2024, CJUE 18 mai 2021, Lin I, Lin II; DNA/Voineag, Florența, Chiriac/Marinaș, după Liviu Avram, G4Media) | articol nou + infringement-iccj-lin.html | ciorna/infringement-cronologia | Cerut de Andrei. Leagă pista „Factura magistraților și deciziile CCR” (De preluat).
 
 
 
@@ -27,6 +26,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
+
+2026-12-17 23:00 | seara (cu Andrei) | „Cum s-a ajuns la infringementul pentru Înalta Curte: cronologia 2018–2026, la documente” | articles/infringement-cronologia.html + card + În desfășurare, toate, arhivă, România, sitemap | ciorna/infringement-cronologia | Așteaptă «publică». VERIFICAT: CJUE 82/21, 129/23 (Lin I), 105/26 (Lin II); CCR 297/2018 (Digi24), 358/2022 (SpotMedia); ÎCCJ 37/17.06.2024 (titluri ÎCCJ, juridice.ro); Craiova (HotNews, PressHub, Aktual24); CSM 4–3 cu votul lui Chiriac. NEVERIFICAT: completul Deciziei 37/2024 (Savonea?); observațiile din Lin II (Parchetul General absent? hotărârea pe EUR-Lex nu s-a deschis); data recursului retras de DNA în 2025 și citatele „oportunitate”/„99%”; rezultatul strămutărilor din 2019; numărul cauzei Marinaș la CJUE. Prima pagină neatinsă.
 
 
 
