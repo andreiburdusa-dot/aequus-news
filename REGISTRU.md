@@ -16,6 +16,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
+2026-12-17 15:15 | sesiune Andrei (seara de 16 dec., continuată) | Infringement ÎCCJ, reacțiile din 17 dec.: Nicușor Dan, Vlad Gheorghe (DREPT, scrisoare deschisă), Ghinea, CSM, partide | articles/infringement-iccj-lin.html, actualizare datată 17 decembrie | ciorna/infringement-iccj-act-17-dec | Cerut de Andrei („E scandal mare”).
+
 
 
 
