@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 ## Ciornă
 
 
-2026-12-18 07:40 | dimineata | Nota de fond „Bugetul pe 2027 trece fără dezbatere: Grindeanu anunță angajarea răspunderii în săptămâna Crăciunului” + actualizări datate 18 dec.: Blocada fără război (Garda, «nouă fază», patru petroliere, neconfirmat; Jazan; OMI; Elmo), Israel (Hermon; legea Karhi 58–42; Shaked), Trump până pe 3 ianuarie (NDAA: Johnson 72 de ore, Thune; MOFCOM: prelungirea armistițiului, fără durată; Tîhîi: «propuneri noi»; armistițiile 31 dec.–2 ian. și 6–8 ian.) | articles/buget-2027-angajarea-raspunderii.html + card; blocada-fara-razboi.html#act-18-dec; israel-alegeri-fara-majoritate.html#act-18-dec; trump-pana-pe-3-ianuarie.html#act-18-dec; listări, prima pagină (bandă: 4, scos infringementul; casetă: 5, scos trenulețul), sitemap | ciorna/dimineata-2026-12-18 | Așteaptă «publică». VERIFICAT: Grindeanu, news.ro 17 dec. 17:28 (citate directe). Calendarul (18–22 dec.) DOAR din surse (Lumea Politică după Antena 3, NotaBN, Adevărul după Euronews). NEVERIFICAT: proiectul legii bugetului pe mfinante.gov.ro (nepublicat la 07:00); Hermon: 4 morți (sursă ONU, JPost) vs 2 (Guterres); ancheta IDF doar JFeed.
 
 
 
