@@ -16,6 +16,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
+2026-12-18 06:40 | seara (cu Andrei), continuată | Rescrierea notei Meloni pe ce rămâne valabil (fără „Consiliul European, amânat”) | articles/meloni-consiliul-european-amanat.html | ciorna/meloni-consiliu-2026-12-16 | Andrei, 18 dec.: „da” la rescriere. Rămâne ciornă până la «publică».
+
 
 
 
@@ -29,7 +31,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 2026-12-18 07:40 | dimineata | Nota de fond „Bugetul pe 2027 trece fără dezbatere: Grindeanu anunță angajarea răspunderii în săptămâna Crăciunului” + actualizări datate 18 dec.: Blocada fără război (Garda, «nouă fază», patru petroliere, neconfirmat; Jazan; OMI; Elmo), Israel (Hermon; legea Karhi 58–42; Shaked), Trump până pe 3 ianuarie (NDAA: Johnson 72 de ore, Thune; MOFCOM: prelungirea armistițiului, fără durată; Tîhîi: «propuneri noi»; armistițiile 31 dec.–2 ian. și 6–8 ian.) | articles/buget-2027-angajarea-raspunderii.html + card; blocada-fara-razboi.html#act-18-dec; israel-alegeri-fara-majoritate.html#act-18-dec; trump-pana-pe-3-ianuarie.html#act-18-dec; listări, prima pagină (bandă: 4, scos infringementul; casetă: 5, scos trenulețul), sitemap | ciorna/dimineata-2026-12-18 | Așteaptă «publică». VERIFICAT: Grindeanu, news.ro 17 dec. 17:28 (citate directe). Calendarul (18–22 dec.) DOAR din surse (Lumea Politică după Antena 3, NotaBN, Adevărul după Euronews). NEVERIFICAT: proiectul legii bugetului pe mfinante.gov.ro (nepublicat la 07:00); Hermon: 4 morți (sursă ONU, JPost) vs 2 (Guterres); ancheta IDF doar JFeed.
 
-2026-12-17 23:00 | seara (cu Andrei) | „Cum s-a ajuns la infringementul pentru Înalta Curte: cronologia 2018–2026, la documente” | articles/infringement-cronologia.html + card + În desfășurare, toate, arhivă, România, sitemap | ciorna/infringement-cronologia | Așteaptă «publică». VERIFICAT: CJUE 82/21, 129/23 (Lin I), 105/26 (Lin II); CCR 297/2018 (Digi24), 358/2022 (SpotMedia); ÎCCJ 37/17.06.2024 (titluri ÎCCJ, juridice.ro); Craiova (HotNews, PressHub, Aktual24); CSM 4–3 cu votul lui Chiriac. NEVERIFICAT: completul Deciziei 37/2024 (Savonea?); observațiile din Lin II (Parchetul General absent? hotărârea pe EUR-Lex nu s-a deschis); data recursului retras de DNA în 2025 și citatele „oportunitate”/„99%”; rezultatul strămutărilor din 2019; numărul cauzei Marinaș la CJUE. Prima pagină neatinsă.
 
 
 
@@ -38,7 +39,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 
-2026-12-16 10:00 | dimineata (cu Andrei) | Nota „Meloni: da Ucrainei în 2027, nu în bugetul fix al UE. Consiliul European, amânat” (comunicările din 10 dec.; Consilium: summitul redus la cina cu Modi, MFF în a doua jumătate a lui ianuarie; Sánchez; 45 mld. pentru Ucraina) | articles/meloni-consiliul-european-amanat.html + card | ciorna/meloni-consiliu-2026-12-16 | Așteaptă «publică». Cerută de Andrei. Preia parțial pista „Bugetul UE 2028–2034” de la De preluat (amânarea, confirmată pe consilium.europa.eu). ATENȚIE (17 dec., dimineata): ciorna spune că summitul a fost redus la cina cu Modi; de fapt, Consiliul European s-a reunit pe 16 dec. seara, cu Zelenski, și a adoptat concluziile EUCO 20/26 (publicate pe main în consiliul-european-apele-romanesti.html). De corectat înainte de publicare. 17 dec., 20:40, seara: Andrei a cerut „publică tot”; ținută deoparte din cauza erorii de mai sus (titlul „Consiliul European, amânat” e contrazis de EUCO 20/26); îi cer lui Andrei decizia: rescrisă sau abandonată.
 ## De preluat
 
 2026-12-18 07:40 | dimineata | Piste de azi, nescrise | – | – | (1) Clusterele 4 și 5, Ucraina și Moldova: conferințele interguvernamentale programate azi, 18 dec. (Byrne, pollar.news, AI, după La Razón/RTBF); de confirmat pe consilium.europa.eu și reacția Bucureștiului (vezi rândul din 17 dec., 17:45). (2) Nicușor Dan, Bruxelles, 17 dec.: „Este principala mea preocupare în prima parte a anului 2027” (influența rusă, gds.ro https://www.gds.ro/Actualitate/2026-12-17/nicusor-dan-combaterea-influentei-ruse-si-a-campaniilor-de-dezinformare-prioritate-in-prima-parte-a-anului-2027/) și „nu cred că Rusia își dorește în acest moment o încetare a focului” (newsrecorder.ro https://www.newsrecorder.ro/nicusor-dan-optimism/); de verificat pe presidency.ro. (3) Eisenkot s-a întâlnit cu Huckabee înaintea vizitei în SUA: doar în descrierea live-ului JPost, data vizitei necunoscută. (4) Abrudean (PNL) despre buget: „Construit pe cifre umflate...” doar teaser ziare.com, nedatat. (5) Brentul pe 17 dec.: necitit.
