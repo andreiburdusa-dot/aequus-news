@@ -31,7 +31,7 @@
     .flash-in { max-width: var(--max-width); margin: 0 auto; padding: 0.55rem var(--space-md); display: flex; gap: 0.9rem; align-items: center; }
     .flash-tag { flex: 0 0 auto; font-weight: 700; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; background: #fff; color: #a8141f; padding: 0.12rem 0.45rem; border-radius: 2px; }
     .flash-win { flex: 1 1 auto; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); }
-    .flash-track { display: flex; width: max-content; animation: flashRun 70s linear infinite; }
+    .flash-track { display: flex; width: max-content; animation: flashRun 32s linear infinite; }
     .flash-win:hover .flash-track, .flash-win:focus-within .flash-track { animation-play-state: paused; }
     .flash-seq { display: flex; align-items: center; white-space: nowrap; }
     .flash-seq a { color: #fff; text-decoration: none; }
@@ -40,7 +40,8 @@
     @keyframes flashRun { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     @media (prefers-reduced-motion: reduce) {
       .flash-track { animation: none; width: auto; }
-      .flash-seq { white-space: normal; flex-wrap: wrap; }
+      .flash-seq { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .flash-seq a ~ a, .flash-seq .sep { display: none; }
       .flash-seq[aria-hidden="true"] { display: none; }
     }
     .mh { background: #0a0a0f; color: #e8e4d8; border-bottom: 3px solid #c9a961; background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px); background-size: 40px 40px; }
@@ -63,7 +64,7 @@
       .mh-nav::-webkit-scrollbar { display: none; }
       .mh-nav a { flex: 0 0 auto; }
       .flash-in { font-size: 0.8rem; gap: 0.6rem; }
-      .flash-track { animation-duration: 55s; }
+      .flash-track { animation-duration: 26s; }
     }
 
     .cov { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--space-md) var(--space-xl); }
@@ -216,7 +217,7 @@
       <span class="flash-tag">Ultima oră</span>
       <div class="flash-win">
         <div class="flash-track">
-          <span class="flash-seq"><a href="/articles/buget-2027-angajarea-raspunderii.html">Bugetul pe 2027, prin angajarea răspunderii: Grindeanu, joi, „va fi prin angajarea răspunderii”. Ședința comună, marți, 22 decembrie, după surse. Trei zile pentru moțiune</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/consiliul-european-apele-romanesti.html">Consiliul European, 16 decembrie: concluziile despre Ucraina condamnă atacurile rusești din Marea Neagră „inclusiv lângă apele românești și bulgare”. Veto-ul Ungariei, ridicat? Neconfirmat</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/zelenski-nu-seamana-cu-mediere.html">Zelenski, despre declarațiile lui Trump de la G20: „nu seamănă deloc cu o mediere”. Schimbul de prizonieri, 1.002, nu 1.702</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/ndaa-blocata-de-doua-ori.html#act-17-dec">Legea apărării, care numește România, respinsă a treia oară în Cameră: 205–216. Termenul: 3 ianuarie</a><span class="sep" aria-hidden="true">◆</span></span><span class="flash-seq" aria-hidden="true"><a href="/articles/buget-2027-angajarea-raspunderii.html">Bugetul pe 2027, prin angajarea răspunderii: Grindeanu, joi, „va fi prin angajarea răspunderii”. Ședința comună, marți, 22 decembrie, după surse. Trei zile pentru moțiune</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/consiliul-european-apele-romanesti.html">Consiliul European, 16 decembrie: concluziile despre Ucraina condamnă atacurile rusești din Marea Neagră „inclusiv lângă apele românești și bulgare”. Veto-ul Ungariei, ridicat? Neconfirmat</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/zelenski-nu-seamana-cu-mediere.html">Zelenski, despre declarațiile lui Trump de la G20: „nu seamănă deloc cu o mediere”. Schimbul de prizonieri, 1.002, nu 1.702</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/ndaa-blocata-de-doua-ori.html#act-17-dec">Legea apărării, care numește România, respinsă a treia oară în Cameră: 205–216. Termenul: 3 ianuarie</a><span class="sep" aria-hidden="true">◆</span></span>
+          <span class="flash-seq"><a href="/articles/buget-2027-angajarea-raspunderii.html">Bugetul pe 2027 trece prin angajarea răspunderii</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/consiliul-european-apele-romanesti.html">Consiliul European numește „apele românești”</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/zelenski-nu-seamana-cu-mediere.html">Zelenski: „nu seamănă deloc cu o mediere”</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/ndaa-blocata-de-doua-ori.html#act-17-dec">Legea care numește România, respinsă a treia oară</a><span class="sep" aria-hidden="true">◆</span></span><span class="flash-seq" aria-hidden="true"><a href="/articles/buget-2027-angajarea-raspunderii.html">Bugetul pe 2027 trece prin angajarea răspunderii</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/consiliul-european-apele-romanesti.html">Consiliul European numește „apele românești”</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/zelenski-nu-seamana-cu-mediere.html">Zelenski: „nu seamănă deloc cu o mediere”</a><span class="sep" aria-hidden="true">◆</span><a href="/articles/ndaa-blocata-de-doua-ori.html#act-17-dec">Legea care numește România, respinsă a treia oară</a><span class="sep" aria-hidden="true">◆</span></span>
         </div>
       </div>
     </div>
