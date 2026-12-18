@@ -16,7 +16,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
-2026-12-18 06:40 | seara (cu Andrei), continuată | Rescrierea notei Meloni pe ce rămâne valabil (fără „Consiliul European, amânat”) | articles/meloni-consiliul-european-amanat.html | ciorna/meloni-consiliu-2026-12-16 | Andrei, 18 dec.: „da” la rescriere. Rămâne ciornă până la «publică».
 
 
 
@@ -28,6 +27,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
+
+2026-12-18 06:55 | seara (cu Andrei), continuată | Nota „Meloni: bani pentru Ucraina în 2027, dar nu ca linie fixă în bugetul UE. Decizia pe bani, mutată în ianuarie” (rescrisă: fără „Consiliul European, amânat”; adăugate EUCO 20/26, 90 de mld., Costa: decizia în ianuarie) | articles/meloni-ucraina-2027-buget.html + card + UE, toate, arhivă, În desfășurare, sitemap | ciorna/meloni-2026-12-18 | Așteaptă «publică». Înlocuiește ramura veche ciorna/meloni-consiliu-2026-12-16, care nu se mai publică. Prima pagină neatinsă.
 
 2026-12-18 07:40 | dimineata | Nota de fond „Bugetul pe 2027 trece fără dezbatere: Grindeanu anunță angajarea răspunderii în săptămâna Crăciunului” + actualizări datate 18 dec.: Blocada fără război (Garda, «nouă fază», patru petroliere, neconfirmat; Jazan; OMI; Elmo), Israel (Hermon; legea Karhi 58–42; Shaked), Trump până pe 3 ianuarie (NDAA: Johnson 72 de ore, Thune; MOFCOM: prelungirea armistițiului, fără durată; Tîhîi: «propuneri noi»; armistițiile 31 dec.–2 ian. și 6–8 ian.) | articles/buget-2027-angajarea-raspunderii.html + card; blocada-fara-razboi.html#act-18-dec; israel-alegeri-fara-majoritate.html#act-18-dec; trump-pana-pe-3-ianuarie.html#act-18-dec; listări, prima pagină (bandă: 4, scos infringementul; casetă: 5, scos trenulețul), sitemap | ciorna/dimineata-2026-12-18 | Așteaptă «publică». VERIFICAT: Grindeanu, news.ro 17 dec. 17:28 (citate directe). Calendarul (18–22 dec.) DOAR din surse (Lumea Politică după Antena 3, NotaBN, Adevărul după Euronews). NEVERIFICAT: proiectul legii bugetului pe mfinante.gov.ro (nepublicat la 07:00); Hermon: 4 morți (sursă ONU, JPost) vs 2 (Guterres); ancheta IDF doar JFeed.
 
