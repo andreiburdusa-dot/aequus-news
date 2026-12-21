@@ -16,9 +16,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
-2026-12-21 06:50 | dimineata | Iran: atacurile cu drone asupra petrolierelor de la Basra (16 și 20 dec.), pomparea oprită; Garda: încă două sau patru petroliere „pe mine” | blocada-fara-razboi.html#act-21-dec (articol de fond) | ciorna/dimineata-2026-12-21 | –
-2026-12-21 06:50 | dimineata | Cuba: CNN, 17 dec., planificare militară la nivel înalt pentru o posibilă operațiune; Díaz-Canel, 19 dec. (preluat de la „De preluat”) | trump-pana-pe-3-ianuarie.html#act-21-dec | ciorna/dimineata-2026-12-21 | –
-2026-12-21 06:50 | dimineata | Israel: protestele violente de la Tel Aviv, 19 dec. (șase polițiști răniți), Netanyahu cere căderea guvernului | israel-alegeri-fara-majoritate.html#act-21-dec | ciorna/dimineata-2026-12-21 | –
 
 
 
@@ -31,6 +28,9 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
+2026-12-21 06:50 | dimineata | Iran: atacurile cu drone asupra petrolierelor de la Basra (16 și 20 dec.), pomparea oprită; Garda: încă două sau patru petroliere „pe mine” | blocada-fara-razboi.html#act-21-dec (articol de fond) | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
+2026-12-21 06:50 | dimineata | Cuba: CNN, 17 dec., planificare militară la nivel înalt pentru o posibilă operațiune; Díaz-Canel, 19 dec. (preluat de la „De preluat”) | trump-pana-pe-3-ianuarie.html#act-21-dec | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
+2026-12-21 06:50 | dimineata | Israel: protestele violente de la Tel Aviv, 19 dec. (șase polițiști răniți), Netanyahu cere căderea guvernului | israel-alegeri-fara-majoritate.html#act-21-dec | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
 
 
 
@@ -43,6 +43,8 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## De preluat
 
+2026-12-21 | dimineata (cu Andrei) | Bilanțul anului Nicușor Dan, lună de lună, pe documente | articol nou (seria Capturarea; continuă tabelul semnăturilor din seria-capturarea-XL.html) | – | CERUT DE ANDREI pe 21 dec. („și eu aș face pe aequus un bilanț”); ziua de publicare o alege el (sâmbătă pentru duminică, 27 dec., sau între Crăciun și Revelion). Semnal: postarea Danei Hering (Facebook), doar ca listă de verificat, nu ca sursă. DE FĂCUT: decrete și legi promulgate (presidency.ro, Monitorul Oficial); Kelemen Hunor despre indicația de la Cotroceni la desemnarea lui Veștea (Andrei l-a auzit; de găsit înregistrarea sau articolul, citat exact); ancheta G4Media despre Pahonțu (sursă numită, scriem doar ce documentează); mesajul lui Nicușor Dan despre Revoluție/Timișoara: de verificat pe presidency.ro și de scris „până la data și ora X”; Dumbrava, Fritz/ANI, salarizarea unitară, conferința din noiembrie, infringementul din 16 dec. sunt deja în arhiva aequus. Judecata lui Andrei („mare greșeală”) doar la Interpretare.
+2026-12-21 | dimineata | Trump: Senatul ar fi respins-o pe Nate Morris (ambasador în Columbia), 44–54, cu șapte republicani contra (Al Jazeera, după aroundprague.cz) | trump-pana-pe-3-ianuarie.html | – | NEVERIFICAT la sursa primară (votul pe senate.gov, numele celor șapte). Fox News și Daily Wire (titluri, nedeschise): senatori republicani care pleacă blochează nominalizări. De verificat înainte de propunere.
 2026-12-21 | sesiune Andrei | „Legoland”: rețeaua secretă de servicii europene (MIVD și Comandamentul Cibernetic olandez; Marea Britanie în frunte, după The Telegraph) care dă informații Kievului și face sabotaj cibernetic contra Rusiei | fir nou (Rusia și Europa) | – | NU SE PROPUNE ÎNCĂ: Andrei a cerut pe 21 dec. doar s-o ținem minte, „sigur va mai ieși la suprafață”; se propune la primul fapt nou. VERIFICAT (presă secundară): Volkskrant, 15 dec. (Modderkolk, Meindertsma); Ministerul Apărării a cerut în instanță oprirea unor pasaje, compromis la ședință; Yeşilgöz-Zegerius a informat Camera în scris; miniștrii și comisia de control nu știau, după Volkskrant; Peskov: n-a citit articolul (parafrază, Meduza). NECONFIRMAT: componența (lista „North Sea 6”: Telegraph; Volkskrant nu numește alte țări); sabotaj fizic (doar cibernetic e sigur); IISS +16%; „contramăsurile” ruse. NECITIT: Volkskrant (https://www.volkskrant.nl/buitenland/secret-european-intelligence-network-is-disrupting-russian-war-machine~ba5bfe96/), Telegraph, NOS, comunicatul defensie.nl din 15 dec. Linkuri citite: https://meduza.io/en/feature/2026/12/17/the-dutch-defense-ministry-went-to-court-to-block-parts-of-a-newspaper-report-on-legoland-a-secret-european-spy-network-that-hacks-russian-military-infrastructure · https://balticsentinel.eu/8602259/who-s-behind-legoland-the-secret-european-spy-network-helping-ukraine-sabotage-russia · https://euromaidanpress.com/2026/12/16/legoland-secret-european-spy-network-goes-after-russias-war-machine-dutch-paper-reports/ . Semnal: Marcela Feraru-Messager, Facebook.
 
 
