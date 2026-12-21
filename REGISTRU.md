@@ -28,9 +28,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 
-2026-12-21 06:50 | dimineata | Iran: atacurile cu drone asupra petrolierelor de la Basra (16 și 20 dec.), pomparea oprită; Garda: încă două sau patru petroliere „pe mine” | blocada-fara-razboi.html#act-21-dec (articol de fond) | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
-2026-12-21 06:50 | dimineata | Cuba: CNN, 17 dec., planificare militară la nivel înalt pentru o posibilă operațiune; Díaz-Canel, 19 dec. (preluat de la „De preluat”) | trump-pana-pe-3-ianuarie.html#act-21-dec | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
-2026-12-21 06:50 | dimineata | Israel: protestele violente de la Tel Aviv, 19 dec. (șase polițiști răniți), Netanyahu cere căderea guvernului | israel-alegeri-fara-majoritate.html#act-21-dec | ciorna/dimineata-2026-12-21 | Ciornă împinsă la 07:30; așteaptă «publică». Carduri și pagini de distribuire: basra-21-dec.html, cuba-21-dec.html, israel-21-dec.html.
 
 
 
