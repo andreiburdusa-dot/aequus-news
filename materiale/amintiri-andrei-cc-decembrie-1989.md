@@ -98,3 +98,10 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - Completare (22 dec. 2026): „Am plecat o echipă, i-am găsit și i-am luat cu noi. Înăuntru funcție de ce s-a hotărât, dar nu de către mine, fie au rămas, fie au fost dezarmați și trimiși acasă.”
 - DE LĂMURIT CU ANDREI (fără grabă, doar dacă vrea): camionul (al cui, unde oprit); cine hotăra înăuntru. Ziua nu se fixează din memorie.
 - DE VERIFICAT (doar dacă se scrie): relatări documentate despre distribuirea sau capturarea de arme din camioane în zona Pieței Palatului, 22–24 dec. 1989 (rechizitoriul Revoluției, IRRD).
+
+### Jurnaliștii străini și pistolul automat
+
+- Povestit pe 22 dec. 2026: „La un moment dat au apărut jurnaliști străini în CC care filmau revoluția. Cred că era și o echipă sârbă. Ăștia au filmat cum mă luptam eu cu unul de acolo care să ia un pistol automat. A câștigat el, dar exact când îl filmau sârbii s-a împușcat singur în picior.”
+- „Filmările alea din CC nu au mai apărut niciodată. Am înțeles că un avion în care erau jurnaliști cu materiale filmate în Revoluție a fost doborât pe undeva prin Oltenia. Toate materialele alea s-au pierdut, inclusiv bătaia mea pentru posesia unui pistol automat.”
+- STATUT: avionul doborât e ce „a înțeles” Andrei (din auzite), nu amintire directă; nu se publică așa.
+- DE VERIFICAT (pistă bună, doar cu acordul lui Andrei): (1) dacă în dec. 1989 – ian. 1990 a căzut sau a fost doborât un avion cu jurnaliști străini în sudul României (Oltenia), data, victimele, ce se știe oficial; (2) ce echipe iugoslave (TV Beograd, TV Zagreb, TV Novi Sad etc.) au filmat în București și în clădirea CC; (3) arhivele lor (RTS și celelalte), dacă filmările din CC există totuși acolo. Dacă s-ar găsi, ar fi o probă independentă pentru scenă.
