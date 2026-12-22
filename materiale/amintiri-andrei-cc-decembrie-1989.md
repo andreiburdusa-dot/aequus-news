@@ -60,6 +60,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 
 - Povestit pe 22 dec. 2026, ca răspuns la un text al lui Cornel Ivanciuc despre autospecialele cu difuzoare ale UM 02348 din Piața Palatului, pe 21 decembrie: „o mașină din asta a apărut și în 22. Era un fel de dubiță cu o cabină ciudată de lemn, cu multe difuzoare pe ea. De acolo a apărut și Dan Iosif. Un alt personaj-cheie din perioada aia.”
 - „Cheia Revoluției rămâne în continuare sub lacăt la MApN.”
+- „Alea nu răspândeau lumea în 22. Alea chemau la revoltă. Nu știu la ce au folosit în 21, dar știu ce au făcut în 22. Și atunci, ca și acum, mi s-au părut niște mașini foarte ciudate. De obicei mașinile au tablă pe ele. Asta avea cutia din spate de lemn și era pătrățoasă. Pe ea erau multe pâlnii de difuzoare.”
 
 ### Când a plecat din CC, în cartier
 
