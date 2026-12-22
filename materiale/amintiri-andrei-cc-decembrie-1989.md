@@ -84,5 +84,6 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Avea aceeași panică și disperare care m-a încercat și pe mine la un moment dat, dar în alt fragment al acestei perioade.”
 - „Era mic de înălțime și avea un parpalac gri deschis pe el. Stătea tot timpul îmbrăcat și înfofolit și se ghemuise sub birou și-mi cerea să nu-i las să îl ia.”
 - „Nu a venit nimeni să îl ia. Nici nu putea, că nu avea cum intra.” (de legat de ușile blindate duble ale secretariatului, unde stătea Andrei: „Practic nu puteai trece de mine dacă nu te lăsam.”)
-- DE LĂMURIT CU ANDREI: dacă semnătura de pe legitimația de hârtie e a lui Mazilu („un om care a avut un rol în evenimentele acelea și pe care l-am ascuns”); ziua și ora; cine i-a spus de colonel; dacă l-a recunoscut atunci sau mai târziu.
+- CONFIRMAT de Andrei (22 dec. 2026): „El mi-a semnat legitimația” — semnătura de pe legitimația de hârtie (vezi mai sus) e a lui Dumitru Mazilu.
+- DE LĂMURIT CU ANDREI: ziua și ora; cine i-a spus de colonel; dacă l-a recunoscut atunci sau mai târziu.
 - DE VERIFICAT (doar dacă se scrie): ce spune Mazilu însuși despre acele ore în CC, în cărțile și declarațiile lui (de ex. „Revoluția furată”) și în dosarul Revoluției; funcția lui în CFSN și data plecării din FSN.
