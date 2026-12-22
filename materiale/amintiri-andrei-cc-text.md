@@ -18,7 +18,7 @@ Am intrat în CC și în echipele lor ca „studentul din Timișoara”. Pe vrem
 
 În clădire, postul meu era la intrarea în secretariat, direct din holul mare. Cred că era secretariatul care îi deservea pe amândoi, și pe el, și pe ea. Ușile erau mari, înalte, blindate și duble, legate între ele cu bare de oțel curbate. Practic nu puteai trece de mine dacă nu te lăsam. În stânga se intra în biroul 1, de unde treceai în celebrul balcon. În dreapta, în biroul 2.
 
-Toți cei care au trecut spre balcon au trecut prin fața mitralierei mele. Habar n-aveam cine erau, la ora aia. Am aflat abia când am ajuns acasă și am văzut televizorul. Era o mare discrepanță între ce se vedea la televizor și ce trăiam noi acolo. Parcă erau două piese diferite.
+Toți cei care au trecut spre balcon au trecut prin fața mitralierei mele. Habar n-aveam cine erau, la ora aia. Am aflat abia când am ajuns acasă și am văzut ce se transmitea la televizor. Era o mare discrepanță între ce se vedea la televizor și ce trăiam noi acolo. Parcă erau două piese diferite.
 
 Cineva organiza tot ce se întâmpla acolo, dar nu știu cine. La fiecare ușă era cineva de pază, și fiecare avea altă parolă. Fără parolă nu treceai. Cine stăpânea tot sistemul ăsta nu știu nici azi. Noi, cei care am fost în mijlocul evenimentelor, am fost de fapt niște pioni pe o tablă de șah.
 
