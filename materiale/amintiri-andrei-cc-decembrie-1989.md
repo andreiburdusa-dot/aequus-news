@@ -18,3 +18,10 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 ### Inginerul (24–25 decembrie 1989)
 
 Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
+
+### Ușile, parolele și postul lui Andrei
+
+- „Cineva organiza tot ce se întâmpla acolo, dar nu știu să spun cine. Cert e că la fiecare ușă era cineva de pază și fiecare avea o altă parolă. Fără parolă nu puteai să treci dincolo de ușă. Dar cine stăpânea acest întreg sistem nu știu.”
+- „Eu eram în punctul cel mai important din punct de vedere al comunicării, pentru că era intrarea în secretariatul [cuvânt neclar în mesaj: „de extreme”; de lămurit cu Andrei] direct din holul mare. Ușile erau mari, înalte, blindate și duble, legate între ele cu niște bare de oțel curbate. Practic nu puteai trece de mine dacă nu te lăsam.”
+- „De acolo, în stânga se intra în biroul 1, de unde treceai în celebrul balcon; în dreapta intrai în biroul 2. Eu aveam acces practic doar în biroul 1 și 2.”
+- „Dar acolo au fost niște lupte între niște facțiuni ale armatei, cred eu. Era o luptă pentru putere. Dar nu știu cine cu cine se lupta.”
