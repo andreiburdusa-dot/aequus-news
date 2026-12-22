@@ -26,11 +26,12 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 ### Incendiul Bibliotecii Centrale Universitare
 
 - „Știu când a luat foc biblioteca și am văzut episodul. Și l-am văzut și pe cel care a dat foc. Dar l-am văzut ca umbră. Eram prea departe să pot desluși chipuri. Dar cineva a dat foc la acoperiș și eu l-am văzut de la fereastra de la etajul I.”
-- CE A VĂZUT ȘI CE NU (din cuvintele lui): a văzut o siluetă, un om, la acoperișul bibliotecii, în momentul incendiului; nu i-a văzut chipul; a privit de la o fereastră de la etajul I al CC. Ora, data exactă și alte detalii nu le-a dat încă. Cauza incendiului BCU e disputată; mărturia lui nu se publică și nu se prezintă ca fapt stabilit fără acordul lui și fără confruntare cu Dosarul Revoluției.
+- CE A VĂZUT ȘI CE NU (din cuvintele lui): a văzut o siluetă, un om, la acoperișul bibliotecii, în momentul incendiului; nu i-a văzut chipul; a privit de la o fereastră de la etajul I al CC. Despre când: „Nu-mi aduc aminte. Și nici nu aveam ceas. Cred că era ori noaptea dintre 23 spre 24, sau 24 spre 25. Probabil prima noapte. Nu știu ore. Acolo nu trăiai decât haosul întunericului.” DE VERIFICAT: relatările curente dau incendiul BCU în noaptea de 22 spre 23 decembrie; diferența se notează, nu se corectează în mărturie (Andrei n-avea ceas și nopțile se amestecau). Cauza incendiului BCU e disputată; mărturia lui nu se publică și nu se prezintă ca fapt stabilit fără acordul lui și fără confruntare cu Dosarul Revoluției.
 
 ### Inginerul (24–25 decembrie 1989)
 
 Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
+- „Uneori ne mai pierdeam cu firea și intram în panică. Într-o astfel de noapte inginerul m-a îmbărbătat și m-a repus în funcțiune. Sunt momente în război când îți cedează nervii.”
 
 ### De ce s-a dus
 
