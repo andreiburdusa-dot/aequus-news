@@ -29,4 +29,5 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 ### Legitimația de hârtie
 
 - „La un moment dat s-au făcut din hârtie un fel de legitimații. Pe a mea încă o mai am.”
+- „Nu e ștampilă. E o semnătură a unui om care a avut un rol în evenimentele acelea și pe care l-am ascuns.” Andrei: „e episod de film”; urmează să-l descrie.
 - DE URMAT: următoarea amintire e legată de legitimație; Andrei o povestește când o găsește. Dacă trimite o fotografie, se păstrează aici, cu descrierea lui.
