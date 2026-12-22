@@ -19,6 +19,10 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 
 Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
 
+### De ce s-a dus
+
+- „Eu nu-mi pot explica de ce am vrut eu neapărat să particip la evenimentele alea. Familia mea de atunci s-a rugat de mine cu cerul și cu pământul să nu mă duc. De ce m-am dus nu știu să spun.”
+
 ### Ușile, parolele și postul lui Andrei
 
 - „Cineva organiza tot ce se întâmpla acolo, dar nu știu să spun cine. Cert e că la fiecare ușă era cineva de pază și fiecare avea o altă parolă. Fără parolă nu puteai să treci dincolo de ușă. Dar cine stăpânea acest întreg sistem nu știu.”
