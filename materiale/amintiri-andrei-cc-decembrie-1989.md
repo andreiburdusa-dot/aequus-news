@@ -95,5 +95,6 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 ### Armele din piață
 
 - Povestit pe 22 dec. 2026: „La un moment dat am fost în piață să luăm armele de la niște zevzeci care apucaseră niște pistoale automate dintr-un camion din ăsta cu arme care fusese oprit pe drum și trăgeau aiurea în piață.”
-- DE LĂMURIT CU ANDREI (fără grabă): cu cine a ieșit, cum s-a încheiat (au predat armele?), ce s-a făcut cu ele; camionul (al cui, unde oprit). Ziua nu se fixează din memorie.
+- Completare (22 dec. 2026): „Am plecat o echipă, i-am găsit și i-am luat cu noi. Înăuntru funcție de ce s-a hotărât, dar nu de către mine, fie au rămas, fie au fost dezarmați și trimiși acasă.”
+- DE LĂMURIT CU ANDREI (fără grabă, doar dacă vrea): camionul (al cui, unde oprit); cine hotăra înăuntru. Ziua nu se fixează din memorie.
 - DE VERIFICAT (doar dacă se scrie): relatări documentate despre distribuirea sau capturarea de arme din camioane în zona Pieței Palatului, 22–24 dec. 1989 (rechizitoriul Revoluției, IRRD).
