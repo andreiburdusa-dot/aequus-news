@@ -4,7 +4,7 @@
 
 ---
 
-Nu mai pot pune zilele acelea în ordine. S-au amestecat. N-aveam ceas, nu dormeam, nopțile curgeau una în alta. Îmi rămân scene, nu un calendar. Le spun așa cum le am.
+Nu mai pot pune zilele acelea în ordine. S-au amestecat. N-aveam ceas, nu dormeam, nopțile și zilele curgeau una din alta. Îmi rămân scene, nu un calendar. Le spun așa cum le am.
 
 ◆
 
