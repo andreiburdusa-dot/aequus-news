@@ -56,6 +56,11 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „De acolo, în stânga se intra în biroul 1, de unde treceai în celebrul balcon; în dreapta intrai în biroul 2. Eu aveam acces practic doar în biroul 1 și 2.”
 - „Dar acolo au fost niște lupte între niște facțiuni ale armatei, cred eu. Era o luptă pentru putere. Dar nu știu cine cu cine se lupta.”
 
+### Dubița cu difuzoare (22 decembrie)
+
+- Povestit pe 22 dec. 2026, ca răspuns la un text al lui Cornel Ivanciuc despre autospecialele cu difuzoare ale UM 02348 din Piața Palatului, pe 21 decembrie: „o mașină din asta a apărut și în 22. Era un fel de dubiță cu o cabină ciudată de lemn, cu multe difuzoare pe ea. De acolo a apărut și Dan Iosif. Un alt personaj-cheie din perioada aia.”
+- „Cheia Revoluției rămâne în continuare sub lacăt la MApN.”
+
 ### Când a plecat din CC, în cartier
 
 - „Când am plecat din CC și am ajuns în cartier, am rămas șocat să realizez că acolo toată lumea ducea o viață normală, ieșeau la piață, mergeau la magazine. Războiul era, de fapt, doar în câteva puncte unde se lupta pentru putere.” (Povestit pe 22 dec. 2026, ca răspuns la postarea lui Dan Alexe, „Revoluția post festum”, despre Timișoara, 22–23 dec.: în centru se trăgea, pe străzile din jur magazinele erau deschise.)
