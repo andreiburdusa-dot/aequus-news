@@ -87,5 +87,13 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - CONFIRMAT de Andrei (22 dec. 2026): „El mi-a semnat legitimația” — semnătura de pe legitimația de hârtie (vezi mai sus) e a lui Dumitru Mazilu.
 - Completare de la Andrei (22 dec. 2026): „Nu știu să-ți spun pe zile ce în ce zi s-a întâmplat. Nu mai pot să le pun cronologic. Mi s-au amestecat.” Despre colonel: „cred că Bucur i-a zis el, dar nu mai sunt sigur”; „el mi-a spus-o” (Mazilu însuși). „Tremura tot de frică. Chiar îi era frică de moarte.”
 - REGULĂ: numele colonelului („Bucur”) e o amintire nesigură a lui Andrei, relatată de Mazilu; nu se publică și nu se atribuie nimănui. Ziua nu se fixează din memorie; dacă e nevoie, se încadrează doar din surse (ce spune Mazilu despre zilele lui în CC).
-- DE LĂMURIT CU ANDREI: dacă l-a recunoscut atunci sau mai târziu; fotografia legitimației.
+- Completare de la Andrei (22 dec. 2026): „Pe el l-am știut de la început că s-a prezentat și cred că îl văzusem și la TVR, dar nu sunt sigur dacă l-am văzut înainte sau după.”
+- „Legitimațiile de la etajul I erau toate semnate de el. Aveam nevoie de legitimații pentru că tot intram și ieșeam din CC pentru diverse chestiuni.”
+- DE LĂMURIT CU ANDREI: fotografia legitimației.
 - DE VERIFICAT (doar dacă se scrie): ce spune Mazilu însuși despre acele ore în CC, în cărțile și declarațiile lui (de ex. „Revoluția furată”) și în dosarul Revoluției; funcția lui în CFSN și data plecării din FSN.
+
+### Armele din piață
+
+- Povestit pe 22 dec. 2026: „La un moment dat am fost în piață să luăm armele de la niște zevzeci care apucaseră niște pistoale automate dintr-un camion din ăsta cu arme care fusese oprit pe drum și trăgeau aiurea în piață.”
+- DE LĂMURIT CU ANDREI (fără grabă): cu cine a ieșit, cum s-a încheiat (au predat armele?), ce s-a făcut cu ele; camionul (al cui, unde oprit). Ziua nu se fixează din memorie.
+- DE VERIFICAT (doar dacă se scrie): relatări documentate despre distribuirea sau capturarea de arme din camioane în zona Pieței Palatului, 22–24 dec. 1989 (rechizitoriul Revoluției, IRRD).
