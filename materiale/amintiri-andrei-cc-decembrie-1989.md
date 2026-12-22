@@ -25,3 +25,8 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Eu eram în punctul cel mai important din punct de vedere al comunicării, pentru că era intrarea în secretariatul [lămurit de Andrei: „Cred că era secretariatul care îi deservea pe amândoi. Și pe el, și pe ea.”] direct din holul mare. Ușile erau mari, înalte, blindate și duble, legate între ele cu niște bare de oțel curbate. Practic nu puteai trece de mine dacă nu te lăsam.”
 - „De acolo, în stânga se intra în biroul 1, de unde treceai în celebrul balcon; în dreapta intrai în biroul 2. Eu aveam acces practic doar în biroul 1 și 2.”
 - „Dar acolo au fost niște lupte între niște facțiuni ale armatei, cred eu. Era o luptă pentru putere. Dar nu știu cine cu cine se lupta.”
+
+### Legitimația de hârtie
+
+- „La un moment dat s-au făcut din hârtie un fel de legitimații. Pe a mea încă o mai am.”
+- DE URMAT: următoarea amintire e legată de legitimație; Andrei o povestește când o găsește. Dacă trimite o fotografie, se păstrează aici, cu descrierea lui.
