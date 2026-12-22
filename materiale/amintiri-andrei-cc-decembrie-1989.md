@@ -15,6 +15,13 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 - „Nu întreba cu cine ne luptam, că nu știu. Cineva încerca să intre peste noi în CC și noi ne apăram. Atunci credeam că sunt teroriști. Abia mai târziu am realizat că fusese o luptă între diverse structuri. Eu cred că adevărul adevărat nu-l vom afla niciodată.”
 - „A fost o perioadă foarte grea.”
 
+### Nopțile de asalt
+
+- „Frica e groaznică. Teama de a rămâne fără gloanțe când toată noaptea se trăgea din toate direcțiile era cumplită.”
+- „CC-ul e o clădire în formă de H, iar cei care luau cu asalt clădirea veneau de undeva din spate și intrau pe geamurile de la etajul I. În spate era o platformă care dădea la etaj. Noaptea se dădeau lupte între cei din interior și cei care veneau să cucerească clădirea.”
+- „În realitate era un haos. Trăgeai în tot ce mișca, de frică. Trăgeai ca să rămâi în viață. Simplu, dar crunt.”
+- „Ani de zile am plâns doar când apăreau imagini din Revoluție.”
+
 ### Inginerul (24–25 decembrie 1989)
 
 Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
