@@ -65,7 +65,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 
 ### Dan Iosif, la etajul IV
 
-- „Dan Iosif e un personaj ciudat. Eu l-am întâlnit în zilele alea o dată la etajul IV, unde în mod normal nu umblau civilii, ci numai armata. Am stat ceva timp de vorbă, dar vorbea ciudat. Știa mai mult decât dorea să spună.” [transcriere: „Stai mai mult decât dorea să spună”, citit ca „știa”]
+- „Dan Iosif e un personaj ciudat. Eu l-am întâlnit în zilele alea o dată la etajul IV, unde în mod normal nu umblau civilii, ci numai armata. Am stat ceva timp de vorbă, dar vorbea ciudat. Știa mai mult decât dorea să spună.” [confirmat de Andrei: „știa”]
 - Interpretarea lui Andrei: „De aia l-a și protejat Iliescu și a ajuns parlamentar.”
 
 ### Când a plecat din CC, în cartier
