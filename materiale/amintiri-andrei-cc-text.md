@@ -34,7 +34,7 @@ Altă dată am ieșit o echipă în piață, după niște zevzeci care apucaser�
 
 Cum se lăsa întunericul, începea asaltul. Clădirea are forma literei H. Cei care voiau s-o cucerească veneau din spate, de pe o platformă care dădea la etajul I, și intrau pe geamuri. Se trăgea la greu, din toate părțile, toată noaptea.
 
-Frica e groaznică. Cea mai mare teamă era să nu rămânem fără muniție peste noapte. În realitate era un haos. Trăgeai în tot ce mișca, de frică. Trăgeai ca să rămâi în viață. Simplu, dar crunt.
+Frica era groaznică. Cea mai mare teamă era să nu rămânem fără muniție peste noapte. În realitate era un haos. Trăgeai în tot ce mișca, de frică. Trăgeai ca să rămâi în viață. Simplu, dar crunt.
 
 Nu mă întreba cu cine ne luptam, că nu știu. Cineva încerca să intre peste noi, iar noi ne apăram. Atunci credeam că sunt teroriști. Abia mai târziu am înțeles că fusese o luptă între diverse structuri, probabil între facțiuni ale armatei, o luptă pentru putere. Adevărul adevărat cred că nu-l vom afla niciodată.
 
