@@ -63,6 +63,11 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Alea nu răspândeau lumea în 22. Alea chemau la revoltă. Nu știu la ce au folosit în 21, dar știu ce au făcut în 22. Și atunci, ca și acum, mi s-au părut niște mașini foarte ciudate. De obicei mașinile au tablă pe ele. Asta avea cutia din spate de lemn și era pătrățoasă. Pe ea erau multe pâlnii de difuzoare.”
 - „N-am mai văzut niciodată o mașină ca aia. Nici înainte, nici după. Sigur nu era o mașină obișnuită.”
 
+### Dan Iosif, la etajul IV
+
+- „Dan Iosif e un personaj ciudat. Eu l-am întâlnit în zilele alea o dată la etajul IV, unde în mod normal nu umblau civilii, ci numai armata. Am stat ceva timp de vorbă, dar vorbea ciudat. Știa mai mult decât dorea să spună.” [transcriere: „Stai mai mult decât dorea să spună”, citit ca „știa”]
+- Interpretarea lui Andrei: „De aia l-a și protejat Iliescu și a ajuns parlamentar.”
+
 ### Când a plecat din CC, în cartier
 
 - „Când am plecat din CC și am ajuns în cartier, am rămas șocat să realizez că acolo toată lumea ducea o viață normală, ieșeau la piață, mergeau la magazine. Războiul era, de fapt, doar în câteva puncte unde se lupta pentru putere.” (Povestit pe 22 dec. 2026, ca răspuns la postarea lui Dan Alexe, „Revoluția post festum”, despre Timișoara, 22–23 dec.: în centru se trăgea, pe străzile din jur magazinele erau deschise.)
