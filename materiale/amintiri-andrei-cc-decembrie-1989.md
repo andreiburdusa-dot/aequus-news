@@ -129,3 +129,9 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 ### Cum a intrat în CC
 
 - Povestit pe 22 dec. 2026: „Eu am intrat în CC și în echipele lor ca studentul din Timișoara. Pe vremea aia aveam părul lung și o ținută mai degrabă boemă.” (Integrat în materiale/amintiri-andrei-cc-text.md, la începutul scenei din clădire.)
+- Finalul, reformulat de Andrei pe 22 dec. 2026: „Un război este despre a muri sau a trăi. Atât. Nu are nimic nici bun, nici rău, nimic de niciun fel. Un război este ceva ce nu își dorește și nu ar trebui să-și dorească nimeni. Nu este despre viață.” (integrat ca final în textul rescris)
+
+## Iunie 1990 (de povestit altă dată)
+
+- Povestit pe 22 dec. 2026: „Chestia cu studentul din Timișoara a funcționat bine și atunci și la revoltele din 13–15 iunie din 90 sau 91? că nu-mi mai aduc aminte. Cred că 90. Și acolo am ajuns pe aceeași funcție ca studentul din Timișoara. Atunci eram și Președintele OSUT și am și luat cuvântul în Piața Universității. Acolo apar alte personaje, printre care și Marian Munteanu. Dar despre asta altă dată.”
+- Notă: evenimentele din 13–15 iunie sunt din 1990 (mineriada). Andrei va povesti când vrea; nu se insistă.

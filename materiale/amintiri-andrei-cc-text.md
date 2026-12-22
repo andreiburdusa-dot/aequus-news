@@ -92,4 +92,4 @@ Copiii care se războiesc azi pe calculator cred că războiul e ce văd pe ecra
 
 Acum știu ce înseamnă un război. N-aș mai vrea să-l trăiesc niciodată și nu i-l doresc nimănui. Războiul nu are nimic bun. Absolut nimic. Dezgroapă tot ce e mai rău și mai primitiv din om. Cine își dorește să meargă la război nu știe ce spune.
 
-Un război e despre a muri sau a supraviețui. Atât.
+Un război este despre a muri sau a trăi. Atât. Nu are nimic, nici bun, nici rău, nimic de niciun fel. Este ceva ce nu își dorește și nu ar trebui să-și dorească nimeni. Nu este despre viață.
