@@ -33,8 +33,9 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 
 ### Primele gloanțe din 22, dinspre Muzeul de Artă
 
-- „Știu când s-au tras primele gloanțe în 22, dinspre Muzeul de Artă. Eram în mulțime, în piață. Toată lumea s-a aruncat pe burtă. Un glonț a făcut scântei lovind caldarâmul la mai puțin de un metru de mine.” [transcriere a unui mesaj tastat în grabă: „a făcut scant die loving caldaramul”; de confirmat formularea cu Andrei]
+- „Știu când s-au tras primele gloanțe în 22, dinspre Muzeul de Artă. Eram în mulțime, în piață. Toată lumea s-a aruncat pe burtă. Un glonț a făcut scântei lovind caldarâmul la mai puțin de un metru de mine.” Confirmat de Andrei: „Glonțul a ricoșat cumva din pietrele de pe caldarâm.”
 - „Lângă mine era o femeie tânără. Lumea a început să fugă în toate părțile. Fata era îngrozită. Am scos-o din piață și am dus-o, nu mai știu pe ce străzi, departe de locul ăla. După care m-am întors în haos.”
+- „Fata m-a rugat s-o duc undeva, dar nu-mi mai amintesc acum numele străzii și nu vreau să spun prostii. Era strada sau piața sau rondul Coșbuc.” (Locul exact rămâne nesigur, cum l-a spus Andrei.)
 - „Habar n-am ce mă mâna în luptă. Mereu am făcut la fel toată viața. Am ales mereu riscul. Nu mă întreba de ce. Am vrut să trăiesc istoria pe viu. Și am trăit-o.”
 
 ### Ușile, parolele și postul lui Andrei
