@@ -135,3 +135,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 
 - Povestit pe 22 dec. 2026: „Chestia cu studentul din Timișoara a funcționat bine și atunci și la revoltele din 13–15 iunie din 90 sau 91? că nu-mi mai aduc aminte. Cred că 90. Și acolo am ajuns pe aceeași funcție ca studentul din Timișoara. Atunci eram și Președintele OSUT și am și luat cuvântul în Piața Universității. Acolo apar alte personaje, printre care și Marian Munteanu. Dar despre asta altă dată.”
 - Notă: evenimentele din 13–15 iunie sunt din 1990 (mineriada). Andrei va povesti când vrea; nu se insistă.
+
+### Certificatul de revoluționar
+
+- Spus pe 22 dec. 2026: „Nu am cerut niciodată diplomă de revoluționar. Mi s-a părut o mizerie absolută să profiți în vreun fel de participarea la evenimentele acelea. Nici nu știu câți din cei care au fost cu adevărat acolo au diplome. Diploma reală e înăuntrul tău. Cele de hârtie sunt doar niște forme de exhibiționism.” (integrat în text, cu „certificat” în loc de „diplomă”, termenul legal din Legea 341/2004; de confirmat cu Andrei)

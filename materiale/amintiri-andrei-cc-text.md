@@ -88,6 +88,8 @@ Familia mea s-a rugat de mine cu cerul și cu pământul să nu mă duc. De ce m
 
 Dar nu știam, de la început, la ce voi fi părtaș. Episoadele acelea m-au marcat profund. Ani de zile am plâns doar când vedeam imagini din Revoluție.
 
+N-am cerut niciodată certificat de revoluționar. Mi s-a părut o mizerie absolută să profiți în vreun fel de participarea la evenimentele acelea. Nici nu știu câți dintre cei care au fost cu adevărat acolo au certificate. Certificatul adevărat e înăuntrul tău. Cele de hârtie sunt doar niște forme de exhibiționism.
+
 Copiii care se războiesc azi pe calculator cred că războiul e ce văd pe ecran. Nu văd mizeria. Nu simt mirosul. Și, mai ales, nu știu un lucru: războiul nu are buton de reset. Dacă te plictisești sau obosești, nu-l poți opri.
 
 Acum știu ce înseamnă un război. N-aș mai vrea să-l trăiesc niciodată și nu i-l doresc nimănui. Războiul nu are nimic bun. Absolut nimic. Dezgroapă tot ce e mai rău și mai primitiv din om. Cine își dorește să meargă la război nu știe ce spune.
