@@ -85,5 +85,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Era mic de înălțime și avea un parpalac gri deschis pe el. Stătea tot timpul îmbrăcat și înfofolit și se ghemuise sub birou și-mi cerea să nu-i las să îl ia.”
 - „Nu a venit nimeni să îl ia. Nici nu putea, că nu avea cum intra.” (de legat de ușile blindate duble ale secretariatului, unde stătea Andrei: „Practic nu puteai trece de mine dacă nu te lăsam.”)
 - CONFIRMAT de Andrei (22 dec. 2026): „El mi-a semnat legitimația” — semnătura de pe legitimația de hârtie (vezi mai sus) e a lui Dumitru Mazilu.
-- DE LĂMURIT CU ANDREI: ziua și ora; cine i-a spus de colonel; dacă l-a recunoscut atunci sau mai târziu.
+- Completare de la Andrei (22 dec. 2026): „Nu știu să-ți spun pe zile ce în ce zi s-a întâmplat. Nu mai pot să le pun cronologic. Mi s-au amestecat.” Despre colonel: „cred că Bucur i-a zis el, dar nu mai sunt sigur”; „el mi-a spus-o” (Mazilu însuși). „Tremura tot de frică. Chiar îi era frică de moarte.”
+- REGULĂ: numele colonelului („Bucur”) e o amintire nesigură a lui Andrei, relatată de Mazilu; nu se publică și nu se atribuie nimănui. Ziua nu se fixează din memorie; dacă e nevoie, se încadrează doar din surse (ce spune Mazilu despre zilele lui în CC).
+- DE LĂMURIT CU ANDREI: dacă l-a recunoscut atunci sau mai târziu; fotografia legitimației.
 - DE VERIFICAT (doar dacă se scrie): ce spune Mazilu însuși despre acele ore în CC, în cărțile și declarațiile lui (de ex. „Revoluția furată”) și în dosarul Revoluției; funcția lui în CFSN și data plecării din FSN.
