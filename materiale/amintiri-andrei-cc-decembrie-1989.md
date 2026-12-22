@@ -1,0 +1,20 @@
+# Amintirile lui Andrei Burdușa din clădirea CC, decembrie 1989
+
+Notate la cererea lui Andrei („trebuie puse pe hârtie, pentru că se pierd”), din ce a povestit în sesiunea din noaptea de 21 spre 22 decembrie 2026.
+Sunt cuvintele lui, cu corecturi doar de tastare. NU e material de publicat: nu se folosește în niciun articol fără acordul lui explicit. Continuarea firească a textului „Trageți, mă, dacă vă lasă inima” (articles/trageti-daca-va-lasa-inima.html), care se oprește la intrarea în clădire.
+Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la care le-a povestit, fără să le rescrie.
+
+## Povestite pe 21–22 decembrie 2026
+
+- „Noi, cei care în zilele alea am fost în mijlocul evenimentelor, am fost, de fapt, niște pioni pe o tablă de șah.”
+- Era cu un etaj mai jos de locul unde se afla Iliescu. „Toți ăia care au trecut spre balcon au trecut prin fața mitralierei mele. Habar nu aveam cine erau, la ora aia.”
+- A aflat cine fuseseră abia când a ajuns acasă. „Era o mare discrepanță între ce se vedea la televizor în zilele acelea și ce trăiam noi acolo. Parcă erau două piese diferite.”
+- „Arme erau multe. Toți ne-am înarmat în zilele alea. Sub canapelele din biroul 1 și biroul 2 erau depozitate arme.” (Biroul 1 și biroul 2: birourile lui Nicolae și Elena Ceaușescu.) „Nu știe nimeni de unde erau armele.”
+- „Camioane cu arme veneau încă din noaptea de 22 către CC. Unul a fost oprit la circa 100 de metri, pe o străduță laterală. Cu mare greutate am recuperat armele.”
+- „Se trăgea la greu din toate părțile. Teama noastră cea mai mare era să nu rămânem fără muniție peste noapte. Cum se lăsa întunericul, cum începea asaltul.”
+- „Nu întreba cu cine ne luptam, că nu știu. Cineva încerca să intre peste noi în CC și noi ne apăram. Atunci credeam că sunt teroriști. Abia mai târziu am realizat că fusese o luptă între diverse structuri. Eu cred că adevărul adevărat nu-l vom afla niciodată.”
+- „A fost o perioadă foarte grea.”
+
+### Inginerul (24–25 decembrie 1989)
+
+Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
