@@ -116,3 +116,12 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Tot ce țin minte e că mulțimea încerca să-l apuce și să-l dea jos de pe tab și eu îl feream. Cineva l-a apucat de pantaloni (avea blugi bleu pe el) și l-a dezbrăcat, așa că am ajuns cu el în CC în chiloți. L-am predat celor de la armată. Nu știu ce s-a mai întâmplat cu el.”
 - Andrei: „În realitate niciun terorist nu a mai apărut și nici judecat. Sau nu îmi aduc eu aminte.”
 - DE VERIFICAT (doar dacă se scrie): ce s-a întâmplat cu cei reținuți ca „teroriști” în CC și în jur, 22–25 dec. 1989 (rechizitoriul Revoluției din 2019, IRRD, mărturii publicate); dacă vreunul a fost trimis în judecată sau condamnat ca „terorist”. De legat de ipotezele Ursu (diversioniști din Securitate) și Aldea (DIA), atribuite.
+
+### Mizeria din CC și ce înseamnă războiul
+
+- Povestit pe 22 dec. 2026: „În CC în câteva zile toate toaletele se umpluseră de mizerie și dădeau pe afară. Dacă intrai înăuntru pășeai printre excremente care pluteau în apa refulată de sistem. Adaugă la asta mirosul de sânge, mirosul rănilor și a oaselor care ies prin piele și ai o imagine mai aproape de adevăr. Plus mirosul gloanțelor. Nimeni nu făcea curat nicăieri. Mâncai ce apucai. Nu aveai unde să te speli. Beai când aveai ce, inclusiv apă.”
+- „Apa se spunea că e otrăvită, așa că beam numai apă îmbuteliată. Nu știu cine și de unde aducea nici apa, nici mâncarea.”
+- „Și, cel mai important, războiul nu are buton de reset. Dacă te plictisești sau obosești nu poți opri războiul.”
+- „Am fost acolo și am trăit istoria prin toți porii mei. Asta am și vrut și asta am făcut toată viața. Nu mă întreba de ce. Că nu știu să îți spun de ce. Am considerat că rolul meu este să fiu acolo, în primele rânduri. Dar episoadele acelea m-au marcat profund. Acum știu ce înseamnă un război și sigur nu aș mai dori să trăiesc vreodată așa ceva și nu aș dori-o nimănui. Războiul nu are nimic bun. Absolut nimic. Și dezgroapă tot ce e mai rău și mai primitiv din om. Cine își dorește să meargă la război nu știe ce spune.”
+- Opinia lui: jocurile video cu scene de război fac mai mult rău decât bine; copiii cred că războiul e cum îl văd pe ecran, fără mizeria reală.
+- 22 dec. 2026: Andrei a cerut „Adaugă tot și rescrie. Dă-i coerență.” Textul rescris e în materiale/amintiri-andrei-cc-text.md; notele de aici rămân sursa, cu cuvintele lui exacte.
