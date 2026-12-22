@@ -68,7 +68,7 @@ Uneori ne pierdeam cu firea și intram în panică. Sunt momente în război câ
 
 ◆
 
-Odată am fost trimis cu un TAB să aduc un „terorist”. Armata trebuia să-l preia înainte să-l sfâșie mulțimea. Nu mai știu de unde l-am adus. Știu doar că oamenii încercau să-l apuce și să-l tragă jos de pe TAB, iar eu îl feream. Cineva l-a prins de pantaloni, niște blugi bleu, și i i-a smuls. Am ajuns cu el în CC în chiloți. L-am predat celor de la armată. Nu știu ce s-a mai întâmplat cu el. Din câte știu eu, niciun terorist n-a mai apărut și n-a fost judecat.
+Odată am fost trimis cu un TAB să aduc un „terorist”. Armata trebuia să-l preia înainte să-l sfâșie mulțimea. Nu mai știu de unde l-am adus. Știu doar că oamenii încercau să-l apuce și să-l tragă jos de pe TAB, iar eu îl feream. Cineva l-a prins de pantaloni, niște blugi bleu. Au și reușit să-l dezbrace de ei. Am ajuns cu el în CC în chiloți. L-am predat celor de la armată. Nu știu ce s-a mai întâmplat cu el. Din câte știu eu, niciun terorist n-a mai apărut și n-a fost judecat.
 
 ◆
 
