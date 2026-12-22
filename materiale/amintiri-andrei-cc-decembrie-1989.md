@@ -21,6 +21,7 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 - „CC-ul e o clădire în formă de H, iar cei care luau cu asalt clădirea veneau de undeva din spate și intrau pe geamurile de la etajul I. În spate era o platformă care dădea la etaj. Noaptea se dădeau lupte între cei din interior și cei care veneau să cucerească clădirea.”
 - „În realitate era un haos. Trăgeai în tot ce mișca, de frică. Trăgeai ca să rămâi în viață. Simplu, dar crunt.”
 - „Ani de zile am plâns doar când apăreau imagini din Revoluție.”
+- „Mă enervează cumplit afirmațiile că acolo nu s-a tras sau s-a tras cu gloanțe oarbe. S-a tras cu muniție reală. Eu însumi am tras cu muniție reală.”
 
 ### Inginerul (24–25 decembrie 1989)
 
