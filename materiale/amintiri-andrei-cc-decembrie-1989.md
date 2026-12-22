@@ -22,6 +22,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 ### De ce s-a dus
 
 - „Eu nu-mi pot explica de ce am vrut eu neapărat să particip la evenimentele alea. Familia mea de atunci s-a rugat de mine cu cerul și cu pământul să nu mă duc. De ce m-am dus nu știu să spun.”
+- „Dar nici nu am știut ab initio la ce voi fi părtaș. Lumea nu pricepe cum arată războiul. Puștii ăștia care se războiesc pe calculatoare, în jocuri de război, nu înțeleg de fapt nimic. Ce joacă ei pe calculator nu are nicio legătură cu realitatea.”
 
 ### Ușile, parolele și postul lui Andrei
 
