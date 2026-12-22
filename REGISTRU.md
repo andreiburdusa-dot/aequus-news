@@ -42,6 +42,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## De preluat
 
+2026-12-22 03:30 | seara (cu Andrei) | Buletine de știri aequus pe ADN FM (și varianta audio a rezumatului de seară) | proiect | – | DE DISCUTAT CU ANDREI DUPĂ ANUL NOU, nu înainte (cerut de el). Ideea discutată: 2–3 buletine scurte pe zi la ore fixe (ex. 8 și 20), 2–3 minute, cu semnal propriu, data spusă la început, înlocuite la fiecare buletin (playlist programat în AzuraCast, nu în rotația AutoDJ); vocea lui Andrei (sau voce artificială anunțată ca atare); textul pentru citit pregătit de sesiunea de seară lângă cel pentru WhatsApp. De verificat de Andrei: regulile CNA pentru știri pe un radio doar online.
 2026-12-22 08:40 | dimineata (cu Andrei) | Avionul TAROM An-24 YR-BMJ, 28 dec. 1989: Ian Parry și casetele cu filmările Revoluției; dosarul redeschis în iulie 2023 | fir Revoluția (cu rândurile Ivanciuc, Aldea, Pahonțu) | – | VERIFICAT (presă secundară + Wikipedia) și detaliat în materiale/amintiri-andrei-cc-decembrie-1989.md, secțiunea „Jurnaliștii străini și pistolul automat”. NU SE SCRIE fără Andrei: pornește din amintirea lui (filmat în CC de o echipă sârbă; și francezi), privată. Aniversarea, 28 dec.: posibilă notă de verificare, dacă Andrei vrea. DE FĂCUT: stadiul dosarului 8/P/2019 după iulie 2023; arhivele RTS și INA.
 
 
