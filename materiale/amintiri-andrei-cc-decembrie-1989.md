@@ -31,6 +31,12 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Eu nu-mi pot explica de ce am vrut eu neapărat să particip la evenimentele alea. Familia mea de atunci s-a rugat de mine cu cerul și cu pământul să nu mă duc. De ce m-am dus nu știu să spun.”
 - „Dar nici nu am știut ab initio la ce voi fi părtaș. Lumea nu pricepe cum arată războiul. Puștii ăștia care se războiesc pe calculatoare, în jocuri de război, nu înțeleg de fapt nimic. Ce joacă ei pe calculator nu are nicio legătură cu realitatea.”
 
+### Primele gloanțe din 22, dinspre Muzeul de Artă
+
+- „Știu când s-au tras primele gloanțe în 22, dinspre Muzeul de Artă. Eram în mulțime, în piață. Toată lumea s-a aruncat pe burtă. Un glonț a făcut scântei lovind caldarâmul la mai puțin de un metru de mine.” [transcriere a unui mesaj tastat în grabă: „a făcut scant die loving caldaramul”; de confirmat formularea cu Andrei]
+- „Lângă mine era o femeie tânără. Lumea a început să fugă în toate părțile. Fata era îngrozită. Am scos-o din piață și am dus-o, nu mai știu pe ce străzi, departe de locul ăla. După care m-am întors în haos.”
+- „Habar n-am ce mă mâna în luptă. Mereu am făcut la fel toată viața. Am ales mereu riscul. Nu mă întreba de ce. Am vrut să trăiesc istoria pe viu. Și am trăit-o.”
+
 ### Ușile, parolele și postul lui Andrei
 
 - „Cineva organiza tot ce se întâmpla acolo, dar nu știu să spun cine. Cert e că la fiecare ușă era cineva de pază și fiecare avea o altă parolă. Fără parolă nu puteai să treci dincolo de ușă. Dar cine stăpânea acest întreg sistem nu știu.”
