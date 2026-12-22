@@ -125,3 +125,7 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „Am fost acolo și am trăit istoria prin toți porii mei. Asta am și vrut și asta am făcut toată viața. Nu mă întreba de ce. Că nu știu să îți spun de ce. Am considerat că rolul meu este să fiu acolo, în primele rânduri. Dar episoadele acelea m-au marcat profund. Acum știu ce înseamnă un război și sigur nu aș mai dori să trăiesc vreodată așa ceva și nu aș dori-o nimănui. Războiul nu are nimic bun. Absolut nimic. Și dezgroapă tot ce e mai rău și mai primitiv din om. Cine își dorește să meargă la război nu știe ce spune.”
 - Opinia lui: jocurile video cu scene de război fac mai mult rău decât bine; copiii cred că războiul e cum îl văd pe ecran, fără mizeria reală.
 - 22 dec. 2026: Andrei a cerut „Adaugă tot și rescrie. Dă-i coerență.” Textul rescris e în materiale/amintiri-andrei-cc-text.md; notele de aici rămân sursa, cu cuvintele lui exacte.
+
+### Cum a intrat în CC
+
+- Povestit pe 22 dec. 2026: „Eu am intrat în CC și în echipele lor ca studentul din Timișoara. Pe vremea aia aveam părul lung și o ținută mai degrabă boemă.” (Integrat în materiale/amintiri-andrei-cc-text.md, la începutul scenei din clădire.)
