@@ -23,6 +23,11 @@ Sesiunile care primesc amintiri noi de la Andrei le adaugă aici, cu data la car
 - „Ani de zile am plâns doar când apăreau imagini din Revoluție.”
 - „Mă enervează cumplit afirmațiile că acolo nu s-a tras sau s-a tras cu gloanțe oarbe. S-a tras cu muniție reală. Eu însumi am tras cu muniție reală.”
 
+### Incendiul Bibliotecii Centrale Universitare
+
+- „Știu când a luat foc biblioteca și am văzut episodul. Și l-am văzut și pe cel care a dat foc. Dar l-am văzut ca umbră. Eram prea departe să pot desluși chipuri. Dar cineva a dat foc la acoperiș și eu l-am văzut de la fereastra de la etajul I.”
+- CE A VĂZUT ȘI CE NU (din cuvintele lui): a văzut o siluetă, un om, la acoperișul bibliotecii, în momentul incendiului; nu i-a văzut chipul; a privit de la o fereastră de la etajul I al CC. Ora, data exactă și alte detalii nu le-a dat încă. Cauza incendiului BCU e disputată; mărturia lui nu se publică și nu se prezintă ca fapt stabilit fără acordul lui și fără confruntare cu Dosarul Revoluției.
+
 ### Inginerul (24–25 decembrie 1989)
 
 Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-au spus „inginerul”, venit tot din sectorul 4. Fiica lui, de 14 ani, fusese împușcată în cap pe holul scării blocului. Avea părul și barba negre când a intrat. Andrei l-a revăzut a doua zi dimineață, cu arma în mână, undeva la parter. Peste noapte albise complet. „Durerea lui fusese mai mare decât putea suporta.”
