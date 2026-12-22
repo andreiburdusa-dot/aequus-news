@@ -77,3 +77,12 @@ Pe 24 au lăsat să intre în clădire un bărbat de vreo 40 de ani, căruia i-a
 - „La un moment dat s-au făcut din hârtie un fel de legitimații. Pe a mea încă o mai am.”
 - „Nu e ștampilă. E o semnătură a unui om care a avut un rol în evenimentele acelea și pe care l-am ascuns.” Andrei: „e episod de film”; urmează să-l descrie.
 - DE URMAT: următoarea amintire e legată de legitimație; Andrei o povestește când o găsește. Dacă trimite o fotografie, se păstrează aici, cu descrierea lui.
+
+### Dumitru Mazilu, sub biroul Elenei Ceaușescu
+
+- Povestit pe 22 dec. 2026, dimineața (sesiunea de dimineață): „Nu știu care a fost rolul lui în 22, dar a fost în CC. A fost în CC și eu l-am ascuns sub biroul Ceaușeascăi. Era frică de nu știu ce colonel de armată care venea să-l omoare.”
+- „Avea aceeași panică și disperare care m-a încercat și pe mine la un moment dat, dar în alt fragment al acestei perioade.”
+- „Era mic de înălțime și avea un parpalac gri deschis pe el. Stătea tot timpul îmbrăcat și înfofolit și se ghemuise sub birou și-mi cerea să nu-i las să îl ia.”
+- „Nu a venit nimeni să îl ia. Nici nu putea, că nu avea cum intra.” (de legat de ușile blindate duble ale secretariatului, unde stătea Andrei: „Practic nu puteai trece de mine dacă nu te lăsam.”)
+- DE LĂMURIT CU ANDREI: dacă semnătura de pe legitimația de hârtie e a lui Mazilu („un om care a avut un rol în evenimentele acelea și pe care l-am ascuns”); ziua și ora; cine i-a spus de colonel; dacă l-a recunoscut atunci sau mai târziu.
+- DE VERIFICAT (doar dacă se scrie): ce spune Mazilu însuși despre acele ore în CC, în cărțile și declarațiile lui (de ex. „Revoluția furată”) și în dosarul Revoluției; funcția lui în CFSN și data plecării din FSN.
