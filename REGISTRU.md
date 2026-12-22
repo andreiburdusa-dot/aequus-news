@@ -16,6 +16,11 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## În lucru
 
+2026-12-22 06:50 | dimineata | Bugetul pe 2027, aprobat de Guvern (21 dec.): cifrele, Apărarea, indemnizațiile urmașilor, Bucureștiul; angajarea răspunderii miercuri, 10:00 | buget-2027-angajarea-raspunderii.html#act-22-dec | ciorna/dimineata-2026-12-22 | Preluat de la „De preluat” (rândul 22 dec., 00:30).
+2026-12-22 06:50 | dimineata | NDAA: Senatul blochează legea apărării, 56–42; prevederea care numește România cade cu Congresul vechi | ndaa-blocata-de-doua-ori.html#act-22-dec | ciorna/dimineata-2026-12-22 | –
+2026-12-22 06:50 | dimineata | Marea Neagră: echipamente NATO antidronă în România (Reuters); drona de lângă SAR Apollo | drone-sulina-marea-neagra.html#act-22-dec | ciorna/dimineata-2026-12-22 | Preluat de la „De preluat” (rândul 22 dec., 00:30).
+2026-12-22 06:50 | dimineata | Iran (UKMTO, Kuweit) și Israel (Eisenkot la Trump, moțiunea Otzma) | blocada-fara-razboi.html, israel-alegeri-fara-majoritate.html #act-22-dec | ciorna/dimineata-2026-12-22 | –
+
 
 
 
