@@ -15,6 +15,9 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 7. Rândurile din „Ciornă” mai vechi de 7 zile, care nu sunt pe main, se semnalează lui Andrei o singură dată, apoi se șterg.
 
 ## În lucru
+2026-12-23 06:45 | dimineata | Kushner (Politico, 21 dec.): garanția SUA pentru Ucraina, doar după „cadrul” cu Rusia; reacțiile europene (ARTICOLUL DE FOND) | cine-vorbeste-pentru-europa.html#act-23-dec | ciorna/dimineata-2026-12-23 | Preluat de la „De preluat” (rândul 22 dec., 21:45).
+2026-12-23 06:45 | dimineata | INSCOP / Informat.ro: cum votează românii după mediu și educație (notă scurtă) | articol nou | ciorna/dimineata-2026-12-23 | Preluat de la „De preluat” (rândul 22 dec., 21:00; decis de Andrei).
+2026-12-23 06:45 | dimineata | Iran 23 dec. (Ken G, Irak, mina) + Israel 23 dec. (Eisenkot la Mar-a-Lago) | blocada-fara-razboi.html / israel-alegeri-fara-majoritate.html | ciorna/dimineata-2026-12-23 | intrări datate
 
 
 
