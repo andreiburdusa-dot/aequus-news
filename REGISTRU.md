@@ -28,9 +28,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-23 07:20 | dimineata | Kushner: garanția americană pentru Ucraina, abia după „cadrul” cu Rusia (ARTICOLUL DE FOND) + pagina kushner-23-dec.html | cine-vorbeste-pentru-europa.html#act-23-dec | ciorna/dimineata-2026-12-23 | Așteaptă «publică». Politico nedeschis (blocat): citatele din Kyiv Post și IntelliNews. Lista de state (Cojocari), WSJ și The Atlantic: NEPRELUATE, notate la „Ce nu se știe”.
-2026-12-23 07:20 | dimineata | Notă nouă: Cum votează românii după mediu și educație (INSCOP) | inscop-cum-voteaza-mediu-educatie.html | ciorna/dimineata-2026-12-23 | Așteaptă «publică». Listări, sitemap, prima pagină. Metoda de culegere nu e precizată în articolul Informat.ro.
-2026-12-23 07:20 | dimineata | Iran 23 dec. (Ken G, CENTCOM; Garda: patru iranieni uciși în Irak; Trump „no immediate plan”) + Israel 23 dec. (Eisenkot la Mar-a-Lago) | blocada-fara-razboi.html#act-23-dec, israel-alegeri-fara-majoritate.html#act-23-dec, iran-23-dec.html, israel-23-dec.html | ciorna/dimineata-2026-12-23 | Așteaptă «publică».
 
 
 
