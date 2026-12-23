@@ -15,6 +15,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 7. Rândurile din „Ciornă” mai vechi de 7 zile, care nu sunt pe main, se semnalează lui Andrei o singură dată, apoi se șterg.
 
 ## În lucru
+2026-12-23 20:38 | seara (cu Andrei) | NATO: secretarul general cere aliaților mai mult sprijin pentru Ucraina ca răspuns la războiul hibrid al Rusiei; măsuri mai ferme contra flotei-fantomă | fir Rusia și Europa | – | Material trimis de Andrei (Biziday https://www.biziday.ro/380169-2/). De verificat la sursa primară (nato.int / interviu).
 
 
 
