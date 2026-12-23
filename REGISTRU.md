@@ -15,7 +15,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 7. Rândurile din „Ciornă” mai vechi de 7 zile, care nu sunt pe main, se semnalează lui Andrei o singură dată, apoi se șterg.
 
 ## În lucru
-2026-12-23 20:38 | seara (cu Andrei) | NATO: secretarul general cere aliaților mai mult sprijin pentru Ucraina ca răspuns la războiul hibrid al Rusiei; măsuri mai ferme contra flotei-fantomă | fir Rusia și Europa | – | Material trimis de Andrei (Biziday https://www.biziday.ro/380169-2/). De verificat la sursa primară (nato.int / interviu).
 
 
 
@@ -29,6 +28,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
+2026-12-23 21:00 | seara (cu Andrei) | Rutte, interviul dpa din 23 dec.: răspunsul la sabotaje, mai mult sprijin pentru Ucraina; flota-fantomă; „hibrid” e „kuschelig” | carfil-sabotaj-contship-jet.html#act-23-dec | ciorna/rutte-23-dec | Ciornă gata (card, pagină de distribuire, În desfășurare), așteaptă «publică». Verificat pe textul dpa (Tagesspiegel, dpa-AFX); Blick, Kyiv Post. Welt blocat. Rutte nu pomenește România.
 
 
 
