@@ -15,6 +15,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 7. Rândurile din „Ciornă” mai vechi de 7 zile, care nu sunt pe main, se semnalează lui Andrei o singură dată, apoi se șterg.
 
 ## În lucru
+2026-12-23 19:25 | seara (cu Andrei) | Barič / Prva Iskra: NYT, serviciile americane și aliate atribuie GRU explozia inițială (atac cu drone); bilanț revizuit la 20 de morți și peste 1.700 de răniți | baric-prva-iskra-explozie-verificat.html (actualizare #act-23-dec) | ciorna/baric-23-dec | Material trimis de Andrei (Biziday, după NYT). De verificat la NYT și la autoritățile sârbe înainte de scriere.
 
 
 
