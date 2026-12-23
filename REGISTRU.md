@@ -28,7 +28,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-23 19:45 | seara (cu Andrei) | Barič / Prva Iskra: actualizare 23 dec. (20 de morți; NYT: atac cu drone legat de GRU, dovezi preliminare; Kremlinul neagă; ancheta internaționalizată, Eurojust) | baric-prva-iskra-explozie-verificat.html#act-23-dec | ciorna/baric-23-dec | Ciornă gata, așteaptă «publică». Verificat: Insajder (Dačić, 20), B92, N1, Vreme, Meduza, Kyiv Independent. NYT nedeschis (citat după preluări). Lipsește: card, În desfășurare.
 
 
 
