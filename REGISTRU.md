@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 ## Ciornă
 2026-12-24 06:40 | dimineata | Bugetul pe 2027: angajarea răspunderii făcută (23 dec.), moțiunea fără semnături (articolul de fond); Iran: Garda, petroliere pe mine, Al Shamal; Trump/Shenzhen: armistițiul comercial prelungit la 10 iulie 2027; Israel: moțiunile din 21 dec., Ofakim | buget-2027-angajarea-raspunderii.html#act-24-dec; blocada-fara-razboi.html#act-24-dec; trump-pana-pe-3-ianuarie.html#act-24-dec; israel-alegeri-fara-majoritate.html#act-24-dec | ciorna/dimineata-2026-12-24 | Ciornă gata (4 carduri, 4 pagini de distribuire, În desfășurare, prima pagină, sitemap; blocul 22 dec. 1989 scos de pe prima pagină), așteaptă «publică».
-2026-12-23 21:00 | seara (cu Andrei) | Rutte, interviul dpa din 23 dec.: răspunsul la sabotaje, mai mult sprijin pentru Ucraina; flota-fantomă; „hibrid” e „kuschelig” | carfil-sabotaj-contship-jet.html#act-23-dec | ciorna/rutte-23-dec | Ciornă gata (card, pagină de distribuire, În desfășurare), așteaptă «publică». Verificat pe textul dpa (Tagesspiegel, dpa-AFX); Blick, Kyiv Post. Welt blocat. Rutte nu pomenește România.
 
 
 
