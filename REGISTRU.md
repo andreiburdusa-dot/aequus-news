@@ -15,6 +15,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 7. Rândurile din „Ciornă” mai vechi de 7 zile, care nu sunt pe main, se semnalează lui Andrei o singură dată, apoi se șterg.
 
 ## În lucru
+2026-12-24 06:40 | dimineata | Bugetul pe 2027: angajarea răspunderii făcută (23 dec.), moțiunea fără semnături (articolul de fond); Iran: Garda, petroliere pe mine, Al Shamal; Trump/Shenzhen: armistițiul comercial prelungit la 10 iulie 2027; Israel: moțiunile din 21 dec., Ofakim | buget-2027-angajarea-raspunderii.html#act-24-dec; blocada-fara-razboi.html#act-24-dec; trump-pana-pe-3-ianuarie.html#act-24-dec; israel-alegeri-fara-majoritate.html#act-24-dec | ciorna/dimineata-2026-12-24 | În lucru.
 
 
 
