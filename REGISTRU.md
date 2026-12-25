@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-25 06:45 | dimineata | Starlink/Starshield: SpaceX recunoaște limitarea din octombrie (#act-25-dec, articolul de fond) · Iran: Garda, încă patru petroliere pe mine, UKMTO: două lovite lângă Oman (#act-25-dec) · Israel: foaia de parcurs UE–Israel; Eisenkot fără Ra'am în coaliție (#act-25-dec) | starshield-telefonul-care-a-pornit.html; blocada-fara-razboi.html; israel-alegeri-fara-majoritate.html | ciorna/dimineata-2026-12-25 | CIORNĂ, împinsă 25 dec. ~07:30; așteaptă «publică». Paginile de distribuire: starshield-25-dec.html, iran-25-dec.html, israel-25-dec.html
 
 
 
