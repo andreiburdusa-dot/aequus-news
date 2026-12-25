@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680">
-<title>Ormuz: petroliere pe mine, Al Shamal lovit — Aequus</title>
+<title>Ormuz: petroliere lovite de mine, Al Shamal lovit — Aequus</title>
 <rect width="680" height="680" fill="#1a0a0a"/>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.06"/></pattern></defs>
 <rect width="680" height="680" fill="url(#grid)"/>
@@ -11,7 +11,7 @@
 <rect x="40" y="108" width="244" height="22" rx="2" fill="#c41e3a" opacity="0.15"/>
 <rect x="40" y="108" width="3" height="22" fill="#c41e3a"/>
 <text x="52" y="123" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" font-weight="700" fill="#c41e3a" letter-spacing="0.16em">AFIRMAȚIILE PĂRȚILOR, MARCATE</text>
-<text x="40" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#e8e8f0">Petroliere pe mine,</text>
+<text x="40" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#e8e8f0">Petroliere lovite de mine,</text>
 <text x="40" y="234" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" font-style="italic" fill="#c41e3a">un metanier lovit.</text>
 <text x="40" y="276" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c4b8">Garda afirmă că petroliere au explodat în Ormuz.</text>
 <text x="40" y="300" font-family="'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#c8c4b8">Al Shamal, qatarez: lovit de un „obiect neidentificat”.</text>
