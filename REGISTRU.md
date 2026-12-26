@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-26 | sesiune Andrei | Finlanda doboară o rachetă rusă, „foarte probabil” Kh-101 (notă nouă) | articles/finlanda-racheta-kh101.html | ciorna/finlanda-kh101-2026-12-26 | CIORNĂ, așteaptă «publică». Surse: Yle, AFP/Kyiv Post, AP/PBS, AP/ABC News, ABC Australia (26 dec.). Nou față de 25 dec.: avionul militar rus suspectat de încălcarea spațiului aerian pe 25 dec. seara (Häkkänen). Comunicatul armatei finlandeze, necitit direct.
 
 
 
