@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://aequus.news/articles/finlanda-racheta-kh101.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aequus.news/articles/inscop-cum-voteaza-mediu-educatie.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
@@ -382,7 +387,7 @@
   </url>
   <url>
     <loc>https://aequus.news/arhiva.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -402,7 +407,7 @@
   </url>
   <url>
     <loc>https://aequus.news/ue.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -437,12 +442,12 @@
   </url>
   <url>
     <loc>https://aequus.news/in-desfasurare.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://aequus.news/toate.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
