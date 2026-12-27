@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-27 | sesiune Andrei | Israel: Tel Aviv, 31 de polițiști răniți, 29 de arestați (#act-27-dec, card, israel-27-dec.html) + Cuba: Congresul pe 26 dec. (completare la trump-pana-pe-3-ianuarie.html#act-27-dec, fără card) | israel-alegeri-fara-majoritate.html; trump-pana-pe-3-ianuarie.html | ciorna/israel-cuba-2026-12-27 | CIORNĂ. DECIS DE ANDREI (27 dec.): SE PUBLICĂ ÎN FLUXUL DE SEARĂ, după «publică» de la el. Sesiunea de seară: rebase pe origin/main (caseta din index.html poate avea conflict), verifică, include în cardul de seară. NECONFIRMATE (rămân la „Ce nu se știe”): „circa 100 de arestați”, copaci smulși, tunuri de apă, „vom da foc Tel Avivului”, steagul Kahane; la Cuba: Moran, Mike Waltz „viitor purtător de cuvânt”, Díaz-Canel „nicio capitulare”, Magaziner, Casar, Gallego, MTG (The Guardian, necitit).
 
 
 
