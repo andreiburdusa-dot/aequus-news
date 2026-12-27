@@ -29,6 +29,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
+2026-12-27 | sesiune Andrei | Cinci zile pe flancul estic (23–27 dec.): Finlanda, Polonia, Moldova, RO-Alert la Tulcea cinci zile la rând (articol de fond nou) | articles/flancul-estic-cinci-zile.html | ciorna/flancul-estic-2026-12-27 | CIORNĂ, așteaptă «publică». Semnale: Sorin Popescu și Firuța (Facebook, 27 dec.). CORECTAT față de semnal: vina pe bruiajul ucrainean e a ministrului polonez Kosiniak-Kamysz, nu „propagandă pro-rusă”; RO-Alert 5 zile, nu 4; F-16 românești confirmate doar pe 27 dec. NECONFIRMATE: viteza/altitudinea rachetei, lansare din Tupolev deasupra Ladoga, anunț rusesc despre doborâre acolo, „pagube în trei gospodării” în Polonia, Porvoo.
 
 
 
