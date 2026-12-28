@@ -29,7 +29,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-28 | sesiune Andrei | Moscova amenință Chișinăul: Galuzin (23 dec., Izvestia) și Narîșkin (21 dec., CSI; „nici măcar Bruxelles-ului, ci Bucureștiului”) | articles/moscova-moldova-transnistria-avertismente.html | ciorna/moldova-transnistria-2026-12-28 | CIORNĂ, așteaptă «publică». NYT/Digi24 datează discursul Narîșkin pe 17 dec.; TASS: 21 dec. Reacții oficiale ale MAE român/moldovean: negăsite.
 
 
 
