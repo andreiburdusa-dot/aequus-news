@@ -33,7 +33,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-29 06:50 | dimineata | Cuba, ziua a doua: Congresul pregătește votul pe puterile de război; Trump: «we aren't finished»; republicanii care cer explicații (Curtis, Fitzpatrick, Lee, Young) | cuba-atacul-sua-havana.html#act-29-dec + card-cuba-puterile-de-razboi + cuba-congres-29-dec.html | ciorna/dimineata-2026-12-29 | CIORNĂ, împinsă la 07:20 (b0176ad); așteaptă «publică». Surse deschise: CBS live, Yahoo live, BBC prin Yahoo, ABC Australia live. NEGĂSITE: numărul rezoluțiilor, data votului, transcrierea oficială, CNN/NYT despre programul „defensiv”, reacția României.
 
 
 
