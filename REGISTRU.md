@@ -33,6 +33,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
+2026-12-29 16:50 | sesiune Andrei | Cuba #act-29-dec-londra: Londra nu poate susține atacul (Miliband, Reuters/Clash Report); Rusia și China cer reuniunea CS ONU; precizare la citatele care circulă | cuba-atacul-sua-havana.html + cuba-londra-29-dec.html + card-cuba-londra | ciorna/cuba-londra-2026-12-29 | CIORNĂ GATA (12f63b6). ANDREI, 29 dec.: „Nu acum” — NU se publică până nu cere el. Atinge index.html și in-desfasurare.html: rebase pe origin/main înainte de publicare. Sesiunea de seară: nu o publica; în rezumat intră doar dacă e pe main.
 
 
 
