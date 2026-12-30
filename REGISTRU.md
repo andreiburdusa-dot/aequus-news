@@ -33,8 +33,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-30 17:30 | sesiune Andrei | Muzicienii care au murit în 2026: overview al anului (cerut de Andrei pe 30 dec., după moartea lui Suki Ewers, Mazzy Star) | articol nou articles/muzicieni-2026.html (de legat din retrospectiva 2026) | ciorna/muzicieni-2026 | CIORNĂ, pe ramură (commit 3fc9868), nepublicată: așteaptă «publică». De legat din retrospectiva 2026. De adăugat după a doua sursă: Moya Brennan, Guccini, Rob Hirst, Abdullah Ibrahim, Catherine Ringer, Donal Lunny, Michael Tilson Thomas. Afrika Bambaataa, omis deliberat (acuzațiile de abuz; de decis cu Andrei). Fiecare deces, verificat la o sursă de presă numită; Suki Ewers: ABC Australia, Exclaim!, 30 dec.
-2026-12-30 16:00 | sesiune Andrei | China: pista de pe Antelope Reef (Hai Sam), Insulele Paracel; semnal Biziday, verificat la sursa primară | notă nouă articles/china-antelope-reef.html | ciorna/china-antelope-reef-2026-12-30 | CIORNĂ, pe ramură, nepublicată: așteaptă «publică» de la Andrei. Commit 59a69b6. Verificat: AMTI 19 mar. (1.490 acri, Vantor) și 14 aug. (4.300 ft în lucru, fără pavaj); MAE Vietnam 21 mar. și 28 aug.; Lin Jian 23 mar. (RFA). Guardian 30 dec. (sursa știrii de azi, Poling, „2027”): nu s-a putut deschide. Biziday nu e sursă.
 
 
 
