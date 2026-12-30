@@ -33,7 +33,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ## Ciornă
-2026-12-30 07:30 | dimineata | (1) PURL: notă nouă purl-romania-56-milioane.html (ARTICOLUL DE FOND); (2) Marea Neagră: alertele de dronă, drone-sulina-marea-neagra.html#act-30-dec (pagină alerte-drona-30-dec.html); (3) Iran: blocada-fara-razboi.html#act-30-dec (pagină ormuz-30-dec.html) | ciorna/dimineata-2026-12-30 | Așteaptă «publică». LIPSESC încă la PURL: actul Guvernului și comunicatul gov.ro, confirmarea MApN pentru «rachete antibalistice», comunicatul Președinției; la alerte: Isaccea (doar Digi24), noaptea 29–30 dec., comunicatul mapn.ro/cpresa/19534 citit direct.
 
 
 
