@@ -60,6 +60,14 @@ Mai e un lucru pe care neuroștiința îl arată și care mi se pare esențial. 
 
 Uitați-vă pe stradă. La cel mai mic răgaz, la semafor, în stație, la coadă, trecătorul scoate telefonul și începe să deruleze. Golul e umplut înainte să apuce să existe. Iar odată cu golul dispare și atelierul.
 
+## Singurătatea furată
+
+Filosoful André Comte-Sponville face o distincție care mi se pare esențială, într-un interviu recent din Philosophie Magazine, luat de Alexandre Lacroix. Izolarea înseamnă lipsa relației cu ceilalți și e, de cele mai multe ori, o nefericire. Singurătatea e altceva: faptul că nimeni nu poate trăi și nici muri în locul nostru. Pentru el, singurătatea nu e excepția, ci regula condiției umane. Psihanalistul Donald Winnicott spunea, la rândul lui, că pentru a intra într-o relație adevărată cu celălalt trebuie mai întâi să ai capacitatea de a fi singur.
+
+Telefonul face exact inversul a ceea ce ne-ar trebui. Ne ia singurătatea, pentru că nu mai rămânem niciodată singuri cu noi înșine, nici măcar la semafor. Și ne dă în schimb izolare: suntem conectați cu toată lumea și, de fapt, nu suntem cu nimeni.
+
+În fond, singurătatea e modalitatea prin care substanța noastră primară ar trebui să se reseteze și să se echilibreze. Dacă această posibilitate dispare, apar erori de calibrare. Iar erorile de calibrare pot duce la o deformare substanțială a observației. Instrumentul cu care privim lumea, adică noi înșine, nu mai e reglat. Iar un instrument dereglat nu vede greșit doar uneori: vede greșit tot timpul și nu mai știe asta.
+
 ## Ce văd la clasă
 
 Văd asta în fiecare zi la elevii mei. Capacitatea de concentrare scade fantastic de mult, de multe ori sub un minut. Cercetătoarea Gloria Mark, care a măsurat ani la rând cât stă atenția pe un ecran înainte să sară în altă parte, a ajuns la o medie de câteva zeci de secunde. Iar orice acumulare de informație se îndreaptă spre imagine, spre video. Reel-uri de câteva zeci de secunde, de cele mai multe ori pură ficțiune, fără niciun fir narativ, care nu transmit nimic.
@@ -118,3 +126,4 @@ Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în câ
 14. Adăugirile lui Andrei (30 dec.): ce rămâne în memorie după o oră de derulat (studii despre memorarea conținutului din fluxuri și efectul fragmentării atenției asupra memoriei); lectura și imaginația (studii despre lectura de ficțiune și imaginația vizuală): formulare prudentă, rămân afirmații de autor.
 15. Copiii de clasa a V-a și like-urile: Laurence Steinberg, „modelul sistemelor duale” (sensibilitatea la recompensă în pubertate, maturizarea cortexului prefrontal pe la 25 de ani); vârsta minimă de 13 ani pe platforme (condițiile de utilizare, COPPA).
 16. „Nu e o problemă a copiilor”: Australia, interdicția sub 16 ani (legea din 2024, în vigoare din dec. 2025; NU se afirmă nimic despre efecte fără verificare); Jenny Radesky et al., JAMA Pediatrics, 2022 (telefonul ca mijloc de calmare și reglarea emoțională); Brandon McDaniel, „technoference”; Haidt, capcana colectivă; Alvin Toffler, «Future Shock» (1970), «information overload»; Herbert Simon (1971), abundența de informație și sărăcia atenției: formularea exactă înainte de a o cita.
+17. „Singurătatea furată”: interviul André Comte-Sponville – Manu Larcenet, Philosophie Magazine (Alexandre Lacroix), numărul și data; distincția izolare/singurătate redată cu cuvintele noastre, fără preluări din traducerea lui Cristian Iftode; Donald Winnicott, „The Capacity to Be Alone” (1958).
