@@ -76,4 +76,4 @@ Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în câ
 8. Neil Postman, „Amusing Ourselves to Death” (1985): titlul românesc al traducerii, dacă există.
 9. Jonathan Haidt, „The Anxious Generation” (2024), și critica lui Candice Odgers (Nature, 2024).
 10. Tarkovski: „Călăuza” (1979); scena paharelor și a trenului; „Andrei Rubliov” ținut la sertar.
-11. Amintirea cu cele zece bilete: rămâne doar dacă vrea Andrei.
+11. Amintirea cu cele zece bilete: reală, confirmată de Andrei (30 dec.); rămâne în text.
