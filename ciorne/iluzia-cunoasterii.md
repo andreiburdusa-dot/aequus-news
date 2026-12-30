@@ -1,6 +1,6 @@
 # Iluzia cunoașterii
 
-*Prima ciornă, 30 decembrie 2026. Concluzia semnată a retrospectivei 2026. Text de autor: interpretare, nu știre.*
+*A doua ciornă, 30 decembrie 2026. Concluzia semnată a retrospectivei 2026 și, totodată, introducerea unui capitol mai larg despre deformarea, voluntară sau involuntară, a percepției. Text de autor: interpretare, nu știre.*
 
 ---
 
@@ -8,7 +8,7 @@ Am văzut „Călăuza” lui Tarkovski prima dată la sfârșitul anilor '80. F
 
 Spre final, fetița călăuzului stă la o masă din bucătărie. Se uită la un pahar, iar paharul începe să alunece pe masă. Apoi altul. Trece un tren, masa vibrează și nu mai știi ce ai văzut. Le-a mișcat ea, cu privirea, sau trenul? Tarkovski nu răspunde. Imaginea e aceeași în ambele variante. Adevărul nu e în imagine. Ca să ajungi la el, trebuie mai întâi să te îndoiești de ce vezi.
 
-Cred că scena asta spune mai mult despre anul care se încheie decât multe bilanțuri.
+Cred că scena asta spune mai mult despre anul care se încheie decât multe bilanțuri. Pentru că vorbim, de fapt, despre funcționarea umană și despre felul în care percepem imaginea care ni se transmite. Ce urmează e doar o introducere în acest capitol: deformarea, voluntară sau involuntară, a percepției.
 
 ## Pâine și circ, croite pe fiecare
 
@@ -17,6 +17,16 @@ Acum aproape două mii de ani, Juvenal scria cu amărăciune că poporul roman, 
 În fond, nimic nu s-a schimbat de atunci. Fenomenul doar s-a accentuat și a evoluat. Circul roman avea loc în anumite zile, într-un loc anume, și era același pentru toți. Douăzeci de mii de oameni vedeau aceiași gladiatori. Oricât de manipulați erau, aveau măcar o realitate comună despre care să vorbească a doua zi.
 
 Circul de azi stă în buzunar, e deschis douăzeci și patru de ore din douăzeci și patru și nu mai e același pentru nimeni. Fiecare primește spectacolul lui, ales de un algoritm care îl cunoaște mai bine decât se cunoaște el însuși. Am trecut de la fenomenul de masă la segmentarea continuă și individuală. De aceea e mai dăunător. Nu mai există o arenă comună în care eroarea să poată fi văzută de toți și corectată. Fiecare are iluzia lui, croită pe măsură, și nu are cu cine s-o confrunte.
+
+## Funcția circului
+
+Circul roman avea însă un rost pe care îl uităm. Avea rolul de a destinde gloata, de a atenua orice formă de agresivitate. Era o supapă socială: furia se descărca în arenă, nu pe străzi. Era cinic, dar era o funcție. Și era o emoție trăită împreună.
+
+La omul de azi a apărut altceva: distracția ca formă supremă de divertisment. Un fel de supliment de fericire care nu mai înseamnă nimic în realitate. Ne strângem să ne distrăm, adică să bem, să râdem, să ascultăm muzică. Nimic de transmis, nimic de acumulat. Pur și simplu o decuplare intenționată de la narativul existențial, care să nu implice nicio formă de responsabilitate sau de judecată critică. Avem chiar o expresie pentru asta: „ne îmbătăm ca porcii”, adică fără să mai judecăm deloc.
+
+Nu e nimic nou nici aici. Acum aproape patru sute de ani, Blaise Pascal numea asta *divertissement*: omul fuge de gândul propriei condiții umplându-și timpul cu distracții, iar toată nefericirea lui vine din faptul că nu știe să stea liniștit într-o cameră. În 1932, Aldous Huxley își imagina, în „Minunata lume nouă”, o societate ținută fericită cu soma, un drog care dă fericire fără cauză și fără consecințe. Neil Postman avea să-și deschidă cartea tocmai cu Huxley: ce ne distruge nu e ce urâm, ci ce iubim. Iar Viktor Frankl, psihiatrul care a trecut prin lagărele naziste, scria că atunci când omul nu mai găsește un sens, golul se umple cu plăcere. Plăcerea nu e scopul. E ce rămâne când scopul a dispărut.
+
+Oamenii s-au distrat dintotdeauna. Romanii aveau Saturnaliile, noi avem petrecerile, și nu e nimic rău în a râde și a asculta muzică împreună. Problema apare când distracția nu mai e pauza dintre lucrurile care contează, ci devine singurul lucru care contează.
 
 ## Rețelele care și-au pierdut funcția
 
@@ -31,6 +41,8 @@ Mai e ceva, poate mai grav. Asistăm la o modificare a funcției primare a lenti
 Astăzi lentila s-a întors spre noi și nu mai observă, ci deformează. În loc să ne asumăm observația realității, o rescriem prin aceste fluxuri și construim o altă formă a propriilor observații, total deformată. Ne facem pe rețele un profil care nu e ceea ce suntem. Ne construim avataruri. Ne modificăm cu inteligența artificială chipurile, apoi întâmplările, apoi sentimentele. Fotografia nu mai e o dovadă că ceva a existat, ci o propunere despre cum am vrea să fi fost.
 
 Medicii au început deja să descrie oameni care cer chirurgului să-i facă să semene cu propria fotografie trecută prin filtre. Ironia e completă: nu mai cerem imaginii să semene cu noi, ci ne cerem nouă să semănăm cu imaginea. Filosoful Jean Baudrillard scria, cu decenii în urmă, despre o lume în care harta ajunge să preceadă teritoriul. Noi am ajuns acolo cu propriul chip.
+
+Ajungem chiar să credem că ceea ce devenim în profilurile noastre e mai real decât realitatea observată. Baudrillard avea un nume și pentru asta: hiperrealitate, copia care pare mai adevărată decât originalul. Profilul nu mai e o imagine a omului. Devine reperul după care omul se judecă pe sine și se găsește insuficient.
 
 Așa se închide cercul iluziei. Nu doar că primim o realitate deformată, croită pe fiecare. O producem singuri și apoi o credem.
 
@@ -70,6 +82,8 @@ Astăzi nimeni nu ne mai cenzurează filmele. Nu mai e nevoie. Judecata critică
 
 Acesta e contrastul pe care îl las la capătul lui 2026: între arta de a gândi și atracția amuzamentului care imbecilizează. Între fetița care ne arată că ce vedem nu e neapărat realitatea și fluxul care ne convinge, secundă de secundă, că tot ce vedem e real.
 
+Și dacă asta e forma modernă de a fi fericit, iar pentru mulți chiar așa pare să fie, rămâne întrebarea pe care n-o mai pune nimeni: care mai este scopul existenței în sine? Aristotel răspundea că fericirea nu e plăcerea, ci o activitate: împlinirea a ceea ce poți fi, cu judecata ta cu tot. O distracție care ne scutește de judecată nu e o formă de fericire. E o pauză de la a fi om.
+
 Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în când, lăsați telefonul în buzunar. Plictisiți-vă. Uitați-vă la un pahar pe o masă și întrebați-vă dacă se mișcă singur sau dacă trece un tren.
 
 *Andrei Burdușa*
@@ -90,3 +104,4 @@ Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în câ
 10. Tarkovski: „Călăuza” (1979); scena paharelor și a trenului; „Andrei Rubliov” ținut la sertar.
 11. Amintirea cu cele zece bilete: reală, confirmată de Andrei (30 dec.); rămâne în text.
 12. „Lentila întoarsă”: cererile de chirurgie estetică după fotografii cu filtre (articolul din JAMA Facial Plastic Surgery, 2018, despre „Snapchat dysmorphia”); Baudrillard, „Simulacre și simulare” (1981), ideea hărții care precede teritoriul: formulare și trimitere.
+13. Pascal, „Cugetări”, fragmentul despre *divertissement* și „a sta liniștit într-o cameră” (numerotarea Brunschvicg 139 / Lafuma 136) și o traducere românească; Huxley, „Minunata lume nouă” (1932), soma; Postman, cuvântul-înainte Orwell–Huxley; Viktor Frankl, „vidul existențial” („Omul în căutarea sensului vieții”); Aristotel, „Etica nicomahică”, fericirea ca activitate; Baudrillard, „hiperrealitate”.
