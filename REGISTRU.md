@@ -31,6 +31,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
 
+2026-12-30 16:00 | sesiune Andrei | China: pista de pe Antelope Reef (Hai Sam), Insulele Paracel; semnal Biziday, verificat la sursa primară | notă nouă articles/china-antelope-reef.html | ciorna/china-antelope-reef-2026-12-30 | ÎN LUCRU. Verificat: AMTI 19 mar. (1.490 acri, Vantor) și 14 aug. (4.300 ft în lucru, fără pavaj); MAE Vietnam 21 mar. și 28 aug.; Lin Jian 23 mar. (RFA). Guardian 30 dec. (sursa știrii de azi, Poling, „2027”): nu s-a putut deschide. Biziday nu e sursă.
 
 ## Ciornă
 
