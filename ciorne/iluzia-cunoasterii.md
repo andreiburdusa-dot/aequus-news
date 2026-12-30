@@ -1,14 +1,14 @@
 # Iluzia cunoașterii
 
-*A doua ciornă, 30 decembrie 2026. Concluzia semnată a retrospectivei 2026 și, totodată, introducerea unui capitol mai larg despre deformarea, voluntară sau involuntară, a percepției. Text de autor: interpretare, nu știre.*
+*A treia ciornă, 30 decembrie 2026, cu adăugirile lui Andrei. Concluzia semnată a retrospectivei 2026 și, totodată, introducerea unui capitol mai larg despre deformarea, voluntară sau involuntară, a percepției. Text de autor: interpretare, nu știre.*
 
 ---
 
-Am văzut „Călăuza” lui Tarkovski prima dată la sfârșitul anilor '80. Filmul nu rula decât dacă se vindeau zece bilete, așa că am plătit zece bilete și l-am văzut singuri, într-o sală goală. Nu știu dacă există un mod mai potrivit de a vedea un film despre tăcere.
+Am văzut „Călăuza” lui Tarkovski prima dată la începutul anilor '80. Filmul nu rula decât dacă se vindeau zece bilete, așa că am plătit zece bilete și l-am văzut singuri, într-o sală goală. Nu știu dacă există un mod mai potrivit de a vedea un film despre tăcere.
 
-Spre final, fetița călăuzului stă la o masă din bucătărie. Se uită la un pahar, iar paharul începe să alunece pe masă. Apoi altul. Trece un tren, masa vibrează și nu mai știi ce ai văzut. Le-a mișcat ea, cu privirea, sau trenul? Tarkovski nu răspunde. Imaginea e aceeași în ambele variante. Adevărul nu e în imagine. Ca să ajungi la el, trebuie mai întâi să te îndoiești de ce vezi.
+Spre final, fetița călăuzei stă la o masă din bucătărie. Se uită la un pahar, iar paharul începe să alunece pe masă. Apoi altul. Trece un tren, masa vibrează și nu mai știi ce ai văzut. Le-a mișcat ea cu privirea, sau trenul? Tarkovski nu răspunde. Imaginea e aceeași în ambele variante. Adevărul nu e în imagine. Ca să ajungi la el, trebuie mai întâi să te îndoiești de ce vezi.
 
-Cred că scena asta spune mai mult despre anul care se încheie decât multe bilanțuri. Pentru că vorbim, de fapt, despre funcționarea umană și despre felul în care percepem imaginea care ni se transmite. Ce urmează e doar o introducere în acest capitol: deformarea, voluntară sau involuntară, a percepției.
+Cred că scena asta spune mai mult despre anul care se încheie decât multe bilanțuri. Pentru că vorbim, de fapt, despre funcționalitatea umană și despre felul în care percepem imaginea care ni se transmite. Ce urmează e doar o introducere în acest capitol: deformarea voluntară sau involuntară a percepției.
 
 ## Pâine și circ, croite pe fiecare
 
@@ -24,9 +24,9 @@ Circul roman avea însă un rost pe care îl uităm. Avea rolul de a destinde gl
 
 La omul de azi a apărut altceva: distracția ca formă supremă de divertisment. Un fel de supliment de fericire care nu mai înseamnă nimic în realitate. Ne strângem să ne distrăm, adică să bem, să râdem, să ascultăm muzică. Nimic de transmis, nimic de acumulat. Pur și simplu o decuplare intenționată de la narativul existențial, care să nu implice nicio formă de responsabilitate sau de judecată critică. Avem chiar o expresie pentru asta: „ne îmbătăm ca porcii”, adică fără să mai judecăm deloc.
 
-Nu e nimic nou nici aici. Acum aproape patru sute de ani, Blaise Pascal numea asta *divertissement*: omul fuge de gândul propriei condiții umplându-și timpul cu distracții, iar toată nefericirea lui vine din faptul că nu știe să stea liniștit într-o cameră. În 1932, Aldous Huxley își imagina, în „Minunata lume nouă”, o societate ținută fericită cu soma, un drog care dă fericire fără cauză și fără consecințe. Neil Postman avea să-și deschidă cartea tocmai cu Huxley: ce ne distruge nu e ce urâm, ci ce iubim. Iar Viktor Frankl, psihiatrul care a trecut prin lagărele naziste, scria că atunci când omul nu mai găsește un sens, golul se umple cu plăcere. Plăcerea nu e scopul. E ce rămâne când scopul a dispărut.
+Nu e nimic nou nici aici. Acum aproape patru sute de ani, Blaise Pascal numea asta *divertissement*: omul fuge de gândul propriei condiții umplându-și timpul cu distracții, iar toată nefericirea lui vine din faptul că nu e capabil să stea liniștit într-o cameră. În 1932, Aldous Huxley își imagina, în „Minunata lume nouă”, o societate ținută fericită cu soma, un drog care dă fericire fără cauză și fără consecințe. Neil Postman avea să-și deschidă cartea tocmai cu Huxley: ce ne distruge nu e ce urâm, ci ce iubim. Iar Viktor Frankl, psihiatrul care a trecut prin lagărele naziste, scria că atunci când omul nu mai găsește un sens, golul se umple cu plăcere. Plăcerea nu e scopul. E ce rămâne când scopul a dispărut.
 
-Oamenii s-au distrat dintotdeauna. Romanii aveau Saturnaliile, noi avem petrecerile, și nu e nimic rău în a râde și a asculta muzică împreună. Problema apare când distracția nu mai e pauza dintre lucrurile care contează, ci devine singurul lucru care contează.
+Oamenii s-au distrat dintotdeauna. Romanii aveau saturnaliile, noi avem petrecerile, și nu e nimic rău în a râde și a asculta muzică împreună. Problema apare când distracția nu mai e pauza dintre lucrurile care contează, ci devine singurul lucru care contează.
 
 ## Rețelele care și-au pierdut funcția
 
@@ -64,13 +64,13 @@ Uitați-vă pe stradă. La cel mai mic răgaz, la semafor, în stație, la coad�
 
 Văd asta în fiecare zi la elevii mei. Capacitatea de concentrare scade fantastic de mult, de multe ori sub un minut. Cercetătoarea Gloria Mark, care a măsurat ani la rând cât stă atenția pe un ecran înainte să sară în altă parte, a ajuns la o medie de câteva zeci de secunde. Iar orice acumulare de informație se îndreaptă spre imagine, spre video. Reel-uri de câteva zeci de secunde, de cele mai multe ori pură ficțiune, fără niciun fir narativ, care nu transmit nimic.
 
-Partea gravă nu e scurtimea lor, ci lipsa narativului. O poveste te obligă să ții minte ce a fost înainte și să te întrebi ce urmează. Te obligă la ordine și la judecată. O succesiune de imagini fără legătură te obligă doar să reacționezi. Încă din 1985, Neil Postman avertiza, într-o carte cu un titlu care spune totul, „Ne amuzăm de moarte”, că o cultură care trece de la cuvânt la imagine nu devine neapărat mai cenzurată, ci mai incapabilă să urmărească un raționament. Postman scria despre televizor. Nu avea cum să-și imagineze un televizor în buzunarul fiecărui copil.
+Partea gravă nu e scurtimea lor, ci lipsa narativului. O poveste te obligă să ții minte ce a fost înainte și să te întrebi ce urmează. Te obligă la ordine și la judecată. O succesiune de imagini fără legătură te obligă doar să reacționezi. Încă din 1985, Neil Postman avertiza, într-o carte cu un titlu care spune totul, „Ne amuzăm de moarte”, că o cultură care trece de la cuvânt la imagine nu devine neapărat mai cenzurată, ci mai incapabilă să urmărească un raționament. Postman scria despre televizor. Nu avea cum să-și imagineze un televizor în buzunarul fiecărui copil. Și mai grav e că, după o oră de derulat, omul nu-și va aminti aproape nimic. Creierul nu reține nimic pentru că nu e nimic de reținut. Ceea ce înseamnă că nu tu ai folosit rețeaua, ci rețeaua te-a folosit pe tine.
 
 Jonathan Haidt, psiholog social, numește ce s-a întâmplat după 2010 o „recablare” a copilăriei. Jocul liber și plictiseala au fost înlocuite de ecran, iar anxietatea și depresia la adolescenți au crescut brusc. Haidt are și critici, care îi reproșează că datele arată mai ales corelații, nu cauze. Dar e greu să-l contrazici când vezi o clasă întreagă care nu mai poate sta zece minute cu un text în față.
 
 ## Arta de a gândi
 
-Revin la Tarkovski. El nu doar ținea camera minute în șir pe același cadru. Construia narativul din tăceri. În „Călăuza”, drumul spre Zonă durează câteva minute în care nu se spune nimic: doar fețele celor trei și zgomotul șinelor. Și atunci tu, spectatorul, începi să te întrebi: ce vrea să spună? Filmul se construiește în capul tău, nu pe ecran.
+Revin la Tarkovski. El nu doar ținea camera minute în șir pe același cadru. Construia narativul din tăceri. În „Călăuza”, drumul spre Zonă durează câteva minute în care nu se spune nimic: doar fețele celor trei și zgomotul șinelor. Și atunci tu, spectatorul, începi să te întrebi: ce vrea să spună? Filmul se construiește în capul tău, nu pe ecran. Același lucru se întâmpla când citeam o carte: în mintea cititorului se construia un film al cărții, unic pentru fiecare. Fără lectură, capacitatea imaginativă a creierului s-a diminuat atât de mult încât, la mulți, tinde spre zero. Oamenii își pierd capacitatea de a-și imagina ceva.
 
 Lentila lui Tarkovski observa, cu răbdare, până când realitatea începea să spună ceva. Lentila noastră deformează, repede, până când realitatea nu mai spune nimic.
 
@@ -105,3 +105,4 @@ Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în câ
 11. Amintirea cu cele zece bilete: reală, confirmată de Andrei (30 dec.); rămâne în text.
 12. „Lentila întoarsă”: cererile de chirurgie estetică după fotografii cu filtre (articolul din JAMA Facial Plastic Surgery, 2018, despre „Snapchat dysmorphia”); Baudrillard, „Simulacre și simulare” (1981), ideea hărții care precede teritoriul: formulare și trimitere.
 13. Pascal, „Cugetări”, fragmentul despre *divertissement* și „a sta liniștit într-o cameră” (numerotarea Brunschvicg 139 / Lafuma 136) și o traducere românească; Huxley, „Minunata lume nouă” (1932), soma; Postman, cuvântul-înainte Orwell–Huxley; Viktor Frankl, „vidul existențial” („Omul în căutarea sensului vieții”); Aristotel, „Etica nicomahică”, fericirea ca activitate; Baudrillard, „hiperrealitate”.
+14. Adăugirile lui Andrei (30 dec.): ce rămâne în memorie după o oră de derulat (studii despre memorarea conținutului din fluxuri și efectul fragmentării atenției asupra memoriei); lectura și imaginația (studii despre lectura de ficțiune și imaginația vizuală): formulare prudentă, rămân afirmații de autor.
