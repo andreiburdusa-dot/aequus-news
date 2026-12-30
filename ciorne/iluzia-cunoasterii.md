@@ -24,6 +24,16 @@ Rețelele sociale au pornit ca un loc în care vedeai ce publică oamenii pe car
 
 Fluxul informațional nu doar s-a accelerat. A fost deviat de la funcția lui. Iar rezultatul e o formă nouă și periculoasă de ignoranță: iluzia cunoașterii. Omul care a derulat o oră de imagini are senzația că s-a informat. De fapt, a fost doar ținut ocupat.
 
+## Lentila întoarsă
+
+Mai e ceva, poate mai grav. Asistăm la o modificare a funcției primare a lentilei. Lentila, fie ochiul, fie aparatul de fotografiat, fie camera de filmat, a avut mereu un rost: să observe realitatea din unghiul unui om. Fotograful sau regizorul își asuma acel unghi și îl făcea creativ. Vedeai lumea prin ochii lui, dar era tot lumea.
+
+Astăzi lentila s-a întors spre noi și nu mai observă, ci deformează. În loc să ne asumăm observația realității, o rescriem prin aceste fluxuri și construim o altă formă a propriilor observații, total deformată. Ne facem pe rețele un profil care nu e ceea ce suntem. Ne construim avataruri. Ne modificăm cu inteligența artificială chipurile, apoi întâmplările, apoi sentimentele. Fotografia nu mai e o dovadă că ceva a existat, ci o propunere despre cum am vrea să fi fost.
+
+Medicii au început deja să descrie oameni care cer chirurgului să-i facă să semene cu propria fotografie trecută prin filtre. Ironia e completă: nu mai cerem imaginii să semene cu noi, ci ne cerem nouă să semănăm cu imaginea. Filosoful Jean Baudrillard scria, cu decenii în urmă, despre o lume în care harta ajunge să preceadă teritoriul. Noi am ajuns acolo cu propriul chip.
+
+Așa se închide cercul iluziei. Nu doar că primim o realitate deformată, croită pe fiecare. O producem singuri și apoi o credem.
+
 ## Ce se întâmplă în creier
 
 Aici neuroștiința spune lucruri care merită ascultate.
@@ -49,6 +59,8 @@ Jonathan Haidt, psiholog social, numește ce s-a întâmplat după 2010 o „rec
 ## Arta de a gândi
 
 Revin la Tarkovski. El nu doar ținea camera minute în șir pe același cadru. Construia narativul din tăceri. În „Călăuza”, drumul spre Zonă durează câteva minute în care nu se spune nimic: doar fețele celor trei și zgomotul șinelor. Și atunci tu, spectatorul, începi să te întrebi: ce vrea să spună? Filmul se construiește în capul tău, nu pe ecran.
+
+Lentila lui Tarkovski observa, cu răbdare, până când realitatea începea să spună ceva. Lentila noastră deformează, repede, până când realitatea nu mai spune nimic.
 
 Reel-ul face exact invers. Îți dă totul gata făcut și îți interzice tăcerea, pentru că din tăcere s-ar putea naște un gând, iar un gând te-ar putea face să pleci.
 
@@ -77,3 +89,4 @@ Nu am o soluție. Am doar o recomandare, veche de când lumea: din când în câ
 9. Jonathan Haidt, „The Anxious Generation” (2024), și critica lui Candice Odgers (Nature, 2024).
 10. Tarkovski: „Călăuza” (1979); scena paharelor și a trenului; „Andrei Rubliov” ținut la sertar.
 11. Amintirea cu cele zece bilete: reală, confirmată de Andrei (30 dec.); rămâne în text.
+12. „Lentila întoarsă”: cererile de chirurgie estetică după fotografii cu filtre (articolul din JAMA Facial Plastic Surgery, 2018, despre „Snapchat dysmorphia”); Baudrillard, „Simulacre și simulare” (1981), ideea hărții care precede teritoriul: formulare și trimitere.
