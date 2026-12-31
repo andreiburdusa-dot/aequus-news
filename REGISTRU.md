@@ -39,9 +39,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 ## Ciornă
 
 ### Dimineață
-2026-12-31 00:40 | dimineata (cu Andrei) | AUR: plângerea pentru incitare la ură contra a 15 persoane — notă nouă aur-plangere-15-jurnalisti.html | ciorna/dimineata-2026-12-30 | Așteaptă «publică». LIPSESC: răspunsul Parchetului, textul integral al plângerii.
 
-2026-12-30 21:00 | dimineata (cu Andrei) | ANPA: Costel-Marius Petre, arestat preventiv 30 de zile în dosarul diplomelor — notă nouă anpa-sef-arestat-diplome.html; PURL completat cu Sîbiga, Zelenski/Telegraph și reacțiile la SVR/Lipaev (Oprea, Rodeanu; MAE/Președinția: nimic găsit) | ciorna/dimineata-2026-12-30 | Cerut de Andrei. Așteaptă «publică». LIPSESC la ANPA: instanța, comunicatul parchetului, cine preia ANPA.
 
 2026-12-30 21:10 | seara (cu Andrei) | Cuba: USA Today — cererile economice dinaintea atacului | cuba-atacul-sua-havana.html #act-31-dec + card-cuba-usa-today-31-dec + pagina cuba-usa-today-31-dec.html | ciorna/cuba-usa-today-31-dec | CIORNĂ GATA pentru dimineața de 31 dec.; NU se publică fără «publică» de la Andrei. Surse citite: USA Today 28 dec. (AOL), Democracy Now 29 dec., TNND 15 dec. Ancheta originală din 14 dec. NU a putut fi deschisă (citată ca necitită direct). Ratcliffe, Washburne, Eric Trump, mitingul din octombrie, evaluarea 2026: la „Precizare”, nepreluate. La publicare: În desfășurare, prima pagină, sitemap; rebase pe main (ramura pornește din 40ab76e). După publicare se șterg acest rând și rândul din „De preluat” (29 dec., 23:00).
 
