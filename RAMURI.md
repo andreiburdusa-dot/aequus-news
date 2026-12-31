@@ -1,0 +1,258 @@
+# Ramurile redacției, pe fluxuri
+
+Index făcut pe 31 dec. 2026, la cererea lui Andrei („ca să nu le mai amestecăm”). Ramurile vechi NU se redenumesc și NU se șterg: multe au fost publicate prin rebase, deci nu apar ca „merged”, iar numele lor sunt citate în registru. Ramurile noi poartă fluxul în nume (regula 12 din REGISTRU.md). În GitHub, la Branches, se caută după prefix: `ciorna/dimineata-`, `ciorna/seara-`, `ciorna/adnfm-`, `ciorna/proza-`, `ciorna/diverse-`.
+
+Clasificarea ramurilor vechi e făcută automat, după nume; „Proză” trebuie confirmată de Andrei.
+
+## Dimineață — rezumatele de dimineață (38)
+
+- `ciorna/dimineata-2026-12-30` · 2026-12-30 · Ciornă 30 decembrie: notă nouă „Șeful Agenției pentru Pescuit, arestat preventiv la opt zile după numire” (Ziu
+- `ciorna/dimineata-2026-12-29` · 2026-12-29 · Ciornă 29 decembrie: Cuba #act-29-dec — Congresul pregătește votul pe puterile de război (Jeffries, Coons, Kai
+- `ciorna/dimineata-2026-12-28` · 2026-12-28 · Publicare 28 decembrie, la cererea lui Andrei («Publică»): notă nouă „Moscova amenință Chișinăul: Galuzin desp
+- `ciorna/dimineata-2026-12-25` · 2026-12-25 · Ciornă de dimineață, 25 decembrie: Starshield, SpaceX recunoaște limitarea din octombrie (#act-25-dec, articol
+- `ciorna/dimineata-2026-12-24` · 2026-12-24 · Ciornă de dimineață, 24 decembrie: Bugetul pe 2027, răspunderea angajată, moțiunea fără semnături (#act-24-dec
+- `ciorna/dimineata-2026-12-23` · 2026-12-23 · Ciornă de dimineață, 23 decembrie: Kushner, garanția americană abia după „cadrul” cu Rusia (cine-vorbeste-pent
+- `ciorna/dimineata-2026-12-22` · 2026-12-22 · Ciornă de dimineață, 22 decembrie: Bugetul pe 2027, aprobat de Guvern (#act-22-dec, articolul de fond); NDAA: 
+- `ciorna/dimineata-2026-12-21` · 2026-12-21 · Ciornă de dimineață, 21 decembrie: Iran, actualizare datată (Basra, 16 și 20 dec.; Garda, petroliere „pe mine”
+- `ciorna/dimineata-2026-12-18` · 2026-12-18 · Ramura ciorna/dimineata-2026-12-18 adusă la zi după rebase pe main (conținutul identic cu main)
+- `ciorna/dimineata-2026-12-17` · 2026-12-17 · Publicare 17 decembrie, dimineața, la cererea lui Andrei: nota de fond „Bruxelles numește «apele românești»” (
+- `ciorna/dimineata-2026-12-16` · 2026-12-16 · Publicare 16 decembrie, la cererea lui Andrei: nota de fond „Legea care numește România, blocată a doua oară î
+- `ciorna/dimineata-2026-12-15` · 2026-12-15 · Publicare 15 decembrie, dimineața, la cererea lui Andrei («publică ambele»): nota „Ordinul lui Rezaei” cu actu
+- `ciorna/dimineata-2026-12-14` · 2026-12-14 · Ciornă 14 decembrie: actualizare Barič (incendiul nestins duminică, locuitorii nu se întorc; bilanțul 13, ABC 
+- `ciorna/dimineata-2026-12-11` · 2026-12-11 · Ciornă 11 decembrie: Tinca, propunere de numire aprobată (formularea comunicatului)
+- `ciorna/dimineata-2026-12-10` · 2026-12-10 · Ciornă 10 decembrie: interdicția de a cumpăra acțiuni (Steil, 296–126, inclusiv președintele; Luna, 242–177; R
+- `ciorna/dimineata-2026-12-09` · 2026-12-09 · Cardul „Nava mediatorului”: bandă «Citește articolul întreg pe aequus.news →» și cod QR spre articol (modelul 
+- `ciorna/dimineata-2026-12-08` · 2026-12-08 · Ciornă 8 decembrie, Taxele locale: cum a fost oprită ordonanța (cererea premierului către SGG, nicio ședință d
+- `ciorna/dimineata-2026-12-07` · 2026-12-07 · Ciornă fond, 7 decembrie: «Pe scurt» fără repetiție; Brentul, luni dimineață
+- `ciorna/dimineata-2026-12-04` · 2026-12-04 · Ciornă dimineață, 4 decembrie: articolul de fond „«De principiu, îmi doresc al doilea mandat.» Doi ani de la a
+- `ciorna/dimineata-2026-12-03` · 2026-12-03 · Ciornă dimineață, 3 decembrie: articolul de fond „Războiul din spatele blocadei” (New York Times: lovituri ame
+- `ciorna/dimineata-2026-12-02` · 2026-12-02 · Ciornă dimineață, 2 decembrie: articolul de fond „«Nimeni nu va mai putea exporta». Ghalibaf amenință petrolul
+- `ciorna/dimineata-2026-12-01` · 2026-12-01 · Ciornă dimineață, 1 decembrie: Notă nouă „1 Decembrie: coroana care lipsește, coroana din program și invitații
+- `ciorna/dimineata-2026-11-30` · 2026-11-30 · Ciornă 30 noiembrie, firul Trump: verificat la sursă, cine cere înlăturarea lui Kushner și Witkoff (Merejko, I
+- `ciorna/dimineata-2026-11-27` · 2026-11-27 · Ciornă dimineață, 27 noiembrie: Notă nouă „O antenă radar în Kuweit” (doi tehnicieni Rheinmetall Italia uciși;
+- `ciorna/dimineata-2026-11-26` · 2026-11-26 · Ciornă dimineață, 26 noiembrie: Notă nouă „Aceeași cifră, altă lege” (USTR, Secțiunea 301, 15% pentru UE; Olof
+- `ciorna/dimineata-2026-11-25` · 2026-11-25 · Ciornă dimineață, 25 noiembrie: Notă nouă „Muniție da, război nu” (liderii republicani din Senat, deschiși la 
+- `ciorna/dimineata-2026-11-24` · 2026-11-24 · Ciornă dimineață, 24 noiembrie: Notă nouă „Acasă, nu achitat” (Georgescu: arest la domiciliu definitiv, CAB 23
+- `ciorna/dimineata-2026-11-23` · 2026-11-23 · Ciornă dimineață, 23 noiembrie: Notă nouă „Nicio pagubă” (Trump pune atacurile Iranului pe seama democraților;
+- `ciorna/dimineata-2026-11-22` · 2026-11-22 · Ciornă dimineață, 22 noiembrie: Notă nouă „NATO în schimbul Donbasului” (WSJ: Kushner și Witkoff, cele două va
+- `ciorna/dimineata-2026-11-21` · 2026-11-21 · Pacea cu termen: corectură, cifrele atacului din 19–20 noiembrie după Forțele Aeriene ucrainene (84 de rachete
+- `ciorna/dimineata-2026-11-20` · 2026-11-20 · Ciornă dimineață, 20 noiembrie: Notă nouă „Un telefon, trei versiuni” (Trump la Coaliția de Voință, Berlin; Po
+- `ciorna/dimineata-2026-11-19` · 2026-11-19 · Shenzhen, 19 noiembrie: Analiză nouă „Patru puncte și o tăcere. Ce și-a asumat, de fapt, Washingtonul la Shenz
+- `ciorna/dimineata-2026-11-18` · 2026-11-18 · Shenzhen, 18 noiembrie, 22:15: AP — întâlnire separată Trump–Putin joi, Trump despre Ucraina; card „Shenzhen, 
+- `ciorna/dimineata-2026-11-17` · 2026-11-17 · Ciornă dimineață, 17 noiembrie: Notă nouă „Trei versiuni ale aceleiași mese. Ce spune fiecare parte că se disc
+- `ciorna/dimineata-2026-11-16` · 2026-11-16 · Publicare 16 noiembrie: ciorna de dimineață (Marea Neagră — trei nave lângă Sulina; Donbas pentru NATO; superp
+- `ciorna/dimineata-2026-11-14` · 2026-11-14 · Ciornă dimineață, 14 noiembrie: Notă nouă „Cinci la masă. Europa și-a ales negociatorii pentru Ucraina, Români
+- `ciorna/dimineata-2026-11-13` · 2026-11-13 · Notă: „Propunerile din 2021.” Ce i-a amintit Putin lui Trump și de ce e vorba despre România; card; actualizăr
+- `ciorna/dimineata-2026-11-12` · 2026-11-12 · Ciornă dimineața 12 noiembrie: notă nouă — Iranul nu a numit România (Rezaei, Mildenhall, Kogălniceanu); card;
+
+## Dimineață — știri și actualizări (sesiuni ad-hoc) (115)
+
+- `ciorna/cuba-usa-today-31-dec` · 2026-12-30 · Ciornă 31 decembrie: Cuba #act-31-dec (USA Today: cererile economice dinaintea atacului), card, pagina de dist
+- `ciorna/china-antelope-reef-2026-12-30` · 2026-12-30 · Ciornă 30 decembrie: China, pista de pe Antelope Reef (Paracel), verificată la sursă (AMTI/CSIS, MAE Vietnam, 
+- `ciorna/buget-promulgat-2026-12-29` · 2026-12-29 · Ciornă 29 decembrie: Bugetul 2027 #act-29-dec — CCR respinge sesizarea AUR, Nicușor Dan promulgă cele trei leg
+- `ciorna/cuba-londra-2026-12-29` · 2026-12-29 · Ciornă Cuba #act-29-dec-seara: toate reacțiile (Guterres, Miliband, von der Leyen, Kallas, Tajani, Carney, Tru
+- `ciorna/svr-radare-2026-12-28` · 2026-12-28 · Ciornă SVR/radare: listări (romania, arhiva, toate), În desfășurare, prima pagină, sitemap. Nepublicat
+- `ciorna/cuba-actualizare-2026-12-28` · 2026-12-28 · Ciornă Cuba #act-28-dec-seara: Cuba rupe relațiile diplomatice (Rodríguez, Ritzau), conferința lui Trump (în t
+- `ciorna/cuba-atac-2026-12-28` · 2026-12-28 · Ciornă Cuba: CBS (explicațiile către Havana, Rubio/Hegseth/Caine la Mar-a-Lago), conferința de presă anunțată.
+- `ciorna/moldova-transnistria-2026-12-28` · 2026-12-28 · Publicare 28 decembrie, la cererea lui Andrei («Publică»): notă nouă „Moscova amenință Chișinăul: Galuzin desp
+- `ciorna/serbia-rezultate-2026-12-28` · 2026-12-27 · Ciornă Serbia #act-28-dec: cifrele CRTA (83,7%, prezență 33,2%) și interviul Saičić despre UE (Reuters, prin A
+- `ciorna/flancul-estic-2026-12-27` · 2026-12-27 · Publicare 27 decembrie, la cererea lui Andrei («Publică»): articol de fond „Cinci zile pe flancul estic: o rac
+- `ciorna/israel-cuba-2026-12-27` · 2026-12-27 · Publicare 27 decembrie, la cererea lui Andrei («Publică»): Israel după vot (#act-27-dec): Tel Aviv, 31 de poli
+- `ciorna/serbia-prezidentiale-2026-12-26` · 2026-12-26 · Ciornă 26 decembrie: fir nou „Serbia după vot”, notă „Serbia își alege președintele fără partidul lui Vučić” (
+- `ciorna/finlanda-kh101-2026-12-26` · 2026-12-26 · Ciornă 26 decembrie: notă nouă „Finlanda doboară o rachetă rusă, «foarte probabil» Kh-101, cu explozibil” (UE/
+- `ciorna/rutte-23-dec` · 2026-12-23 · Ciornă: Rutte, interviul dpa din 23 decembrie (capcana lui Putin, flota-fantomă, modelele Poloniei și Danemarc
+- `ciorna/baric-23-dec` · 2026-12-23 · Barič, 23 decembrie: card, pagină de distribuire, rândul din În desfășurare
+- `ciorna/razboiul-nu-are-buton-de-reset` · 2026-12-22 · Ciornă: „Războiul nu are buton de reset”, amintire de Andrei Burdușa din clădirea CC, decembrie 1989 (Cultură;
+- `ciorna/22-decembrie-1989` · 2026-12-21 · Prima pagină: blocul „22 decembrie 1989 · Amintire” (de scos după 23 decembrie). Cerut de Andrei
+- `ciorna/kerci-2026-12-20` · 2026-12-20 · Sulina: MAE rus, textul despre neutralitate, după Lenta.ru și News.ru (document difuzat de misiunea rusă la ON
+- `ciorna/meloni-2026-12-18` · 2026-12-18 · Ciornă 18 decembrie: nota Meloni rescrisă, „Meloni: bani pentru Ucraina în 2027, dar nu ca linie fixă în buget
+- `ciorna/infringement-cronologia` · 2026-12-18 · Publicare 18 decembrie, la cererea lui Andrei («publică»): „Cum s-a ajuns la infringementul pentru Înalta Curt
+- `ciorna/sabotaj-rusia-17-dec` · 2026-12-17 · Ciornă 17 decembrie: Sabotaj la Brașov, actualizare datată 17 decembrie (comunicatul MApN–SRI–MAI–DIICOT: Kogă
+- `ciorna/trump-epstein-override-17-dec` · 2026-12-17 · Ciornă 17 decembrie: Trump până pe 3 ianuarie, Camera anulează veto-ul pe legea dosarelor Epstein (415–5); În 
+- `ciorna/infringement-iccj-act-17-dec` · 2026-12-17 · Ciornă 17 decembrie: infringementul ÎCCJ, actualizarea completată cu Alexandru Muraru (comunicatul e al CSM; 2
+- `ciorna/trump-epstein-veto-2026-12-17` · 2026-12-17 · Publicare 17 decembrie, la cererea lui Andrei: Trump până pe 3 ianuarie, veto pe legea dosarelor Epstein (CBS,
+- `ciorna/infringement-iccj-2026-12-16` · 2026-12-16 · Ciornă 16 decembrie: „Bruxelles deschide procedura împotriva României pentru deciziile Înaltei Curți” (INFR(20
+- `ciorna/coalitia-antibalistica-2026-12-16` · 2026-12-16 · Publicare 16 decembrie, la cererea lui Andrei: „Scutul fără Patriot: 13 țări la Paris pentru Freyja”; În desfă
+- `ciorna/meloni-consiliu-2026-12-16` · 2026-12-16 · Ciornă 16 decembrie: nota „Meloni: bani pentru Ucraina în 2027, dar nu ca linie fixă în bugetul UE. Consiliul 
+- `ciorna/g20-tablou-2026-12-16` · 2026-12-16 · Ciornă 16 decembrie: articolul de fond „G20 de la Doral, tabloul complet” (liderii unul câte unul; Trump: tang
+- `ciorna/pnl-excluderi-2026-12-15` · 2026-12-15 · Publicare 15 decembrie, la cererea lui Andrei («publică tot»): nota „PNL își scoate din grupuri 13 parlamentar
+- `ciorna/marea-neagra-marinari-2026-12-15` · 2026-12-14 · Ciornă pentru 15 decembrie, dimineața: nota „Câți marinari a ucis războiul dronelor de lângă România? 34, 40 s
+- `ciorna/g20-doral-2026-12-14` · 2026-12-14 · Publicare 14 decembrie, seara: „G20 la Doral” (Putin prin video, după AFP: „not about an invasion”; Lavrov, fă
+- `ciorna/baric-corectura-2026-12-14` · 2026-12-14 · Ciornă 14 decembrie: Barič, bilanțul oficial urcă la 14 (Dačić; Čaušić: a 14-a victimă, cetățean indonezian); 
+- `ciorna/popovici-capcana-2026-12-14` · 2026-12-14 · Ciornă 14 decembrie: Verificat la sursă, „Popovici, Nicușor Dan și «Aurea AI»: nu e o știre, e momeala unei în
+- `ciorna/israel-proteste-2026-12-14` · 2026-12-14 · Ciornă 14 decembrie: actualizare „Israel după vot” (Netanyahu la predare, după Channel 12; Ayalon blocată, 24 
+- `ciorna/baric-2026-12-13` · 2026-12-13 · Ciornă 13 decembrie: notă „Exploziile de la Barič: 13 morți. Ce s-a verificat și ce nu” (Guvernul Serbiei, RTS
+- `ciorna/ust-luga-2026-12-13` · 2026-12-13 · Ciornă 13 decembrie: notă „Ust-Luga și aeroporturile Moscovei: atacurile sunt reale, dar din 11 decembrie” (SB
+- `ciorna/radare-germane-2026-12-13` · 2026-12-13 · Ciornă 13 decembrie: nota „Radare germane pe flancul estic” (FT, Reuters: cel puțin patru TRL-4D LR Hensoldt–E
+- `ciorna/razboi-iran-camera-2026-12-11` · 2026-12-11 · Ciornă 11 decembrie: Camera adoptă din nou, 213–208, rezoluția lui Massie de oprire a războiului din Iran (H.C
+- `ciorna/israel-eisenkot-2026-12-11` · 2026-12-11 · Ciornă 11 decembrie: actualizare „Israel după vot” (Eisenkot, premier al unui guvern minoritar, 58–50; Ra'am d
+- `ciorna/pnrr-23-jaloane` · 2026-12-10 · Notă de lucru (nu pentru site): propunerea PNRR, 23 de jaloane, și Grindeanu, cu faptele verificate pe 10 dece
+- `ciorna/actualizare-2026-12-09-seara` · 2026-12-09 · Ciornă 9 decembrie, seara: notele „Chelaru la Comisia de apărare” (Senatul, 61–13, voturile PSD și AUR; condam
+- `ciorna/actualizare-2026-12-08` · 2026-12-08 · Ciornă 8 decembrie: actualizare „Trump până pe 3 ianuarie” (Al Green: H.Res. 1684, trei articole despre război
+- `ciorna/taxe-locale-8-dec` · 2026-12-08 · Ciornă: actualizare 8 decembrie la „Taxele locale” (Ministerul Finanțelor: indexarea, opțională pentru primări
+- `ciorna/f16-actualizare-2026-12-07` · 2026-12-07 · Ciornă 7 decembrie seara: actualizare la „Foc prieten deasupra Ormuzului” (Parnell: Pentagonul renunță la term
+- `ciorna/taxe-locale-7-dec` · 2026-12-07 · Ciornă: actualizare 7 decembrie la „Taxele locale” (Niculescu oprește publicarea ordonanței; PSD cere reanaliz
+- `ciorna/corectura-kh101-2026-12-07` · 2026-12-07 · Corectură 7 decembrie: rachetele din Polonia, 20 noiembrie — trei Kh-101, nu două rachete și o dronă (procuror
+- `ciorna/kushner-nato-2026-12-07` · 2026-12-07 · Ciornă 7 decembrie: completare la „Trump până pe 3 ianuarie” (informarea lui Kushner și Witkoff din 1 decembri
+- `ciorna/nvidia-2026-12-07` · 2026-12-07 · Ciornă 7 decembrie: actualizare „Trump până pe 3 ianuarie” (Nvidia: rezumatul Comisiei de afaceri externe desp
+- `ciorna/chisalita-actualizare-2026-12-07` · 2026-12-07 · Ciornă 7 decembrie: actualizare la „Ministrul Energiei a demisionat” (Popa: decizia 525/2026, propunerea lui C
+- `ciorna/jdanova-nato-2026-12-06` · 2026-12-06 · Ciornă 6 decembrie: notă „Rusia cere retragerea trupelor NATO din Europa de Est. Ce a spus Iulia Jdanova și de
+- `ciorna/zelenski-g20-2026-12-06` · 2026-12-06 · Ciornă 6 decembrie: actualizare „Trump până pe 3 ianuarie” (G20 de la Miami: Peskov, Lavrov conduce delegația;
+- `ciorna/chisalita-demisie-2026-12-06` · 2026-12-06 · Ciornă 6 decembrie: notă „Ministrul Energiei, Dumitru Chisăliță, demisionează după 47 de zile. Premierul Nicul
+- `ciorna/taxe-locale-2026-12-04` · 2026-12-04 · Ciornă seară, 4 decembrie: notă „Taxele locale cresc cu 7,3% din ianuarie. Guvernul spune «actualizare», PSD c
+- `ciorna/kaliningrad-transcrierea` · 2026-12-03 · Ciornă, 3 decembrie: „Transcrierea din nimic” (Well-wisher81, Medium, japoneză; CAJ News Africa; cronologia TG
+- `ciorna/coroana-2026-12-02` · 2026-12-02 · Corectură în textul din 1 decembrie: „Pe scurt”, „Ce nu se știe”, interpretarea și „De urmărit” (coroana Preșe
+- `ciorna/spania-30-noiembrie` · 2026-11-30 · Ciornă 30 noiembrie: Notă nouă „Spania trece la dreapta” (PP 132, PSOE 116, Vox 52 la 99,8%, AP; Sánchez, Feij
+- `ciorna/actualizari-2026-11-29` · 2026-11-29 · Ciornă actualizări 29 noiembrie: Trump până pe 3 ianuarie (Zelenski la Al Jazeera, armistițiu pe linia de cont
+- `ciorna/ce-ramane-in-mana-lui-trump` · 2026-11-29 · Publicare: articolul de fond „Ce rămâne în mâna lui Trump după 3 ianuarie”, 29 noiembrie; Global, toate, arhiv
+- `ciorna/shenzhen-19-noiembrie` · 2026-11-19 · Ciornă Shenzhen, 19 noiembrie: Notă nouă „Trei la masă, niciun text. Ce s-a spus la Shenzhen și ce nu”; card; 
+- `ciorna/chiriac-husi` · 2026-11-11 · Ciornă: Capturarea XL — milionul din declarația de avere a procurorului general, cifra președintelui, rezultat
+- `ciorna/capturarea-xxxiv` · 2026-11-11 · Ciornă: Seria Capturarea XL — Urmăm semnăturile. Cui i-a folosit stiloul lui Nicușor Dan (tabelul deciziilor d
+- `ciorna/abu-dhabi-ziua-2` · 2026-11-11 · Ciornă: Cine vorbește pentru Europa — actualizare 11 noiembrie (Abu Dhabi s-a încheiat: schimb de prizonieri î
+- `ciorna/nicusor-dan-vanghele` · 2026-11-10 · Interzis la Cotroceni: reacția lui Dominic Fritz (USR)
+- `ciorna/actualizari-10-nov-seara` · 2026-11-10 · Ciornă: Cine vorbește pentru Europa — actualizare 10 noiembrie seara (Abu Dhabi, ziua 1: europenii consultați 
+- `ciorna/actualizari-10-nov` · 2026-11-10 · Ciornă: actualizări 10 noiembrie — Cine vorbește pentru Europa (echipa UE la Abu Dhabi, anunțată la București,
+- `ciorna/actualizari-9-nov` · 2026-11-09 · Ciornă: actualizări 9 noiembrie — Blocada fără război (Trump la CNN, petrolierele, Riyadh), Trump până pe 3 ia
+- `ciorna/cacialma` · 2026-11-08 · Ciornă: firul Trump — tabelul „Cine pleacă, cine tace, cine votează contra”
+- `ciorna/blocada-actualizare` · 2026-11-08 · Ciornă: Blocada fără război — actualizare 8 noiembrie seara (Vance, planul CENTCOM de trei zile, bomba nuclear
+- `ciorna/actualizari-8-nov` · 2026-11-08 · Ciornă: actualizări 8 noiembrie — Trump până pe 3 ianuarie (ordinul către Justiție, monumentul, Congresul) și 
+- `ciorna/blocada-fara-razboi` · 2026-11-08 · Ciornă: Blocada fără război. Cât de aproape e Golful de punctul fără întoarcere (8 noiembrie) — prima pagină, 
+- `ciorna/meloni-o-singura-voce` · 2026-11-07 · Ciornă: Cine vorbește pentru Europa? Opt mese, niciun mandat (Meloni–Costa, 7 noiembrie) — prima pagină, În de
+- `ciorna/trump-pana-pe-3-ianuarie` · 2026-11-07 · Ciornă: Rața șchioapă. Ce face Trump până pe 3 ianuarie (fir nou, 7 noiembrie) — prima pagină, În desfășurare,
+- `ciorna/bulgaria-dupa-vot` · 2026-11-07 · Card: Bulgaria după vot (actualizarea din 7 noiembrie)
+- `ciorna/trump-dmitriev-act` · 2026-11-07 · Publicare 7 noiembrie: actualizare „Mai mult decât Ucraina” (Kushner, FT, Consiliul de Securitate rus, Zelensk
+- `ciorna/factura-esalonare` · 2026-11-07 · Publicare 7 noiembrie: actualizare Factura magistraților (eșalonarea propusă de Niculescu, Savonea laudă „schi
+- `ciorna/trump-dmitriev` · 2026-11-06 · Ciornă trump-dmitriev: prima pagină, În desfășurare, Global, arhivă, sitemap
+- `ciorna/euroobligatiuni-niculescu` · 2026-11-03 · Ciornă: Prima datorie externă a Guvernului Niculescu — 4,5 miliarde de euro, la dobânzi între 5,3% și 6,8% (3 
+- `ciorna/bulgaria-iotova` · 2026-11-02 · Ciornă: Iotova, aleasă — un forum pentru Marea Neagră, cu Rusia la masă (2 noiembrie); trimitere din Bulgaria 
+- `ciorna/ora-premierului` · 2026-11-02 · Ciornă: Premierul nu vine să explice deficitul — Ora prim-ministrului cerută de AUR, ținta cash și cea ESA (2 
+- `ciorna/alegeri-t1` · 2026-11-02 · Ciornă: Ce înseamnă alegerile americane pentru România — actualizare 2 noiembrie (în ajunul votului): vânzarea
+- `ciorna/alegeri-t2` · 2026-11-01 · Ciornă: Ce înseamnă alegerile americane pentru România — actualizare 1 noiembrie (T-2): estimările finale, Ins
+- `ciorna/drone-iasi` · 2026-11-01 · Ciornă: Două drone dinspre Republica Moldova — șase județe în alertă, patru F-16, nicio dronă doborâtă (1 noie
+- `ciorna/fritz-dan-bruxelles` · 2026-11-01 · Ciornă: Două răspunsuri la aceeași întrebare — Nicușor Dan, CCR și scrisoarea către Comisie despre amendamentu
+- `ciorna/guvern-30-octombrie` · 2026-10-31 · Ciornă Guvern 30 oct.: card — formularea pentru investițiile noi, cu excepțiile
+- `ciorna/polonia-tk` · 2026-10-31 · Ciornă Polonia: „amenințarea la adresa securității interne” din declarația lui Nawrocki
+- `ciorna/rectificare-actualizare` · 2026-10-30 · Ciornă: actualizarea rectificării — formulare prudentă, ordonanța în afara agendei publicate
+- `ciorna/rectificare-urgenta` · 2026-10-30 · Ciornă (nepublicată): Prima rectificare — unghiul politic, 60 de miliarde cerute, decizia cu Grindeanu
+- `ciorna/kovesi-eppo` · 2026-10-30 · Ciornă: Cum se ucide un parchet fără să tragi — avertismentul cu care pleacă Kövesi (30 octombrie)
+- `ciorna/israel-final` · 2026-10-30 · Ciornă: Israel după vot — actualizare 30 octombrie: rezultatele finale, 53–48–19
+- `ciorna/alegeri-t4` · 2026-10-30 · Ciornă: Ce înseamnă alegerile americane pentru România — actualizare 30 octombrie: oferta pentru trupe, Colby 
+- `ciorna/graham-rdif` · 2026-10-30 · Ciornă: Legea Graham — actualizare 30 octombrie: RDIF, fondul lui Dmitriev, și scrisoarea Blumenthal pentru pr
+- `ciorna/rectificare` · 2026-10-30 · Ciornă: Rectificarea care plătește dobânzile — deficit +3,5 mld., cât dobânzile; 6,2% prin PIB-ul revizuit (30
+- `ciorna/alegeri-t5` · 2026-10-29 · Ciornă: Ce înseamnă alegerile americane pentru România — actualizare 29 octombrie, cinci zile înainte de vot
+- `ciorna/carfil` · 2026-10-29 · Ciornă: Sabotaj la Brașov, drone la Kaliakra (29 octombrie); Contship Jet adăugată în tabelul din Zece nave în
+- `ciorna/reforma-administrativa` · 2026-10-29 · Ciornă: Reforma cerută de PSD prin asumarea răspunderii — comasare din 2028, agențiile la Neacșu (29 octombrie
+- `ciorna/deficit-noua-luni` · 2026-10-28 · Ciornă deficit: postarea lui Nazare ca sursă primară — ponderea fondurilor UE, efectul de bază din septembrie
+- `ciorna/israel-alegeri` · 2026-10-28 · Ciornă Israel: card — blocurile aproape la egalitate
+- `ciorna/graham-banci` · 2026-10-27 · Ciornă: Legea Graham — actualizare 27 octombrie: Congresul cere băncilor și porturilor păstrarea documentelor 
+- `ciorna/patriot-zelenski` · 2026-10-27 · Ciornă: După o mie de drone — actualizare 27 octombrie: Zelenski îl numește pe Hegseth (Patriot și NASAMS)
+- `ciorna/serbia` · 2026-10-26 · Ciornă Serbia: cifrele parțiale RIK la 57,65% din secții
+- `ciorna/bulgaria` · 2026-10-26 · Ciornă Bulgaria: profilul lui Ghiurov (viceguvernator, independent, premier interimar 19 feb.–8 mai)
+- `ciorna/alegeri-americane` · 2026-10-24 · Ciornă: Ce înseamnă alegerile americane pentru România (24 octombrie)
+- `ciorna/magistrati-cedo` · 2026-10-24 · Ciornă: Pușcașu contra României — ce schimbă decizia CEDO în factura magistraților (24 octombrie)
+- `ciorna/khoryv` · 2026-10-24 · Ciornă: Khoryv — o navă scufundată la 24 de kilometri de Constanța, a doua zi după CSAT (24 octombrie); actual
+- `ciorna/starshield` · 2026-10-23 · Ciornă: Starshield — un telefon a pornit ce nimeni nu recunoaște că a oprit (23 octombrie)
+- `ciorna/materiale-23-octombrie` · 2026-10-22 · Ciornă: materiale 23 octombrie — Rodica Culcer, verificat (Pilonul II, taxe, OUG/INA, Ene, Chiriac)
+- `ciorna/oslo-sankt-petersburg` · 2026-10-22 · Ciornă: De la Oslo la Sankt Petersburg — cardul, data 22 octombrie
+- `ciorna/patriot-wapo` · 2026-10-21 · Ciornă: După o mie de drone — actualizare 21 octombrie: Washington Post, Rubio, avertizările reluate
+- `ciorna/factura-magistratilor` · 2026-10-21 · Ciornă: 5 sau 13 miliarde? Factura magistraților, la patru zile de termen
+- `ciorna/vot-de-necesitate` · 2026-10-20 · Ciornă: Guvernul Niculescu, învestit cu 280 de voturi — rescriere după vot
+- `ciorna/patriot-purl` · 2026-10-20 · Ciornă: După o mie de drone — actualizare 20 octombrie, interceptoarele Patriot de la Pentagon
+- `ciorna/a-doua-ialta` · 2026-10-19 · Ciornă: Povara unei a doua Ialte — propunerea Putin–Trump–Xi și precedentul 1944–1947
+- `ciorna/graham-reactii` · 2026-10-17 · Ciornă: Legea Graham — actualizare cu reacțiile din Congres
+- `ciorna/17-octombrie` · 2026-10-17 · Ciorne 17 octombrie: Legea Graham suspendată, drone la Sulina, Neacșu la Interne
+- `ciorna/fara-avertizare` · 2026-10-16 · Ciornă: secțiunea despre Congres și termenul de 18 octombrie
+
+## Seară (40)
+
+- `ciorna/seara-2026-12-30` · 2026-12-30 · Prima pagină: cardul de seară din 30 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-29` · 2026-12-29 · Prima pagină: cardul de seară din 29 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-28` · 2026-12-28 · Prima pagină: cardul de seară din 28 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-25` · 2026-12-25 · Carduri Ormuz (24 dec. și cardurile de seară din 14, 21, 24 dec.): „lovite de mine” în loc de „pe mine” (cerut
+- `ciorna/seara-2026-12-24` · 2026-12-24 · Prima pagină: cardul de seară din 24 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-23` · 2026-12-23 · Prima pagină: cardul de seară din 23 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-22` · 2026-12-22 · Prima pagină: cardul de seară din 22 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-21` · 2026-12-21 · Prima pagină: cardul de seară din 21 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-17` · 2026-12-17 · Prima pagină: cardul de seară din 17 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-16` · 2026-12-16 · Prima pagină: cardul de seară din 16 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-15` · 2026-12-15 · Prima pagină: cardul de seară din 15 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-14` · 2026-12-14 · Prima pagină: cardul de seară din 14 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-13` · 2026-12-13 · Prima pagină: cardul de seară din 13 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-11` · 2026-12-11 · Prima pagină: cardul de seară din 11 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-10` · 2026-12-10 · Prima pagină: cardul de seară din 10 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-09` · 2026-12-09 · Prima pagină: cardul de seară din 9 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-08` · 2026-12-08 · Prima pagină: cardul de seară din 8 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-07` · 2026-12-07 · Prima pagină: cardul de seară din 7 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-04` · 2026-12-04 · Prima pagină: cardul de seară din 4 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-03` · 2026-12-03 · Cardul de seară, 3 decembrie, refăcut: Transcrierea din nimic intră pe card (metanierul trece la Războiul din 
+- `ciorna/seara-2026-12-02-card` · 2026-12-02 · Prima pagină: cardul de seară din 2 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-12-02` · 2026-12-02 · Interpretarea: fără afirmația neverificată despre «prima dată»
+- `ciorna/seara-2026-12-01` · 2026-12-01 · Prima pagină: cardul de seară din 1 decembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-30` · 2026-11-30 · Prima pagină: cardul de seară din 30 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-29` · 2026-11-29 · Prima pagină: cardul de seară din 29 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-27` · 2026-11-27 · Prima pagină: cardul de seară din 27 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-26` · 2026-11-26 · Prima pagină: cardul de seară din 26 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-25` · 2026-11-25 · Prima pagină: cardul de seară din 25 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-24` · 2026-11-24 · Prima pagină: cardul de seară din 24 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-23` · 2026-11-23 · Prima pagină: cardul de seară din 23 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-22` · 2026-11-22 · Prima pagină: cardul de seară din 22 noiembrie sub „În desfășurare”
+- `ciorna/seara-2026-11-21` · 2026-11-21 · Ciornă seara, 21 noiembrie: card „Ce s-a mai întâmplat azi” (Pacea cu termen, Shenzhen: patru puncte, arhiva R
+- `ciorna/card-seara-prima-pagina` · 2026-11-20 · Prima pagină: cardul de seară din 20 noiembrie sub „În desfășurare” (ciornă, nemergeuită)
+- `ciorna/seara-2026-11-20` · 2026-11-20 · Ciornă seara, 20 noiembrie: card „Ce s-a mai întâmplat azi” (telefonul de la Berlin, Senatul 48–51, Iran)
+- `ciorna/seara-19-noiembrie` · 2026-11-19 · Ciornă seara, 19 noiembrie: card „Ce s-a mai întâmplat azi” (Shenzhen, Neacșu, Marea Neagră)
+- `ciorna/seara-2026-11-17` · 2026-11-17 · Card seară, 17 noiembrie: Ce s-a mai întâmplat azi (Shenzhen, Betul 8, Bahrain, Trump spre Asia)
+- `ciorna/seara-2026-11-16` · 2026-11-16 · Card seară, 16 noiembrie: Ce s-a mișcat azi (Sulina, Donbas pentru NATO, Guvernul Niculescu verificat)
+- `ciorna/seara-2026-11-15` · 2026-11-15 · Ciornă: 20 de zile de Guvern Niculescu, verificat la sursă (12 afirmații); card; cardul de seară cu trei subie
+- `ciorna/seara-13-noiembrie` · 2026-11-13 · Card de seară: Ce s-a mișcat azi, 13 noiembrie
+- `ciorna/seara-2026-11-12` · 2026-11-12 · Card „Ce s-a mișcat azi” — 12 noiembrie (ciornă)
+
+## ADN FM (0)
+
+(nimic)
+
+## Proză (de confirmat de Andrei) (5)
+
+- `ciorna/eseu-iluzia-cunoasterii` · 2026-12-30 · Eseu: looksmaxxing și bone smashing în «Lentila întoarsă» (UT Southwestern, Mater)
+- `cultura-programat` · 2026-10-23 · Card Filantropica: semnătura simplă ANONYMI
+- `cultura-film` · 2026-10-23 · Străinul: autorii rămân anonimi (semnătura „Doi spectatori”, fără fotografie), card nou
+- `filantropica-23-oct` · 2026-10-23 · Străinul: autorii rămân anonimi (semnătura „Doi spectatori”, fără fotografie), card nou
+- `ciorna/editorial-o-suta-de-ani` · 2026-10-19 · Ciornă editorial: ton mai dur — vârsta puterii, tăcerea de la Cotroceni
+
+## Diverse (36)
+
+- `ciorna/retrospectiva-2026` · 2026-12-30 · Ciornă: Retrospectiva 2026 (tabloul anului, firele, întrebarea despre valul naționalist), card. Fără concluzia
+- `ciorna/muzicieni-2026` · 2026-12-30 · Ciornă 30 decembrie: muzicienii care au murit în 2026 (România și lumea, lună cu lună, două surse pentru fieca
+- `ciorna/fond-2026-12-27` · 2026-12-26 · Ciornă fond, 27 decembrie: Kataeb Hezbollah, aceeași grafie peste tot. Nepublicat
+- `ciorna/sambata-2026-12-26` · 2026-12-26 · Ciornă sâmbătă, 26 decembrie: cardul săptămânii 21–25 decembrie (Ormuz: Garda, încă patru petroliere lovite de
+- `ciorna/clint-eastwood-1930-2026` · 2026-12-23 · Ciornă: „Clint Eastwood (1930–2026)”, notă în Cultură (CBS, ABC), card, listări, sitemap, În desfășurare, prim
+- `ciorna/coperta-rand2` · 2026-12-21 · Ciornă: coperta, „Ce nu putem verifica…” întreg pe rândul 2 (rând nou înainte de „Verificăm”). Nepublicat
+- `ciorna/coperta-text-2026-12-21` · 2026-12-21 · Ciornă: textul de pe copertă, rescris la cererea lui Andrei. Nepublicat: așteaptă «publică»
+- `ciorna/banda-scroll-2026-12-18` · 2026-12-21 · Prima pagină, banda roșie: derulează și pe dispozitivele cu «Reducere mișcare» (pe iPad stătea pe loc). Cerut 
+- `ciorna/sustine-2026-12-21` · 2026-12-21 · Prima pagină: „Susține” în bara de sus; sustine.html în sitemap
+- `ciorna/fond-2026-12-20` · 2026-12-20 · Publicare 20 decembrie, la cererea lui Andrei («1. Publică. Plus actualizare»): articolul de fond „Sulina, 18 
+- `ciorna/banda-2026-12-18` · 2026-12-18 · Prima pagină, banda roșie: titluri scurte (o idee pe știre), derulare mai rapidă; la «reducere a mișcării» se 
+- `ciorna/card-cafea-2026-12-17` · 2026-12-17 · Card de prezentare «Știrile, cât îți bei cafeaua» (fără reclame; cod QR spre În desfășurare). Cerut de Andrei.
+- `ciorna/card-prezentare-2026-12-16` · 2026-12-16 · Card de prezentare aequus pentru WhatsApp (ce găsești, când, cod QR spre prima pagină). Cerut de Andrei. Nepub
+- `ciorna/pranz-2026-12-15` · 2026-12-15 · Publicare 15 decembrie, prânz, la cererea lui Andrei («publică tot»): nota „PNRR: 2,17 miliarde de euro suspen
+- `ciorna/publicare-2026-12-14-seara` · 2026-12-14 · Cardul „Radare germane”: „MApN nu a răspuns”, ca în articol
+- `ciorna/baric-card-2026-12-14` · 2026-12-14 · Ciornă 14 decembrie: cardul „Barič: 14 morți. Focul, încă nestins” (bandă și cod QR spre notă), pentru rețele.
+- `ciorna/fond-2026-12-13` · 2026-12-13 · Ciornă fond, 13 decembrie: lovitura de la Ust-Luga din 11 decembrie (SBU, Statul Major, prin LB.ua; guvernator
+- `ciorna/sambata-2026-12-12` · 2026-12-13 · Ciornă sâmbătă, 12 decembrie: cardul săptămânii 7–11 decembrie (Nava mediatorului; Trupele americane: legea ca
+- `ciorna/note-2026-12-11` · 2026-12-11 · Japonia: formularea despre contramăsuri (anunțate pe 8 decembrie, condiționat)
+- `ciorna/card-saptamana-2026-12-06` · 2026-12-06 · Ciornă: cardul newsletterului „Săptămâna, pe scurt”, 30 noiembrie – 4 decembrie (Ormuz, finanțarea SUA, defici
+- `ciorna/promo-in-desfasurare` · 2026-12-05 · Ciornă: „În desfășurare” cu antet închis (Ce ți se întâmplă. Repede și precis.; <10 min., surse numite, fără p
+- `ciorna/fond-2026-12-06` · 2026-12-05 · Publicare 5 decembrie: articolul de fond „Cine plătește” (data mutată din 6 în 5 decembrie); card; România, to
+- `ciorna/sambata-2026-12-05` · 2026-12-05 · Ciornă sâmbătă, 5 decembrie: cardul săptămânii 30 noiembrie – 4 decembrie (Războiul din spatele blocadei; Bani
+- `ciorna/buffett-2026-12-02` · 2026-12-02 · Ciornă 2 decembrie: notă „Warren Buffett (1930–2026). Averea merge la filantropie, Berkshire rămâne pe mâna lu
+- `ciorna/banda-termen-1-decembrie` · 2026-11-29 · Corectură: termenul din 1 decembrie pentru trupele din Europa nu a trecut; SUA au anunțat că nu-l vor respecta
+- `ciorna/fara-romania-tv` · 2026-11-29 · Articolul despre datorie: caseta de abonare la newsletter, ca la celelalte articole
+- `ciorna/fond-2026-11-29` · 2026-11-28 · Publicare: articolul de fond „Până la sfârșitul lui ianuarie”, datat 28 noiembrie (publicat sâmbătă, la cerere
+- `ciorna/sambata-2026-11-28` · 2026-11-28 · Ciornă sâmbătă, 28 noiembrie: cardul „Săptămâna pe scurt” (23–27 noiembrie)
+- `ciorna/dupa-amiaza-2026-11-13` · 2026-11-13 · Publicare 13 noiembrie, după-amiază: Interzis la Cotroceni (Dublin, scuzele lui Vanghele, Simion); În desfășur
+- `ciorna/amiaza-2026-11-13` · 2026-11-13 · Card: Iran, actualizarea de la prânz (13 noiembrie)
+- `ciorna/header-revista` · 2026-11-11 · Ciornă header: banda roșie devine derulantă (ultimele patru subiecte), se oprește la hover, statică pentru miș
+- `ciorna/coperta` · 2026-11-08 · Schiță: coperta aequus (coperta.html) și pagina În desfășurare (in-desfasurare.html) — machetă, index.html nes
+- `ciorna/actualizari-vizibile` · 2026-11-07 · Actualizările, vizibile: banda „Actualizat pe …” în capul celor 8 articole cu actualizări; În desfășurare limi
+- `ciorna/patrick-stewart` · 2026-10-30 · Ciornă: In memoriam Patrick Stewart (1940–2026) — articol, card, prima pagină, Cultură, arhivă, sitemap
+- `ciorna/abonare` · 2026-10-20 · Ciornă: pagina de abonare „Săptămâna, pe scurt” + cardul de promovare
+- `andreiburdusa-dot-patch-1` · 2026-07-07 · Add files via upload
