@@ -2,7 +2,7 @@
 
 Index făcut pe 31 dec. 2026, la cererea lui Andrei („ca să nu le mai amestecăm”). Ramurile vechi NU se redenumesc și NU se șterg: multe au fost publicate prin rebase, deci nu apar ca „merged”, iar numele lor sunt citate în registru. Ramurile noi poartă fluxul în nume (regula 12 din REGISTRU.md). În GitHub, la Branches, se caută după prefix: `ciorna/dimineata-`, `ciorna/seara-`, `ciorna/adnfm-`, `ciorna/proza-`, `ciorna/diverse-`.
 
-Clasificarea ramurilor vechi e făcută automat, după nume; „Proză” trebuie confirmată de Andrei.
+Clasificarea ramurilor vechi e făcută automat, după nume; definițiile fluxurilor sunt în regula 12 din REGISTRU.md.
 
 ## Dimineață — rezumatele de dimineață (38)
 
@@ -45,7 +45,7 @@ Clasificarea ramurilor vechi e făcută automat, după nume; „Proză” trebui
 - `ciorna/dimineata-2026-11-13` · 2026-11-13 · Notă: „Propunerile din 2021.” Ce i-a amintit Putin lui Trump și de ce e vorba despre România; card; actualizăr
 - `ciorna/dimineata-2026-11-12` · 2026-11-12 · Ciornă dimineața 12 noiembrie: notă nouă — Iranul nu a numit România (Rezaei, Mildenhall, Kogălniceanu); card;
 
-## Dimineață — știri și actualizări (sesiuni ad-hoc) (115)
+## Știri din sesiuni ad-hoc (dimineață sau seară, după ora la care au apărut) (115)
 
 - `ciorna/cuba-usa-today-31-dec` · 2026-12-30 · Ciornă 31 decembrie: Cuba #act-31-dec (USA Today: cererile economice dinaintea atacului), card, pagina de dist
 - `ciorna/china-antelope-reef-2026-12-30` · 2026-12-30 · Ciornă 30 decembrie: China, pista de pe Antelope Reef (Paracel), verificată la sursă (AMTI/CSIS, MAE Vietnam, 
@@ -210,16 +210,16 @@ Clasificarea ramurilor vechi e făcută automat, după nume; „Proză” trebui
 
 (nimic)
 
-## Proză (de confirmat de Andrei) (5)
+## Proză (1)
 
 - `ciorna/eseu-iluzia-cunoasterii` · 2026-12-30 · Eseu: looksmaxxing și bone smashing în «Lentila întoarsă» (UT Southwestern, Mater)
+
+## Diverse (40)
+
+- `ciorna/editorial-o-suta-de-ani` · 2026-10-19 · Ciornă editorial: ton mai dur — vârsta puterii, tăcerea de la Cotroceni
 - `cultura-programat` · 2026-10-23 · Card Filantropica: semnătura simplă ANONYMI
 - `cultura-film` · 2026-10-23 · Străinul: autorii rămân anonimi (semnătura „Doi spectatori”, fără fotografie), card nou
 - `filantropica-23-oct` · 2026-10-23 · Străinul: autorii rămân anonimi (semnătura „Doi spectatori”, fără fotografie), card nou
-- `ciorna/editorial-o-suta-de-ani` · 2026-10-19 · Ciornă editorial: ton mai dur — vârsta puterii, tăcerea de la Cotroceni
-
-## Diverse (36)
-
 - `ciorna/retrospectiva-2026` · 2026-12-30 · Ciornă: Retrospectiva 2026 (tabloul anului, firele, întrebarea despre valul naționalist), card. Fără concluzia
 - `ciorna/muzicieni-2026` · 2026-12-30 · Ciornă 30 decembrie: muzicienii care au murit în 2026 (România și lumea, lună cu lună, două surse pentru fieca
 - `ciorna/fond-2026-12-27` · 2026-12-26 · Ciornă fond, 27 decembrie: Kataeb Hezbollah, aceeași grafie peste tot. Nepublicat
