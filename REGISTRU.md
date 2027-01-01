@@ -32,7 +32,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 (nimic)
 
 ### Proză
-2027-01-01 07:55 | seara (cu Andrei) | Eseul „Iluzia cunoașterii”: PUBLICARE ACUM, la «Publică» de la Andrei (1 ian., ~07:50) | articles/iluzia-cunoasterii.html + card + caseta #concluzia-semnata din retrospectiva-2026.html | proza/eseu-iluzia-cunoasterii-publicare (din origin/main) | Nu atinge nimeni altcineva. Rândul din „Ciornă” se șterge după publicare.
+(nimic)
 
 ### Diverse
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
@@ -51,7 +51,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 (nimic)
 
 ### Proză
-2026-12-31 04:30 | seara (cu Andrei) | Eseul semnat de Andrei, „Iluzia cunoașterii” (Tarkovski, „panem et circenses”, Pascal, Huxley, Postman, Haidt, Comte-Sponville), a treia ciornă din 30 dec. | ciorne/iluzia-cunoasterii.md → articol nou articles/iluzia-cunoasterii.html (de făcut la publicare) + card | ciorna/eseu-iluzia-cunoasterii | Rând trecut acum: ramura NU era în registru (sesiunea de seară din 30 dec. a scris în paralel o variantă scurtă a concluziei, renunțată). E concluzia semnată a retrospectivei; caseta #concluzia-semnata din retrospectiva-2026.html trimite la el. Înainte de publicare: lista „De verificat înainte de publicare” din ciornă (18 puncte), forma finală de la Andrei. Data și locul: le decide Andrei (propunere trimisă pe 31 dec., ~04:30). NOTĂ 04:50: ANDREI A DECIS publicarea pe 1 IANUARIE DIMINEAȚA (sesiunea de dimineață, doar după «publică» și forma lui finală). La publicare: articles/iluzia-cunoasterii.html + card, link în caseta #concluzia-semnata din retrospectiva-2026.html.
+(nimic)
 
 ### Diverse
 (nimic)
