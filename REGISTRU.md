@@ -40,7 +40,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 ## Ciornă
 
 ### Dimineață
-2026-12-31 07:20 | dimineata | Trenulețul 2 (#act-31-dec, articolul de fond) + Trump: convorbirea Putin–Trump (#act-31-dec) + Iran: Mokhber, consilierul lui Mojtaba Khamenei (#act-31-dec) | trenulet-2027-ce-se-ingheata.html, trump-pana-pe-3-ianuarie.html, blocada-fara-razboi.html; carduri și pagini trenulet-31-dec, trump-putin-31-dec, ormuz-31-dec | ciorna/dimineata-2026-12-31 | CIORNĂ, NU se publică fără «publică». Atinge și index.html (bandă: a ieșit „Treisprezece alerte de dronă”) și in-desfasurare.html: la publicare, rebase peste ciorna Cuba (#act-31-dec) dacă iese prima. Pentru Cuba: Ușakov spune că Putin și-a dat „evaluările” despre loviturile SUA asupra portului Havana (Izvestia, 30 dec.).
 
 
 2026-12-30 21:10 | seara (cu Andrei) | Cuba: USA Today — cererile economice dinaintea atacului | cuba-atacul-sua-havana.html #act-31-dec + card-cuba-usa-today-31-dec + pagina cuba-usa-today-31-dec.html | ciorna/cuba-usa-today-31-dec | CIORNĂ GATA pentru dimineața de 31 dec.; NU se publică fără «publică» de la Andrei. Surse citite: USA Today 28 dec. (AOL), Democracy Now 29 dec., TNND 15 dec. Ancheta originală din 14 dec. NU a putut fi deschisă (citată ca necitită direct). Ratcliffe, Washburne, Eric Trump, mitingul din octombrie, evaluarea 2026: la „Precizare”, nepreluate. La publicare: În desfășurare, prima pagină, sitemap; rebase pe main (ramura pornește din 40ab76e). După publicare se șterg acest rând și rândul din „De preluat” (29 dec., 23:00).
