@@ -26,7 +26,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 (nimic)
 
 ### Seară
-2027-01-01 15:50 | seara (cu Andrei) | 20 de ani de la aderarea României la UE: articol nou, date verificate (Maddison 2023, Eurostat, Comisia Europeană, INS/Eurostat populație), cerut de Andrei („un articol serios care să ne reprezinte”) | articles/romania-20-de-ani-in-ue.html + card | seara/20-ani-ue (din origin/main) | Preluat din „De preluat / Seară” (semnalul Matei Udrea, nepotrivirea 2002: 7.098 vs 8.674). Ciornă pentru fluxul de seară; pe main DOAR după «publică».
 2026-12-24 19:30 | sesiune Andrei | Coreea de Nord aproape a oprit livrările de armament către Rusia (Bloomberg, după Open Source Centre): 111 transporturi maritime în sept. 2023–dec. 2025, doar 5 în 2026 | actualizare datată în bilant-razboi-ucraina-2026.html (are HUR, 26 nov., iar la „Ce nu se știe”: „Dacă oprirea livrărilor nord-coreene e reală și de durată”) | ciorna/coreea-nord-livrari-2026-12-24 | ÎN LUCRU DIN 24 DEC., 19:40 (sesiunea de seară, cu Andrei), ramura ciorna/coreea-nord-livrari-2026-12-24. SEMNAL: postarea Facebook a lui Horia Bucurica, trimisă de Andrei pe 24 dec., seara (data postării: de văzut); e analiza lui, nu sursă. Concluzia lui („dictatorii și-au cumpărat timp”, întrebarea retorică de la final) NU se preia. DE VERIFICAT LA SURSA PRIMARĂ, fiecare cifră: articolul Bloomberg (titlu, data, autor); raportul sau datele Open Source Centre (111 transporturi, vârf de 8 pe lună, 5 în 2026; fără creștere a traficului rutier sau feroviar la vamă; estimarea din martie: 8–11 mil. proiectile și rachete, ~30.000 de containere); estimarea ucraineană: ~jumătate din muniția de artilerie rusă în a doua jumătate a lui 2025 venea din Coreea de Nord (cine, când); HUR, nov. 2025: livrări reduse cu peste 50%, stocuri epuizate; serviciul estonian de informații externe (raportul anual, data): 60.000 de proiectile pe zi în primăvara lui 2022, apoi 10.000–15.000; producția rusă de la ~1 mil. (2022) la 7 mil. (2025); avertismentul despre refacerea rezervelor; cargoul Angara, lovit în noiembrie lângă Libia, una dintre cele 4 nave ale rutei (cine afirmă, data). Nimic nu se publică pe baza postării.
 
 ### ADN FM
@@ -46,7 +45,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 
 
 ### Seară
-(nimic)
+2027-01-01 17:10 | seara (cu Andrei) | „România, 20 de ani în UE: de la 44% la 78% din media europeană, cu peste două milioane de locuitori mai puțin” (analiză, cerută de Andrei) | articles/romania-20-de-ani-in-ue.html + card + listări (prima pagină, Toate, Arhiva) + sitemap | seara/20-ani-ue (d9fb1d5) | CIORNĂ GATA pentru fluxul de seară; NU se publică fără «publică». Date verificate: Eurostat nama_10_pc (vintage 27 nov. 2026; 2025 provizoriu), Maddison 2023 prin OWID, fluxurile UE după analiza BT pe datele MF (tabelul MF necitit direct), Eurostat populație (2026 estimat), INS 65+, mesajul lui Nicușor Dan (Digi24/Mediafax). Semnalul Udrea: textul lui (2002 ≈ 8.700) e corect, eticheta de pe graficul lui e pusă greșit. Card de seară: de inclus.
 
 ### ADN FM
 (nimic)
