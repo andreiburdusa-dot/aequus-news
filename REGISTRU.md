@@ -32,7 +32,7 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 (nimic)
 
 ### Proză
-(nimic)
+2027-01-01 07:55 | seara (cu Andrei) | Eseul „Iluzia cunoașterii”: PUBLICARE ACUM, la «Publică» de la Andrei (1 ian., ~07:50) | articles/iluzia-cunoasterii.html + card + caseta #concluzia-semnata din retrospectiva-2026.html | proza/eseu-iluzia-cunoasterii-publicare (din origin/main) | Nu atinge nimeni altcineva. Rândul din „Ciornă” se șterge după publicare.
 
 ### Diverse
 2026-12-11 20:45 | seara (cu Andrei) | Formatul nou al retrospectivei săptămânale („Săptămâna, pe scurt”): structură, design, card; prototip pe săptămâna 7–11 decembrie | retrospectiva | ciorna/retrospectiva-format | Cerut de Andrei pe 11 decembrie, după modelul retrospectivei BT. Sesiunea de sâmbătă: verifică ramura înainte de sumar; formatul se folosește doar după aprobarea lui Andrei.
