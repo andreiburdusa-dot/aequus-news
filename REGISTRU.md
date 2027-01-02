@@ -41,8 +41,6 @@ Andrei a cerut legătura pe 11 decembrie 2026: sesiunile lucrau în paralel la a
 ## Ciornă
 
 ### Dimineață
-2027-01-02 04:10 | dimineata (cu Andrei) | Iran #act-2-ian: SUA și Israelul reiau războiul («True Alliance»); Khamenei, țintă la Mashhad, soartă necunoscută; riposta «Fatah al-Mobin» spre Israel, al-Kharj, Dubai; CNN: armele chimice, fără amenințare iminentă | blocada-fara-razboi.html; card-ormuz-2-ian, pagina ormuz-2-ian.html | ciorna/dimineata-2027-01-02 | CIORNĂ, NU se publică fără «publică». Ramura conține și ciorna din 1 ian. (ciorna/dimineata-2027-01-01, #act-1-ian-noapte + Israel), readusă peste main (d48663d): publicarea ei le ia pe amândouă. Semnale verificate: România europeană, CJ Werteman, Sorin Popescu (neconfirmate: victime copii, Siria, Pickaxe bombardat, decizia de joi).
-2027-01-01 06:40 | dimineata | Iran #act-1-ian-noapte (articolul de fond): Trump, «Nothing imminent, but Iran is misbehaving»; explozii raportate la Bandar Abbas și Qeshm, SUA neagă lovituri; Teheranul găzduiește duminică cinci miniștri de externe + Israel #act-1-ian: Ra'am dă o lună, Netanyahu cheamă la proteste, ajutorul american | blocada-fara-razboi.html, israel-alegeri-fara-majoritate.html | ciorna/dimineata-2027-01-01 | CIORNĂ, împinsă 07:10; NU se publică fără «publică». Carduri card-ormuz-1-ian-noapte, card-israel-1-ian; pagini ormuz-1-ian-noapte.html, israel-1-ian.html; atinge index.html (bandă: a ieșit ANPA; caseta: au ieșit trenulețul și Putin–Trump din 31 dec.) și in-desfasurare.html. Ramura pornește din 44505dc.
 
 ### Seară
 (nimic)
